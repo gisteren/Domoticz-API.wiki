@@ -1,4 +1,4 @@
-Create
+Create test_server.py
 
 ```python
 #!/usr/bin/env python
@@ -19,7 +19,7 @@ and run
 
 
 ```
-$ python3 test2.py
+$ python3 test_server.py
 Server
   address: 192.168.0.13
   port: 8080
