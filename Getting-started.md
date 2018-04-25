@@ -19,7 +19,7 @@ if __name__ == "__main__":
 Run this script
 
 ```pypylog
- python3 test.py
+$ python3 test.py
 Server
   address: 192.168.0.13
   port: 8080
