@@ -1,4 +1,4 @@
-Create a python file like
+Create `test.py` like
 ```python
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
