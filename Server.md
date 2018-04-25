@@ -33,5 +33,4 @@ Server
     SunAtSouth: 13:05
     Sunrise: 06:22
     Sunset: 20:57
-
 ```
