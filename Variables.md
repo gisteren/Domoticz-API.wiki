@@ -2,7 +2,7 @@
 
 ## Properties
 
-Property | Description
+| Property | Description |
 --- | ---
 idx | Gives you the Idx value as can be found on the `User variables` page in Domoticz
 name | Gets the name of the variable
