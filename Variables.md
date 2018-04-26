@@ -2,7 +2,7 @@
 
 | Method     | Description                                  | Example
 | :---       | :---                                         | :---
-| __init__   | Initializes the UserVariables class          | var = dom.UserVariable(server, "Test", "float", "1.23")
+| \_\_init__   | Initializes the UserVariables class          | var = dom.UserVariable(server, "Test", "float", "1.23")
 | add        | Will add the user variable to Domoticz       | var.add()
 | exists     | Will check whether the variable already exists in Domoticz | if var.exists():<br/>  ...
 | update     | Update the value of the variable in Domoticz | var2 = dom.UserVariable(server, "Test2", "float")<br/>var2.add()<br/>var2.value = "11.87"<br/>var2.update()
