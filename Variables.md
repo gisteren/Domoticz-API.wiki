@@ -1,9 +1,12 @@
 ## Methods
 
 ## Properties
-+---+---+
-|   |   |
-+---+---+
+
+Property | Description
+--- | ---
+idx | Gives you the Idx value as can be found on the devices page in Domoticz
+
+
 ## Examples
 
 Create `test.py` like
