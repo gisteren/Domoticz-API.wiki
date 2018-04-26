@@ -11,6 +11,17 @@
 | status     | Gives the the status of the latest call returned by Domoticz
 | lastupdate | Date and time of the last update in Domoticz
 
+### Variable types
+
+| Type       | Description
+| :---       | :---
+| "integer"  | Integer, e.g. -1, 1, 0, 2, 10
+| "float"    | Float, e.g. -1.1, 1.2, 3.1
+| "string"   | String, e.g. "abc"
+| "date"     | Date in format DD/MM/YYYY
+| "time"     | Time in 24 hr format HH:MM
+| "datetime" | Datetime in format DD/MM/YYYY HH:MM
+
 ## Examples
 
 Create `test.py` like
