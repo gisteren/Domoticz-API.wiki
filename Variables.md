@@ -1,7 +1,9 @@
 ## Methods
 
 ## Properties
-
++---+---+
+|   |   |
++---+---+
 ## Examples
 
 Create `test.py` like
