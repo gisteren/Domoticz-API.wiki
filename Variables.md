@@ -11,7 +11,7 @@
 | status     | Gives the the status of the latest call returned by Domoticz
 | lastupdate | Date and time of the last update in Domoticz
 
-### Variable types
+##### Variable types
 
 | Type       | Description
 | :---       | :---
@@ -28,7 +28,7 @@ Create `test.py` like
 ```python
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-import domoticz_api as dom
+import DomoticzAPI as dom
 ```
 Now create a variable
 ```python
