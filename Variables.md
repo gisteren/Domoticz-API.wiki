@@ -1,3 +1,9 @@
+## Methods
+
+## Properties
+
+## Examples
+
 Create `test.py` like
 ```python
 #!/usr/bin/env python
