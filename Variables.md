@@ -1,5 +1,13 @@
 ## Methods
 
+| Method     | Description                                  | Example
+| :---       | :---                                         | :---
+| __init__   | Initializes the UserVariables class          | var = dom.UserVariable(server, "Test", "float", "1.23")
+| add        | Will add the user variable to Domoticz       | var.add()
+| exists     | Will check whether the variable already exists | if var.exists():
+| update     | Update the value of the variable in Domoticz | 
+| delete     | Delete the variable in Domoticz              | var.delete()
+
 ## Properties
 
 | Property   | Description
@@ -55,4 +63,4 @@ UserVariable:
   lastupdate: 2018-04-25 21:34:18
 ```
 
-Check in Domoticz and you will find the created variabl 
+Check in Domoticz and you will find the created variable.
