@@ -2,8 +2,8 @@
 
 ## Properties
 
-| Property   | Description |
-| ---------- | ---
+| Property   | Description
+| :---       | :---
 | idx        | Gives you the Idx value as can be found on the `User variables` page in Domoticz
 | name       | Gets the name of the variable
 | type       | To get the type of the variable
@@ -44,4 +44,4 @@ UserVariable:
   lastupdate: 2018-04-25 21:34:18
 ```
 
-Check in Domoticz and you will find the created variable.
+Check in Domoticz and you will find the created variabl 
