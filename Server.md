@@ -7,6 +7,14 @@
 | reboot     | Reboot system                                | server.reboot()
 | shutdown   | Shutdown system                              | server.shutdown()
 
+## Properties
+
+| Property   | Description
+| :---       | :---
+| address    | To get or set the IP-address or hostname of your Domoticz installation.
+| port       | To get or set  the port number of your Domoticz installation, this is optional. 
+| status     | Gives the the status of the latest call returned by Domoticz.
+
 ## Examples
 
 Create test_server.py
