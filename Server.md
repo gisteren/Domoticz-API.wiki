@@ -2,7 +2,7 @@
 
 | Method     | Description                                  | Example
 | :---       | :---                                         | :---
-| \__init__  | Initializes the Server class                 | server = dom.Server(address="192.168.0.13")
+| \_\_init__ | Initializes the Server class                 | server = dom.Server(address="192.168.0.13")
 | logmessage | This adds a log message to the system        | server.logmessage("Test")
 | reboot     | Reboot system                                | server.reboot()
 | shutdown   | Shutdown system                              | server.shutdown
