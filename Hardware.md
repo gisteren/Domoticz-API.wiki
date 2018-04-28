@@ -1,1 +1,1 @@
-For Type look at [_eHardwareTypes](https://github.com/domoticz/domoticz/blob/27c7e89fb3f202dc7573930c03712b0c2bf8321f/main/RFXNames.h).
+For Type look at [_eHardwareTypes](https://github.com/domoticz/domoticz/blob/development/main/RFXNames.h).
