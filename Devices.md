@@ -1,3 +1,5 @@
+[Home](https://github.com/Xorfor/Domoticz-API/wiki)/Devices
+
 ## Updating devices
 
 | Device/Sensor   | nvalue     | svalue     | Example
