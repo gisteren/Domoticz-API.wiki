@@ -1,3 +1,5 @@
+Home > Server
+
 ## Methods
 
 | Method     | Description                                  | Example
