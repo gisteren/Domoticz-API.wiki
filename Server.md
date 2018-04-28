@@ -1,4 +1,4 @@
-[Home](https://github.com/Xorfor/Domoticz-API/wiki) > Server
+[Home](https://github.com/Xorfor/Domoticz-API/wiki)/Server
 
 ## Methods
 
