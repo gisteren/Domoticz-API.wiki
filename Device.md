@@ -1,4 +1,4 @@
-[Home](https://github.com/Xorfor/Domoticz-API/wiki)/Devices
+[Home](https://github.com/Xorfor/Domoticz-API/wiki)/Device
 
 ## Updating devices
 
