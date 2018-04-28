@@ -1,4 +1,4 @@
-[Home](/) > Server
+[Home](/wiki) > Server
 
 ## Methods
 
