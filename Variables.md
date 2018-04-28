@@ -1,3 +1,5 @@
+[Home](https://github.com/Xorfor/Domoticz-API/wiki)/Variables
+
 ## Methods
 
 | Method     | Description                                  | Example
