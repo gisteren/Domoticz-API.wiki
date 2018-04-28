@@ -1,4 +1,4 @@
-[Home](https://github.com/Xorfor/Domoticz-API/wiki)/Variables
+[Home](https://github.com/Xorfor/Domoticz-API/wiki)/Variable
 
 ## Methods
 
