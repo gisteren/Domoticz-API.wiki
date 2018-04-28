@@ -11,8 +11,8 @@
 
 | Property   | Description
 | :---       | :---
-| address    | To get or set the IP-address or hostname of your Domoticz installation.
-| port       | To get or set  the port number of your Domoticz installation, this is optional. 
+| address    | To get or set the IP-address or hostname of your Domoticz installation. Default = localhost.
+| port       | To get or set  the port number of your Domoticz installation, this is optional. Default = 8080.
 | status     | Gives the the status of the latest call returned by Domoticz.
 
 ## Examples
