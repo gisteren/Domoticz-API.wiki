@@ -53,7 +53,6 @@ if __name__ == "__main__":
 
 and run
 
-
 ```
 $ python3 test_server.py
 Server("192.168.0.13", "8080")
@@ -61,5 +60,4 @@ ServerTime = 2018-04-29 16:50:11
 Sunrise = 06:14
 Sunset = 21:04
 Status = OK
-
 ```
