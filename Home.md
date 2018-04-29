@@ -4,3 +4,5 @@ Welcome to the Python Domoticz-API wiki!
 1. [Hardware](https://github.com/Xorfor/Domoticz-API/wiki/Hardware)
 1. [Device](https://github.com/Xorfor/Domoticz-API/wiki/Device)
 1. [Variable](https://github.com/Xorfor/Domoticz-API/wiki/Variable)
+1. [Notification](https://github.com/Xorfor/Domoticz-API/wiki/Notification)
+
