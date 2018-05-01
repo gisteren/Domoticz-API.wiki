@@ -11,22 +11,24 @@
 
 ## Properties
 
-| Property          | Description
-| :---              | :---
-| address           | To get or set the IP-address or hostname of your Domoticz installation.<br/>Default = localhost.
-| astrtwilightend   | Astronomical twilight start time
-| astrtwilightstart | Astronomical twilight end time
-| daylength         | Day length in hh:mm:ss
-| civtwilightend    | Civil twilight end time
-| civtwilightstart  | Civil twilight start time
-| nauttwilightend   | Nautical twilight end time
-| nauttwilightstart | Nautical twilight start time
-| port              | To get or set  the port number of your Domoticz installation, this is optional.<br/>Default = 8080.
-| servertime        | Current date time on the Domoticz server
-| status            | Gives the the status of the latest call returned by Domoticz.
-| sunatsouth        | Sun at south
-| sunrise           | Sunrise time
-| sunset            | Sunset time
+Property          | Description
+:---              | :---
+address           | To get or set the IP-address or hostname of your Domoticz installation.<br/>Default = localhost.
+astrtwilightend   | Astronomical twilight start time. Format %H:%M (*)
+astrtwilightstart | Astronomical twilight end time. Format %H:%M (*)
+daylength         | Day length in hh:mm:ss
+civtwilightend    | Civil twilight end time. Format %H:%M (*)
+civtwilightstart  | Civil twilight start time. Format %H:%M (*)
+nauttwilightend   | Nautical twilight end time. Format %H:%M (*)
+nauttwilightstart | Nautical twilight start time. Format %H:%M (*)
+port              | To get or set  the port number of your Domoticz installation, this is optional.<br/>Default = 8080.
+server            | Current date time on the Domoticz server. Format %Y-%m-%d %H:%M:%S (*)
+status            | Gives the the status of the latest call returned by Domoticz.
+sunatsouth        | Sun at south. Format %H:%M (*)
+sunrise           | Sunrise time. Format %H:%M (*)
+sunset            | Sunset time. Format %H:%M (*)
+
+(*) These properties have also a *_dt equivalent, which returns a datetime object instead of a string.
 
 ## Examples
 
