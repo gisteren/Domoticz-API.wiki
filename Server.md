@@ -2,12 +2,12 @@
 
 ## Methods
 
-| Method     | Description                                  | Example
-| :---       | :---                                         | :---
-| \_\_init__ | Initializes the Server class                 | server = dom.Server(address="192.168.0.13")
-| logmessage | This adds a log message to the system        | server.logmessage("Test")
-| reboot     | Reboot system                                | server.reboot()
-| shutdown   | Shutdown system                              | server.shutdown()
+Method     | Description                                  | Example
+:---       | :---                                         | :---
+\_\_init__ | Initializes the Server class                 | server = dom.Server(address="192.168.0.13")
+logmessage | This adds a log message to the system        | server.logmessage("Test")
+reboot     | Reboot system                                | server.reboot()
+shutdown   | Shutdown system                              | server.shutdown()
 
 ## Properties
 
@@ -38,16 +38,21 @@ Create test_server.py
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 import DomoticzAPI as dom
-
+from datetime import datetime
 
 def main():
     server = dom.Server(address="192.168.0.13")
     print(server)
-    print("ServerTime = " + server.ServerTime)
-    print("Sunrise = " + server.Sunrise)
-    print("Sunset = " + server.Sunset)
+    print("Server = " + server.server)
+    print("ServerDT = " + str(server.server_dt))
+    print("Sunrise = " + server.sunrise)
+    print("Sunset = " + server.sunset)
+    print("SunsetDT = " + str(server.sunset_dt))
+    print("Status = " + server.status)
+    print("Title = " + server.title)
     server.logmessage("Test")
-    print("Status = " + server.Status)
+    print("Status = " + server.status)
+    print("Title = " + server.title)
 
 if __name__ == "__main__":
     main()
@@ -58,8 +63,13 @@ and run
 ```
 $ python3 test_server.py
 Server("192.168.0.13", "8080")
-ServerTime = 2018-04-29 16:50:11
-Sunrise = 06:14
-Sunset = 21:04
+Server = 2018-05-01 21:11:57
+ServerDT = 2018-05-01 21:11:57
+Sunrise = 06:10
+Sunset = 21:07
+SunsetDT = 2018-05-01 21:07:00
 Status = OK
+Title = getSunRiseSet
+Status = OK
+Title = AddLogMessage
 ```
