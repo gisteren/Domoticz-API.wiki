@@ -53,8 +53,14 @@ from datetime import datetime
 def main():
     server = dom.Server(address="192.168.0.13")
     print(server)
-    print("Server = " + server.server)
-    print("ServerDT = " + str(server.server_dt))
+    print("Domoticz version: " + server.version)
+    print("Build time: " + str(server.build_time_dt))
+    print("Update available: " + str(server.haveupdate))
+    if server.haveupdate:
+        server.update()
+        print("Domoticz version: " + server.version)
+    print("\nServer = " + server.servertime)
+    print("ServerDT = " + str(server.servertime_dt))
     print("Sunrise = " + server.sunrise)
     print("Sunset = " + server.sunset)
     print("SunsetDT = " + str(server.sunset_dt))
@@ -73,11 +79,15 @@ and run
 ```
 $ python3 test_server.py
 Server("192.168.0.13", "8080")
-Server = 2018-05-01 21:11:57
-ServerDT = 2018-05-01 21:11:57
-Sunrise = 06:10
-Sunset = 21:07
-SunsetDT = 2018-05-01 21:07:00
+Domoticz version: 3.9390
+Build time: 2018-05-06 12:50:59
+Update available: False
+
+Server = 2018-05-10 00:02:21
+ServerDT = 2018-05-10 00:02:21
+Sunrise = 05:54
+Sunset = 21:22
+SunsetDT = 2018-05-10 21:22:00
 Status = OK
 Title = getSunRiseSet
 Status = OK
