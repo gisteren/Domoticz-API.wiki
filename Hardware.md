@@ -31,4 +31,4 @@ serialport        | To get or set the value for serialport
 type (*)          | To get or set the value for type
 username          | To get or set the value for username
 
-(*) For 'type' look at [_eHardwareTypes](https://github.com/domoticz/domoticz/blob/development/main/RFXNames.h).
+(*) For `type` look at [_eHardwareTypes](https://github.com/domoticz/domoticz/blob/development/main/RFXNames.h).
