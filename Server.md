@@ -42,7 +42,7 @@ version           | Current Domoticz version
 
 ## Examples
 
-Create test_server.py
+### Script
 
 ```python
 #!/usr/bin/env python
@@ -74,7 +74,7 @@ if __name__ == "__main__":
     main()
 ```
 
-and run
+### Output
 
 ```
 $ python3 test_server.py
