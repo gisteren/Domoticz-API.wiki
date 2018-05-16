@@ -52,10 +52,12 @@ import DomoticzAPI as dom
 from datetime import datetime
 
 def main():
-    server = dom.Server(address="192.168.0.13")
+    # server = dom.Server(address="192.168.0.13")
+    server = dom.Server()
     print(server)
     print("Domoticz version: " + server.version)
     print("Build time: " + str(server.build_time_dt))
+    print("DomoticzUpdateURL: " + str(server.domoticzupdateurl))
     print("Update available: " + str(server.haveupdate))
     if server.haveupdate:
         server.update()
@@ -65,11 +67,11 @@ def main():
     print("Sunrise = " + server.sunrise)
     print("Sunset = " + server.sunset)
     print("SunsetDT = " + str(server.sunset_dt))
-    print("Status = " + server.status)
-    print("Title = " + server.title)
+    print("API Status = " + server.api_status)
+    print("API Title = " + server.api_title)
     server.logmessage("Test")
-    print("Status = " + server.status)
-    print("Title = " + server.title)
+    print("API Status = " + server.api_status)
+    print("API Title = " + server.api_title)
 
 if __name__ == "__main__":
     main()
@@ -79,18 +81,19 @@ if __name__ == "__main__":
 
 ```
 $ python3 test_server.py
-Server("192.168.0.13", "8080")
-Domoticz version: 3.9390
-Build time: 2018-05-06 12:50:59
+Server("127.0.0.1", "8080")
+Domoticz version: 3.9443
+Build time: 2018-05-16 08:28:53
+DomoticzUpdateURL: http://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l
 Update available: False
 
-Server = 2018-05-10 00:02:21
-ServerDT = 2018-05-10 00:02:21
-Sunrise = 05:54
-Sunset = 21:22
-SunsetDT = 2018-05-10 21:22:00
-Status = OK
-Title = getSunRiseSet
-Status = OK
-Title = AddLogMessage
+Server = 2018-05-16 22:16:56
+ServerDT = 2018-05-16 22:16:56
+Sunrise = 05:44
+Sunset = 21:32
+SunsetDT = 2018-05-16 21:32:00
+API Status = OK
+API Title = getSunRiseSet
+API Status = OK
+API Title = AddLogMessage
 ```
