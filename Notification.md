@@ -39,7 +39,7 @@ import DomoticzAPI as dom
 
 
 def main():
-    server = dom.Server(address="192.168.0.13")
+    server = dom.Server()
     notification = dom.Notification(server)
     notification.subject = "Test"
     notification.body = "Hello World!"
