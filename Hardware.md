@@ -1,4 +1,4 @@
-[Home](https://github.com/Xorfor/Domoticz-API/wiki)/Hardware
+[Home](https://github.com/Xorfor/Domoticz-API/wiki) / Hardware
 
 ## Methods
 
