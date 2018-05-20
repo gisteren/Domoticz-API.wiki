@@ -14,7 +14,7 @@ update     | Update the hardware in Domoticz              | hw.update()
 
 Property          | Description
 :---              | :---
-address           | To get or set an address.<br/>Default = localhost.
+address           | To get or set an address
 datatimeout       | To get or set the value for datatimeout       
 enabled           | To get or set the value for enabled           
 extra             | To get or set the value for extra 
@@ -28,6 +28,7 @@ name              | To get or set the value for name
 password          | To get or set the value for password
 port              | To get or set the value for port
 serialport        | To get or set the value for serialport
+server            | To get or set the Domoticz server for this hardware
 type (*)          | To get or set the value for type
 username          | To get or set the value for username
 
