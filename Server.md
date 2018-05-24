@@ -8,14 +8,15 @@
 | logmessage | This adds a log message to the system        | server.logmessage("Test")
 | reboot     | Reboot system                                | server.reboot()
 | shutdown   | Shutdown system                              | server.shutdown()
-| update     | Update Domoticz software                     | server.update() (NOT IMPLEMENTED YET!)
 
 ## Properties
 
 | Property          | Description
 | :---              | :---
+| act_time          | ??? 
 | address           | To get or set the IP-address or hostname of your Domoticz installation.<br/>Default = 127.0.0.1
-| api_status        | Gives the the status of the latest call returned by Domoticz.
+| api_querystring   | Gives the latest call querystring used to access Domoticz.
+| api_status        | Gives the status of the latest call returned by Domoticz.
 | api_title         | Gives the title of the latest call returned by Domoticz.
 | astrtwilightend   | Astronomical twilight start time. Format %H:%M (*)
 | astrtwilightstart | Astronomical twilight end time. Format %H:%M (*)
@@ -52,26 +53,24 @@ import DomoticzAPI as dom
 from datetime import datetime
 
 def main():
+    print("DomoticzAPI: {}\n".format(dom.version()))
+
     # server = dom.Server(address="192.168.0.13")
     server = dom.Server()
-    print(server)
+    print("{}: {} - {}".format(server, server.api_status, server.api_title))
     print("Domoticz version: " + server.version)
     print("Build time: " + str(server.build_time_dt))
     print("DomoticzUpdateURL: " + str(server.domoticzupdateurl))
     print("Update available: " + str(server.haveupdate))
-    if server.haveupdate:
-        server.update()
-        print("Domoticz version: " + server.version)
     print("\nServer = " + server.servertime)
     print("ServerDT = " + str(server.servertime_dt))
     print("Sunrise = " + server.sunrise)
     print("Sunset = " + server.sunset)
     print("SunsetDT = " + str(server.sunset_dt))
-    print("API Status = " + server.api_status)
-    print("API Title = " + server.api_title)
-    server.logmessage("Test")
-    print("API Status = " + server.api_status)
-    print("API Title = " + server.api_title)
+    print("{}: {} - {}".format(server, server.api_status, server.api_title))
+    server.logmessage("Test 1")
+    print("querystring: {}".format(server.api_querystring))
+    print("{}: {} - {}".format(server, server.api_status, server.api_title))
 
 if __name__ == "__main__":
     main()
@@ -81,19 +80,20 @@ if __name__ == "__main__":
 
 ```
 $ python3 test_server.py
-Server("127.0.0.1", "8080")
-Domoticz version: 3.9443
-Build time: 2018-05-16 08:28:53
+DomoticzAPI: 0.1.0
+
+Server("127.0.0.1", "8080"): OK - getSunRiseSet
+Domoticz version: 3.9483
+Build time: 2018-05-24 11:42:36
 DomoticzUpdateURL: http://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l
 Update available: False
 
-Server = 2018-05-16 22:16:56
-ServerDT = 2018-05-16 22:16:56
-Sunrise = 05:44
-Sunset = 21:32
-SunsetDT = 2018-05-16 21:32:00
-API Status = OK
-API Title = getSunRiseSet
-API Status = OK
-API Title = AddLogMessage
+Server = 2018-05-24 21:25:44
+ServerDT = 2018-05-24 21:25:44
+Sunrise = 05:33
+Sunset = 21:43
+SunsetDT = 2018-05-24 21:43:00
+Server("127.0.0.1", "8080"): OK - getSunRiseSet
+querystring: param=addlogmessage&message=Test%201
+Server("127.0.0.1", "8080"): OK - AddLogMessage
 ```
