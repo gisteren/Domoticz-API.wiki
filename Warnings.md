@@ -77,6 +77,9 @@ In the above example(s), the following values are not described in the Domoticz 
 | :---       | :---
 | Hardware   | Extra
 | Device     | ActTime
+| Device     | Message, seems to be extra information when error occurs? Only for devices?
+
+Above values are returned by the described URL's. Of course the undocumented URL's contain values with an unclear meaning.   
 
 ## Not documented url's 
 The following url's are also used in this API but not documented by Domoticz:
