@@ -36,6 +36,7 @@ Now call `/json.htm?type=hardware`. You will get something like:
 }
 ```
 The following name/values are remarkable:
+
 | Name      | Comment
 | :---      | :---
 | Enabled   | Will have the string values `"true"` or `"false"` instead of the json boolean values `true` or `false`
