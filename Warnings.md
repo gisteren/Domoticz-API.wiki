@@ -1,0 +1,38 @@
+During writing this API, I found out that the Domoticz API/JSON URL's are not consequent. Eg. add hardware of the type `Dummy` in Domoticz. The interface will ask you for:
+
+| Prompt       | Value
+| :---         | :---
+| Enabled      | Leave it `enabled`
+| Name         | Fill in `Dummy`
+| Type         | Select `Dummy (Does nothing, use for virtual switches only)`
+| Data Timeout | Leave it `Disabled`
+
+Now call `/json.htm?type=hardware`. You will get something like:
+```
+{
+   "result" : [
+      {
+         "Address" : "",
+         "DataTimeout" : 0,
+         "Enabled" : "true",
+         "Extra" : "",
+         "Mode1" : 0,
+         "Mode2" : 0,
+         "Mode3" : 0,
+         "Mode4" : 0,
+         "Mode5" : 0,
+         "Mode6" : 0,
+         "Name" : "Dummy",
+         "Password" : "",
+         "Port" : 0,
+         "SerialPort" : "",
+         "Type" : 15,
+         "Username" : "",
+         "idx" : "2"
+      }
+   ],
+   "status" : "OK",
+   "title" : "Hardware"
+}
+```
+
