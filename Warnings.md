@@ -47,7 +47,7 @@ The following name/values are remarkable:
 | idx       | Is returned as a string value, but in fact it should be an integer.
 | ...       | Also `Address`, `Extra`, `Password`, `Port`, `SerialPort` and `Username` have unexpected or incorrect default values. 
 
-In fact only `DataTimeout`, `Extra` (? [look at Unkown functionality](https://github.com/Xorfor/Domoticz-API/wiki/Warnings#unknown-functionality), and `Type` return the expected values.
+In fact only `DataTimeout`, `Extra` ([?](#unknown-functionality), and `Type` return the expected values.
 
 ## Unknown functionality
 In the above example(s), the following values are not described:
