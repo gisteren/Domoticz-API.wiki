@@ -142,3 +142,4 @@ The following url's are also used in this API but not documented by Domoticz:
    "title" : "GetConfig"
 }
 ```
+**Be aware that `Latitude` and `Longitude` are returned as string values!!!**
