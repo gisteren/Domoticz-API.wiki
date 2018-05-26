@@ -42,7 +42,7 @@ The following name/values are remarkable:
 
 | Name      | Comment
 | :---      | :---
-| Enabled   | Will have the string values `"true"` or `"false"` instead of the json boolean values `true` or `false`.
+| Enabled   | Will have the string values `"true"` or `"false"` instead of the JSON boolean values `true` or `false`.
 | Mode[n]   | These values are by default filled with `0`, not `null`! And you can also assign strings to these values!
 | idx       | Is returned as a string value, but in fact it should be an integer.
 | ...       | Also `Address`, `Extra`, `Password`, `Port`, `SerialPort` and `Username` have unexpected or incorrect default values. 
