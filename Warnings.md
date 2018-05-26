@@ -149,5 +149,5 @@ The following url's are also used in this API but not documented by Domoticz:
 
 **`EnableTabCustom` and `EnableTabProxy`**???
 
-**`EnableTabLights` == `Switches` on the Setup > Settings > System # Active Menus page
+**`EnableTabLights` == `Switches`** on the Setup > Settings > System # Active Menus page
 
