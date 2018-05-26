@@ -110,4 +110,35 @@ The following url's are also used in this API but not documented by Domoticz:
    "version" : "3.9501"
 }
 ```
-
+### json.htm?type=command&param=getconfig
+**Not used yet!!!**
+```JSON
+{
+   "AllowWidgetOrdering" : true,
+   "DashboardType" : 0,
+   "DegreeDaysBaseTemperature" : 18.0,
+   "FiveMinuteHistoryDays" : 1,
+   "Latitude" : "52.411920",
+   "Longitude" : "4.649440",
+   "MobileType" : 0,
+   "TempScale" : 1.0,
+   "TempSign" : "C",
+   "WindScale" : 1.0,
+   "WindSign" : "m/s",
+   "language" : "en",
+   "result" : {
+      "EnableTabCustom" : true,
+      "EnableTabDashboard" : true,
+      "EnableTabFloorplans" : false,
+      "EnableTabLights" : true,
+      "EnableTabProxy" : false,
+      "EnableTabScenes" : true,
+      "EnableTabTemp" : true,
+      "EnableTabUtility" : true,
+      "EnableTabWeather" : true,
+      "ShowUpdatedEffect" : true
+   },
+   "status" : "OK",
+   "title" : "GetConfig"
+}
+```
