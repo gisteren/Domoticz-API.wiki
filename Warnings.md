@@ -1,4 +1,7 @@
-During writing this API, I found out that the Domoticz API/JSON URL's are not consequent. Eg. add hardware of the type `Dummy` in Domoticz. The interface will ask you for:
+During writing this API, I found out that the Domoticz API/JSON URL's are not consequent. 
+
+# Hardware
+Eg. add hardware of the type `Dummy` in Domoticz. The interface will ask you for:
 
 | Prompt       | Value
 | :---         | :---
