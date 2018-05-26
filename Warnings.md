@@ -1,4 +1,4 @@
-During writing this API, I found out that the Domoticz API/JSON URL's are not consequent. 
+During writing this API, I found out that the Domoticz API/JSON URL's are not consequent. This page is to summarize these pitfalls for other developers.
 
 ## Hardware
 Eg. add hardware of the type `Dummy` in Domoticz. The interface will ask you for:
