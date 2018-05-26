@@ -1,5 +1,25 @@
 During writing this API, I found out that the [Domoticz API/JSON URL's](https://www.domoticz.com/wiki/Domoticz_API/JSON_URL%27s) are not consequent. This page is to summarize these pitfalls for other developers.
 
+## Server
+Call `/json.htm?type=command&param=getSunRiseSet`. You will get something like:
+```JSON
+{
+   "AstrTwilightEnd" : "00:00",
+   "AstrTwilightStart" : "00:00",
+   "CivTwilightEnd" : "22:33",
+   "CivTwilightStart" : "04:44",
+   "DayLength" : "16:18",
+   "NautTwilightEnd" : "23:42",
+   "NautTwilightStart" : "03:35",
+   "ServerTime" : "2018-05-27 00:48:20",
+   "SunAtSouth" : "13:05",
+   "Sunrise" : "05:30",
+   "Sunset" : "21:47",
+   "status" : "OK",
+   "title" : "getSunRiseSet"
+}
+```
+
 ## Hardware
 Add hardware of the type `Dummy` in Domoticz. The interface will ask you for:
 
@@ -11,7 +31,7 @@ Add hardware of the type `Dummy` in Domoticz. The interface will ask you for:
 | Data Timeout | Leave it `Disabled`
 
 Now call `/json.htm?type=hardware`. You will get something like:
-```
+```JSON
 {
    "result" : [
       {
