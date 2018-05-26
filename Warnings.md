@@ -19,6 +19,7 @@ Call `/json.htm?type=command&param=getSunRiseSet`. You will get something like:
    "title" : "getSunRiseSet"
 }
 ```
+As you can see most values do not include the date (like in `ServerTime`).
 
 ## Hardware
 Add hardware of the type `Dummy` in Domoticz. The interface will ask you for:
