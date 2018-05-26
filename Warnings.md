@@ -85,6 +85,7 @@ Above values are returned by the described URL's. Of course the undocumented URL
 The following url's are also used in this API but not documented by Domoticz:
 
 ### json.htm?type=command&param=checkforupdate
+Used in **Server**
 ```JSON
 {
    "DomoticzUpdateURL" : "http://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l",
@@ -97,6 +98,7 @@ The following url's are also used in this API but not documented by Domoticz:
 }
 ```
 ### json.htm?type=command&param=getversion
+Used in **Server**
 ```JSON
 {
    "DomoticzUpdateURL" : "http://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l",
@@ -114,7 +116,7 @@ The following url's are also used in this API but not documented by Domoticz:
 }
 ```
 ### json.htm?type=command&param=getconfig
-**Not used yet!!!**
+**Not used in Server yet!!!**
 ```JSON
 {
    "AllowWidgetOrdering" : true,
@@ -149,3 +151,11 @@ The following url's are also used in this API but not documented by Domoticz:
 **`EnableTabCustom` and `EnableTabProxy`**???<br/>
 **`EnableTabLights` == `Switches`** on the Setup > Settings > System # Active Menus page<br/>
 ### json.htm?type=command&param=deletehardware&idx=IDX
+Used in **Hardware**
+```JSON
+{
+   "status" : "OK",
+   "title" : "DeleteHardware"
+}
+```
+Will delete the specified hardware and related devices.
