@@ -146,6 +146,8 @@ The following url's are also used in this API but not documented by Domoticz:
 }
 ```
 **Be aware that `Latitude` and `Longitude` are returned as string values!!!**
+
 **`EnableTabCustom` and `EnableTabProxy`**???
+
 **`EnableTabLights` == `Switches` on the Setup > Settings > System # Active Menus page
 
