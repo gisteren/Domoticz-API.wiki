@@ -78,4 +78,36 @@ In the above example(s), the following values are not described in the Domoticz 
 | Hardware   | Extra
 | Device     | ActTime
 
+## Not documented url's 
+The following url's are also used in this API but not documented by Domoticz:
+
+### json.htm?type=command&param=checkforupdate
+```JSON
+{
+   "DomoticzUpdateURL" : "http://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l",
+   "HaveUpdate" : false,
+   "Revision" : 9501,
+   "SystemName" : "linux",
+   "status" : "OK",
+   "statuscode" : 3,
+   "title" : "CheckForUpdate"
+}
+```
+### json.htm?type=command&param=getversion
+```JSON
+{
+   "DomoticzUpdateURL" : "http://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l",
+   "HaveUpdate" : false,
+   "Revision" : 9501,
+   "SystemName" : "linux",
+   "UseUpdate" : true,
+   "build_time" : "2018-05-25 16:53:11",
+   "dzvents_version" : "2.4.5",
+   "hash" : "4eb1bc70",
+   "python_version" : "3.5.3 (default, Jan 19 2017, 14:11:04) \n[GCC 6.3.0 20170124]",
+   "status" : "OK",
+   "title" : "GetVersion",
+   "version" : "3.9501"
+}
+```
 
