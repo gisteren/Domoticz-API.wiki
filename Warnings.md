@@ -1,7 +1,7 @@
 During writing this API, I found out that the [Domoticz API/JSON URL's](https://www.domoticz.com/wiki/Domoticz_API/JSON_URL%27s) are not consequent. This page is to summarize these pitfalls for other developers.
 * [Server](#server)
 * [Hardware](#hardware)
-* [Undocumented functionality](#unknown-functionality)
+* [Undocumented URL's](#not-documented-urls)
 ## Server
 Call `/json.htm?type=command&param=getSunRiseSet`. You will get something like:
 ```JSON
