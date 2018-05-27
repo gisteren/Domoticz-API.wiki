@@ -1,3 +1,5 @@
+[Home](https://github.com/Xorfor/Domoticz-API/wiki) / Hardware / Hardware types
+
 | #       | Hardware type
 | :---    | :---
 | 12      | 1-Wire (System)
