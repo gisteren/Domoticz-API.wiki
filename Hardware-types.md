@@ -1,4 +1,4 @@
-[Home](https://github.com/Xorfor/Domoticz-API/wiki) / Hardware / Hardware types
+[Home](https://github.com/Xorfor/Domoticz-API/wiki) / [Hardware](https://github.com/Xorfor/Domoticz-API/wiki/Hardware) / Hardware types
 
 | #       | Hardware type
 | :---    | :---
