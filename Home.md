@@ -8,7 +8,7 @@ Welcome to the Python Domoticz-API Wiki!
 
 For extra detailed information look at:
 
-1. [Warnings](/Warnings)
+1. [Warnings](https://github.com/Xorfor/Domoticz-API/wiki/Warnings)
 
 
 
