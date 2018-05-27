@@ -101,7 +101,7 @@ Used in **Server**
 }
 ```
 ### json.htm?type=command&param=getversion
-Used in **Server**
+Used in [**Server**](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/server.py)
 ```JSON
 {
    "DomoticzUpdateURL" : "http://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l",
@@ -154,7 +154,7 @@ Used in **Server**
 **`EnableTabCustom` and `EnableTabProxy`**???<br/>
 **`EnableTabLights` == `Switches`** on the Setup > Settings > System # Active Menus page<br/>
 ### json.htm?type=command&param=deletehardware&idx=IDX
-Used in **Hardware**
+Used in [**Hardware**](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/hardware.py)
 ```JSON
 {
    "status" : "OK",
