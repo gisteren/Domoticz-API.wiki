@@ -18,18 +18,23 @@
 
 ### Subsytem
 The following subsystem can be used:
-```
-gcm
-http
-kodi
-lms
-nma
-prowl
-pushalot
-pushbullet
-pushover
-pushsafer
-```
+
+| Subsystem  | Description
+| :---       | :---
+| gcm        | Google Cloud Messaging
+| http       | Custom HTTP/Action
+| kodi       | Kodi Media Player
+| lms        | Logitech Media Server
+| nma        | NMA (Android)
+| prowl      | Prowl (iPhone/iPad)
+| pushalot   | Pushalot (Windows/Windows Phone)
+| pushbullet | Pushbullet
+| pushover   | Pushover (Android/iOs)
+| pushsafer  | Pushsafer (iOS/Android/Windows10) + ImageURL
+| telegram   | Telegram
+
+Check on Setup -> Settings: Notifications, for the correct setup for the notifications.
+
 ## Examples
 
 ```python
