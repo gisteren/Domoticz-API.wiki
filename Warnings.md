@@ -74,6 +74,67 @@ The following name/values are remarkable:
 
 In fact only `DataTimeout`, `Extra`([?](#unknown-functionality)), and `Type` return the expected values.
 
+## Device
+Call `/json.htm?type=devices`, and you get something like:
+
+```
+{
+   "ActTime" : 1527540034,
+   "AstrTwilightEnd" : "00:00",
+   "AstrTwilightStart" : "00:00",
+   ...
+   "Sunrise" : "05:29",
+   "Sunset" : "21:49",
+   "result" : [
+      {
+         "AddjMulti" : 1.0,
+         "AddjMulti2" : 1.0,
+         ...
+         "HardwareID" : 2,
+         "HardwareName" : "Dummy",
+         "HardwareType" : "Dummy (Does nothing, use for virtual switches only)",
+         "HardwareTypeVal" : 15,
+         "HaveTimeout" : true,
+         ...
+```
+As you can see, also some information about the hardware is give (only `HardwareID` should be enough). `HardwareID` is an integer and refers to the Hardware idx. But if you get `/json.htm?type=hardware` you will see:
+
+```
+{
+   "result" : [
+      {
+         "Address" : "",
+         "DataTimeout" : 0,
+         "Enabled" : "true",
+         "Extra" : "",
+         "Mode1" : 0,
+         "Mode2" : 0,
+         "Mode3" : 0,
+         "Mode4" : 0,
+         "Mode5" : 0,
+         "Mode6" : 0,
+         "Name" : "Dummy",
+         "Password" : "",
+         "Port" : 0,
+         "SerialPort" : "",
+         "Type" : 15,
+         "Username" : "",
+         "idx" : "2"
+      }
+   ],
+   "status" : "OK",
+   "title" : "Hardware"
+}
+```
+where idx is a string! Information gotten in the Device values compared to the Hardware values:
+
+| Hardware | Device          | Remarks
+| :---     | :---            | :---
+| idx      | HardwareID      | idx is a string, should be an integer like HardwareID
+| name     | HardwareName    | The same, so not usefull to have it in the Device values
+| -        | HardwareType    | The Hardware Type in the Domoticz GUI, should also be in Hardware
+| Type     | HardwareTypeVal | The same, so not usefull to have it in the Device values
+
 ## Notification
 Subsystem `telegram` is not on the list in the Domoticz API Wiki.
 It seems (according to the log) that notifications are send to `gcm`, `http` and `kodi`, also when they are disabled!!!
