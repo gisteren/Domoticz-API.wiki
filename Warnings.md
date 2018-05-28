@@ -78,7 +78,7 @@ In fact only `DataTimeout`, `Extra`([?](#unknown-functionality)), and `Type` ret
 ## Device
 Call `/json.htm?type=devices`, and you get something like:
 
-```
+```JSON
 {
    "ActTime" : 1527540034,
    "AstrTwilightEnd" : "00:00",
@@ -99,7 +99,7 @@ Call `/json.htm?type=devices`, and you get something like:
          ...
 ```
 But if you get `/json.htm?type=hardware` you will see:
-```
+```JSON
 {
    "result" : [
       {
