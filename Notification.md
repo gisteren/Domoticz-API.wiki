@@ -17,10 +17,11 @@
 | subsystem         | The notification method you want to use
 
 ### Subsytem
-The following subsystem can be used:
+The following subsystems can be used:
 
 | Subsystem  | Description
 | :---       | :---
+|            | If not specified, notification will be send to all subsystems (default).
 | gcm        | Google Cloud Messaging
 | http       | Custom HTTP/Action
 | kodi       | Kodi Media Player
