@@ -1,6 +1,7 @@
 During writing this API, I found out that the [Domoticz API/JSON URL's](https://www.domoticz.com/wiki/Domoticz_API/JSON_URL%27s) are not consequent. This page is to summarize these pitfalls for other developers.
 * [Server](#server)
 * [Hardware](#hardware)
+* [Device](#device)
 * [Notification](#notification)
 * [Unknown functionality](#unknown-functionality)
 * [Undocumented URL's](#undocumented-urls)
@@ -97,8 +98,7 @@ Call `/json.htm?type=devices`, and you get something like:
          "HaveTimeout" : true,
          ...
 ```
-As you can see, also some information about the hardware is give (only `HardwareID` should be enough). `HardwareID` is an integer and refers to the Hardware idx. But if you get `/json.htm?type=hardware` you will see:
-
+But if you get `/json.htm?type=hardware` you will see:
 ```
 {
    "result" : [
