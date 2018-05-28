@@ -1,7 +1,7 @@
 During writing this API, I found out that the [Domoticz API/JSON URL's](https://www.domoticz.com/wiki/Domoticz_API/JSON_URL%27s) are not consequent. This page is to summarize these pitfalls for other developers.
 * [Server](#server)
 * [Hardware](#hardware)
-* [Notifications](#notifications)
+* [Notification](#notification)
 * [Unknown functionality](#unknown-functionality)
 * [Undocumented URL's](#undocumented-urls)
 ## Server
@@ -74,7 +74,7 @@ The following name/values are remarkable:
 
 In fact only `DataTimeout`, `Extra`([?](#unknown-functionality)), and `Type` return the expected values.
 
-## Notifications
+## Notification
 Subsystem `telegram` is not on the list in the Domoticz API Wiki.
 It seems (according to the log) that notifications are send to `gcm`, `http` and `kodi`, also when they are disabled!!!
 
