@@ -76,6 +76,7 @@ In fact only `DataTimeout`, `Extra`([?](#unknown-functionality)), and `Type` ret
 
 ## Notifications
 Subsystem `telegram` is not on the list in the Domoticz API Wiki.
+It seems (according to the log) that notifications are send to `gcm`, `http` and `kodi`, also when they are disabled!!!
 
 ## Unknown functionality
 In the above example(s), the following values are not described in the Domoticz API Wiki:
