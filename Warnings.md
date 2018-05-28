@@ -1,6 +1,7 @@
 During writing this API, I found out that the [Domoticz API/JSON URL's](https://www.domoticz.com/wiki/Domoticz_API/JSON_URL%27s) are not consequent. This page is to summarize these pitfalls for other developers.
 * [Server](#server)
 * [Hardware](#hardware)
+* [Notifications](#notifications)
 * [Unknown functionality](#unknown-functionality)
 * [Undocumented URL's](#undocumented-urls)
 ## Server
@@ -73,8 +74,11 @@ The following name/values are remarkable:
 
 In fact only `DataTimeout`, `Extra`([?](#unknown-functionality)), and `Type` return the expected values.
 
+## Notifications
+Subsystem `telegram` is not on the list in the Domoticz API Wiki.
+
 ## Unknown functionality
-In the above example(s), the following values are not described in the Domoticz Wiki:
+In the above example(s), the following values are not described in the Domoticz API Wiki:
 
 | Class      | Attribute
 | :---       | :---
