@@ -94,7 +94,7 @@ The following url's are also used in this API but not documented by Domoticz:
 
 ### Server
 
-#### json.htm?type=command&param=checkforupdate
+#### /json.htm?type=command&param=checkforupdate
 Used in **Server**
 ```JSON
 {
@@ -107,7 +107,7 @@ Used in **Server**
    "title" : "CheckForUpdate"
 }
 ```
-#### json.htm?type=command&param=getversion
+#### /json.htm?type=command&param=getversion
 Used in [**Server**](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/server.py)
 ```JSON
 {
@@ -125,7 +125,7 @@ Used in [**Server**](https://github.com/Xorfor/Domoticz-API/blob/master/Domoticz
    "version" : "3.9501"
 }
 ```
-#### json.htm?type=command&param=getconfig
+#### /json.htm?type=command&param=getconfig
 **Not used in Server yet!!!**
 ```JSON
 {
@@ -161,7 +161,7 @@ Used in [**Server**](https://github.com/Xorfor/Domoticz-API/blob/master/Domoticz
 **`EnableTabCustom` and `EnableTabProxy`**???<br/>
 **`EnableTabLights` == `Switches`** on the Setup > Settings > System # Active Menus page<br/>
 
-#### json.htm?type=command&param=getlanguage
+#### /json.htm?type=command&param=getlanguage
 **Not used in Server yet!!!**
 ```JSON
 {
@@ -173,7 +173,7 @@ Used in [**Server**](https://github.com/Xorfor/Domoticz-API/blob/master/Domoticz
 
 ### Hardware
 
-#### json.htm?type=command&param=deletehardware&idx=IDX
+#### /json.htm?type=command&param=deletehardware&idx=IDX
 Used in [**Hardware**](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/hardware.py)
 ```JSON
 {
