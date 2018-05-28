@@ -1,5 +1,9 @@
 [Home](https://github.com/Xorfor/Domoticz-API/wiki) / Device
 
+## Methods
+
+## Properties
+
 ## Updating devices
 
 | Device/Sensor   | nvalue     | svalue     | Example
