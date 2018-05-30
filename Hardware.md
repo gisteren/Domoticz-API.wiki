@@ -6,7 +6,7 @@ Method     | Description                                  | Example
 :---       | :---                                         | :---
 \_\_init__ | Initializes the Hardware class               | hw = dom.Hardware(server, idx="180")<br/>hw = dom.Hardware(server, Type=15, Port=1, Name="Sensors1", Enabled="true")
 add        | This adds hardware to the system             | hw.add()
-exists     | Check whether the hardware exists            | if hw.exists(): ...
+exists     | Check whether the hardware exists            | if hw.exists():<br/>    …
 delete     | Deletes the hardware from Domoticz           | hw.delete()
 update     | Update the hardware in Domoticz              | hw.update()
 
