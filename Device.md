@@ -52,6 +52,7 @@
 | protected         |
 | sensortype        |
 | sensorunit        |
+| server            | Server class
 | shownotifications |
 | signallevel       |
 | subtype           |
