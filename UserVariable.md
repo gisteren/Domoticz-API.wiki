@@ -12,15 +12,16 @@
 
 ## Properties
 
-| Property   | Description
-| :---       | :---
-| api_status | Gives the the status of the latest call returned by Domoticz.
-| api_title  | Gives the title of the latest call returned by Domoticz.
-| idx        | Gives you the Idx value as can be found on the `User variables` page in Domoticz.
-| lastupdate | Date and time of the last update in Domoticz.
-| name       | Gets the name of the variable.
-| type       | To get the type of the variable. Look at [Variable types](#variable-types).
-| value      | To get or set the value of the variable.
+| Property        | Description
+| :---            | :---
+| api_status      | Gives the the status of the latest call returned by Domoticz.
+| api_title       | Gives the title of the latest call returned by Domoticz.
+| api_querystring | Querystring string used in the url from the last API call
+| idx             | Gives you the Idx value as can be found on the `User variables` page in Domoticz.
+| lastupdate      | Date and time of the last update in Domoticz.
+| name            | Gets the name of the variable.
+| type            | To get the type of the variable. Look at [Variable types](#variable-types).
+| value           | To get or set the value of the variable.
 
 ##### Variable types
 
