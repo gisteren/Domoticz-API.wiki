@@ -16,8 +16,11 @@ The following functies can be used:
 | version_minor  | Returns the API minor version.
 | version_micro  | Returns the API micro version.
 
-| Function       | Description
-| :---           | :---
-| os_command(command, options) | Execute an OS command. E.g. ```res = dom.os_command("/opt/vc/bin/vcgencmd", "measure_temp")```
+| Function                     | Description
+| :---                         | :---
+| os_command(command, options) | Execute an OS command. E.g. `res = dom.os_command("/opt/vc/bin/vcgencmd", "measure_temp")`. Returns the output of the OS command.
 | TempC2F(celsius)             | Converts the given temperature in degrees Celsius to degrees Fahrenheit.
 | TempF2C(fahrenheit)          | Converts the given temperature in degrees Fahrenheit to degrees Celsius.
+
+## Examples
+
