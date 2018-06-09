@@ -1,6 +1,6 @@
 [Home](https://github.com/Xorfor/Domoticz-API/wiki) / Utilities
 
-The following functies can be used:
+The following functions can be used:
 
 | Properties     | Description
 | :---           | :---
