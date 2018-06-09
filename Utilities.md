@@ -2,7 +2,7 @@
 
 The following functies can be used:
 
-| Function       | Description
+| Properties     | Description
 | :---           | :---
 | machine        | Returns the machine type, e.g. ```i386```. An empty string is returned if the value cannot be determined.
 | node           | Returns the computer's network name (may not be fully qualified!). An empty string is returned if the value cannot be determined.
