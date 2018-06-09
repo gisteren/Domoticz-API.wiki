@@ -89,8 +89,6 @@ drwxr-xr-x  4 pi pi 4096 Jun  9 22:49 .
 drwxr-xr-x 18 pi pi 4096 Aug 29  2017 ..
 drwxr-xr-x  3 pi pi 4096 Jun  9 23:19 DomoticzAPI
 -rwxr--r--  1 pi pi 7413 Apr 30 22:17 plugin.py
-drwxr-xr-x  2 pi pi 4096 May 23 21:07 __pycache__
--rwxr--r--  1 pi pi  229 May 18 20:21 sources.txt
 -rwxr--r--  1 pi pi 1919 May 30 18:42 test_device.py
 -rwxr--r--  1 pi pi  488 Jun  9 22:44 test_dom.py
 -rwxr--r--  1 pi pi 1321 May 28 19:16 test_hardware.py
