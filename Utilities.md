@@ -60,3 +60,42 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+
+### Result
+
+```
+DomoticzAPI version: 0.2.0
+System: Linux
+Machine: armv7l
+Node: Test
+Processor:
+OS Version: #1098 SMP Fri Mar 9 19:11:42 GMT 2018
+OS Release: 4.9.80-v7+
+Python version: 3.5.3
+-273.15 C = -459.66999999999996 F
+-40 C = -40.0 F
+0 C = 32.0 F
+20 C = 68.0 F
+100 C = 212.0 F
+
+
+-40 F = -40.0 C
+0 F = -17.77777777777778 C
+68 F = 20.0 C
+100 F = 37.77777777777778 C
+CPU temperature: 44.4
+ls: total 56
+drwxr-xr-x  4 pi pi 4096 Jun  9 22:49 .
+drwxr-xr-x 18 pi pi 4096 Aug 29  2017 ..
+drwxr-xr-x  3 pi pi 4096 Jun  9 23:19 DomoticzAPI
+-rwxr--r--  1 pi pi 7413 Apr 30 22:17 plugin.py
+drwxr-xr-x  2 pi pi 4096 May 23 21:07 __pycache__
+-rwxr--r--  1 pi pi  229 May 18 20:21 sources.txt
+-rwxr--r--  1 pi pi 1919 May 30 18:42 test_device.py
+-rwxr--r--  1 pi pi  488 Jun  9 22:44 test_dom.py
+-rwxr--r--  1 pi pi 1321 May 28 19:16 test_hardware.py
+-rwxr--r--  1 pi pi  920 May 28 14:30 test_notification.py
+-rwxr--r--  1 pi pi 1199 Jun  9 22:15 test_server.py
+-rwxr--r--  1 pi pi 2516 May 16 22:06 test_uservariable.py
+-rwxr--r--  1 pi pi 1183 Jun  9 22:49 test_utilities.py
+```
