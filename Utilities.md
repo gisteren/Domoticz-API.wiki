@@ -2,10 +2,17 @@
 
 The following functies can be used:
 
-| Function | Description
-| :---     | :---
-| TempC2F  | Converts the given temperature in degrees Celcius to degrees Fahrenheit
-| TempF2C  | Converts the given temperature in degrees Fahrenheit to degrees Celsius
+| Function       | Description
+| :---           | :---
+| machine        | Returns the machine type, e.g. 'i386'. An empty string is returned if the value cannot be determined.
+| node           | Returns the computer’s network name (may not be fully qualified!). An empty string is returned if the value cannot be determined.
+| os_version     | Returns the system’s release version, e.g. '#3 on degas'. An empty string is returned if the value cannot be determined.
+| os_release     | Returns the system’s release, e.g. '2.2.0' or 'NT' An empty string is returned if the value cannot be determined.
+| processor      | Returns the (real) processor name, e.g. 'armv7l'.
+| python_version | Returns the Python version as string 'major.minor.patchlevel'.
+| system         | Returns the system/OS name, e.g. 'Linux', 'Windows', or 'Java'. An empty string is returned if the value cannot be determined.
 
-
-
+| Function       | Description
+| :---           | :---
+| TempC2F        | Converts the given temperature in degrees Celsius to degrees Fahrenheit.
+| TempF2C        | Converts the given temperature in degrees Fahrenheit to degrees Celsius.
