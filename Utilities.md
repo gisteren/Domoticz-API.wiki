@@ -18,5 +18,6 @@ The following functies can be used:
 
 | Function       | Description
 | :---           | :---
-| TempC2F        | Converts the given temperature in degrees Celsius to degrees Fahrenheit.
-| TempF2C        | Converts the given temperature in degrees Fahrenheit to degrees Celsius.
+| os_command(command, options) | Execute an OS command. E.g. ```res = dom.os_command("/opt/vc/bin/vcgencmd", "measure_temp")```
+| TempC2F(celsius)             | Converts the given temperature in degrees Celsius to degrees Fahrenheit.
+| TempF2C(fahrenheit)          | Converts the given temperature in degrees Fahrenheit to degrees Celsius.
