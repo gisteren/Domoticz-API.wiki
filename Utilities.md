@@ -18,7 +18,7 @@ The following functies can be used:
 
 | Function                     | Description
 | :---                         | :---
-| os_command(command, options) | Execute an OS command. E.g. `res = dom.os_command("/opt/vc/bin/vcgencmd", "measure_temp")`. Returns the output of the OS command.
+| os_command(command, options) | Execute an OS command. E.g<br/>`res = dom.os_command("/opt/vc/bin/vcgencmd", "measure_temp")`<br/>Returns the output of the OS command.
 | TempC2F(celsius)             | Converts the given temperature in degrees Celsius to degrees Fahrenheit.
 | TempF2C(fahrenheit)          | Converts the given temperature in degrees Fahrenheit to degrees Celsius.
 
