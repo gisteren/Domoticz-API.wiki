@@ -9,7 +9,7 @@ The following functions can be used:
 | os_version     | Returns the system's release version, e.g. `#3 on degas`. An empty string is returned if the value cannot be determined.
 | os_release     | Returns the system's release, e.g. `2.2.0` or `NT` An empty string is returned if the value cannot be determined.
 | processor      | Returns the (real) processor name, e.g. `armv7l`.
-| python_version | Returns the Python version as string `major.minor.patchlevel`.
+| python_version | Returns the Python version as string `major.minor.micro`.
 | system         | Returns the system/OS name, e.g. `Linux`, `Windows`, or `Java`. An empty string is returned if the value cannot be determined.
 | version        | Returns the API version as string `major.minor.micro`.
 | version_major  | Returns the API major version.
