@@ -216,7 +216,7 @@ Not used. Already available (all?) in the standard Python plugin.
    "WebPassword" : "d8afef66ae4e850b306565e34333663e",
    "WebRemoteProxyIPs" : "",
    "WebTheme" : "default",
-   "WebUserName" : "arnoud",
+   "WebUserName" : "xxxxxxxxxx",
    "WeightUnit" : 0,
    "WindUnit" : 0,
    "cloudenabled" : true,
