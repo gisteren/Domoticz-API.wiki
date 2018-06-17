@@ -290,6 +290,7 @@ Not used yet. Nice to validate `subsystem` in the [Notification](https://github.
    "title" : "Notifications"
 }
 ```
+The notifiers `browser`, `clickatell` and `email` are not described. Reason?
 
 ### Hardware
 
