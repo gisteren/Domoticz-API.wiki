@@ -230,10 +230,12 @@ Differences between this call and Settings:
 | :---                     | :---                          | :---
 | ...Enabled               | ...Enabled                    | true/false: ""/1 (API), "0"/"1" (Settings)
 | other booleans           | other booleans                | true/false: ""/1 (API), "0"/"1" (Settings)
+| real values              | real values                   | API gives 'real' value. Setting gives *1000!
 | SendErrorsAsNotification | SendErrorNotifications        | 
 |                          | TempAway                      |
-| Costwater                | CostWater                     | API gives 'real' value. Setting gives *1000!
 |                          | ZWaveEnableNightlyNetworkHeal | 
+|                          | TempComfort                   | Settings: '22.0'
+|                          | TempHome                      | Settings: '20.0'
 
 #### /json.htm?type=notifications
 Not used yet. Nice to validate `subsystem` in the [Notification](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/notification.py) class.
