@@ -225,7 +225,7 @@ Not used. Already available (all?) in the standard Python plugin.
 }
 ```
 #### /json.htm?type=notifications
-Not used yet. Nice to validate `subsystem` in the `Notification` class.
+Not used yet. Nice to validate `subsystem` in the `[Notification](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/notification.py)` class.
 ```JSON
 {
    "notifiers" : [
