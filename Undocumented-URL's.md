@@ -6,6 +6,7 @@ The some of the following url's are also used in this API, but not documented by
 * [type=command&param=getversion](#jsonhtmtypecommandparamgetversion) (recently added in the API documentation)
 * [type=command&param=getconfig](#jsonhtmtypecommandparamgetconfig)
 * [type=command&param=getlanguage](#jsonhtmtypecommandparamgetlanguage)
+* [type=notifications](jsonhtmtypenotifications)
 * [type=settings](#jsonhtmtypesettings)
 
 ### Server
@@ -42,7 +43,7 @@ Used in [**Server**](https://github.com/Xorfor/Domoticz-API/blob/master/Domoticz
 }
 ```
 #### /json.htm?type=command&param=getconfig
-**Not used in Server yet!!!**
+Not used in Server yet!!!
 ```JSON
 {
    "AllowWidgetOrdering" : true,
@@ -78,7 +79,7 @@ Used in [**Server**](https://github.com/Xorfor/Domoticz-API/blob/master/Domoticz
 **`EnableTabLights` == `Switches`** on the Setup > Settings > System # Active Menus page<br/>
 
 #### /json.htm?type=command&param=getlanguage
-**Not used in Server yet!!!**
+Not used in Server yet!!!
 ```JSON
 {
    "language" : "en",
@@ -87,7 +88,7 @@ Used in [**Server**](https://github.com/Xorfor/Domoticz-API/blob/master/Domoticz
 }
 ```
 #### /json.htm?type=settings
-**Not used. Already available (all?) in the standard Python plugin
+Not used. Already available (all?) in the standard Python plugin.
 ```JSON
 {
    "AcceptNewHardware" : 1,
@@ -223,6 +224,73 @@ Used in [**Server**](https://github.com/Xorfor/Domoticz-API/blob/master/Domoticz
    "title" : "settings"
 }
 ```
+#### /json.htm?type=notifications
+Not used yet. Nice to validate `subsystem` in the `Notification` class.
+```JSON
+{
+   "notifiers" : [
+      {
+         "description" : "browser",
+         "name" : "browser"
+      },
+      {
+         "description" : "clickatell",
+         "name" : "clickatell"
+      },
+      {
+         "description" : "email",
+         "name" : "email"
+      },
+      {
+         "description" : "gcm",
+         "name" : "gcm"
+      },
+      {
+         "description" : "http",
+         "name" : "http"
+      },
+      {
+         "description" : "kodi",
+         "name" : "kodi"
+      },
+      {
+         "description" : "lms",
+         "name" : "lms"
+      },
+      {
+         "description" : "nma",
+         "name" : "nma"
+      },
+      {
+         "description" : "prowl",
+         "name" : "prowl"
+      },
+      {
+         "description" : "pushalot",
+         "name" : "pushalot"
+      },
+      {
+         "description" : "pushbullet",
+         "name" : "pushbullet"
+      },
+      {
+         "description" : "pushover",
+         "name" : "pushover"
+      },
+      {
+         "description" : "pushsafer",
+         "name" : "pushsafer"
+      },
+      {
+         "description" : "telegram",
+         "name" : "telegram"
+      }
+   ],
+   "status" : "OK",
+   "title" : "Notifications"
+}
+```
+
 ### Hardware
 
 #### /json.htm?type=command&param=deletehardware&idx=IDX
