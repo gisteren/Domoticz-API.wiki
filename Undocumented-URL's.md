@@ -6,7 +6,7 @@ The some of the following url's are also used in this API, but not documented by
 * [type=command&param=getversion](#jsonhtmtypecommandparamgetversion) (recently added in the API documentation)
 * [type=command&param=getconfig](#jsonhtmtypecommandparamgetconfig)
 * [type=command&param=getlanguage](#jsonhtmtypecommandparamgetlanguage)
-* [type=notifications](jsonhtmtypenotifications)
+* [type=notifications](#jsonhtmtypenotifications)
 * [type=settings](#jsonhtmtypesettings)
 
 ### Server
@@ -225,7 +225,7 @@ Not used. Already available (all?) in the standard Python plugin.
 }
 ```
 #### /json.htm?type=notifications
-Not used yet. Nice to validate `subsystem` in the `[Notification](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/notification.py)` class.
+Not used yet. Nice to validate `subsystem` in the [Notification](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/notification.py) class.
 ```JSON
 {
    "notifiers" : [
