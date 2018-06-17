@@ -2,11 +2,11 @@
 
 The some of the following url's are also used in this API, but not documented by Domoticz:
 
-* type=command&param=checkforupdate
-* type=command&param=getversion (recently added in the API documentation)
-* type=command&param=getconfig
-* type=command&param=getlanguage
-* type=settings
+* [type=command&param=checkforupdate](#jsonhtmtypecommandparamcheckforupdate)
+* [type=command&param=getversion](#jsonhtmtypecommandparamgetversion) (recently added in the API documentation)
+* [type=command&param=getconfig](#jsonhtmtypecommandparamgetconfig)
+* [type=command&param=getlanguage](#jsonhtmtypecommandparamgetlanguage)
+* [type=settings](#jsonhtmtypesettings)
 
 ### Server
 
