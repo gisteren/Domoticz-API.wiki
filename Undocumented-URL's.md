@@ -224,6 +224,17 @@ Not used. Already available (all?) in the standard Python plugin.
    "title" : "settings"
 }
 ```
+Differences between this call and Settings:
+
+| API                      | Settings                      | Difference
+| :---                     | :---                          | :---
+| ...Enabled               | ...Enabled                    | true/false: ""/1 (API), "0"/"1" (Settings)
+| other booleans           | other booleans                | true/false: ""/1 (API), "0"/"1" (Settings)
+| SendErrorsAsNotification | SendErrorNotifications        | 
+|                          | TempAway                      |
+| Costwater                | CostWater                     | API gives 'real' value. Setting gives *1000!
+|                          | ZWaveEnableNightlyNetworkHeal | 
+
 #### /json.htm?type=notifications
 Not used yet. Nice to validate `subsystem` in the [Notification](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/notification.py) class.
 ```JSON
