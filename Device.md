@@ -25,7 +25,9 @@
 | api_status        | The status ("OK" or "ERR") of the last API call for this device
 | api_title         | The title returned by the last API call
 | api_querystring   | The querystring from the last API call
+| barometer         |
 | batterylevel      |
+| cameraidx         |
 | customimage       |
 | data              |
 | description       |
