@@ -23,3 +23,4 @@
     * [Functions](https://github.com/Xorfor/Domoticz-API/wiki/Utilities#functions)
     * [Properties](https://github.com/Xorfor/Domoticz-API/wiki/Utilities#properties)
     * [Examples](https://github.com/Xorfor/Domoticz-API/wiki/Utilities#examples)
+* [Warnings](https://github.com/Xorfor/Domoticz-API/wiki/Warnings)
