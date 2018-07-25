@@ -1,5 +1,3 @@
-[Home](https://github.com/Xorfor/Domoticz-API/wiki) / Server
-
 ## Methods
 
 | Method     | Description                                  | Example
