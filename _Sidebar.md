@@ -1,6 +1,7 @@
 ## Domoticz-API
 * [Home](https://github.com/Xorfor/Domoticz-API/wiki)
 * Installation
+* How to use
 * Classes
   * [Server](./Server)
     * [Methods](./Server#methods)
