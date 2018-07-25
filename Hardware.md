@@ -1,5 +1,3 @@
-[Home](https://github.com/Xorfor/Domoticz-API/wiki) / Hardware
-
 ## Methods
 
 | Method         | Description                                  | Example
