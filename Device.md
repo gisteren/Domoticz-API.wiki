@@ -1,5 +1,3 @@
-[Home](https://github.com/Xorfor/Domoticz-API/wiki) / Device
-
 ## Methods
 | Method        | Description                              | Example
 | :---          | :---                                     | :---
