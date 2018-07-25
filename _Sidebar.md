@@ -1,4 +1,7 @@
 * [Home](https://github.com/Xorfor/Domoticz-API/wiki)
   * [Server](https://github.com/Xorfor/Domoticz-API/wiki/Server)
-* Hardware
-* Device
+  * [Hardware](https://github.com/Xorfor/Domoticz-API/wiki/Hardware)
+  * [Device](https://github.com/Xorfor/Domoticz-API/wiki/Device)
+  * [UserVariable](https://github.com/Xorfor/Domoticz-API/wiki/UserVariable)
+  * [Notification](https://github.com/Xorfor/Domoticz-API/wiki/Notification)
+  * [Utilities](https://github.com/Xorfor/Domoticz-API/wiki/Utilities)
