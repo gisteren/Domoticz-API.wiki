@@ -1,4 +1,3 @@
-[Home](https://github.com/Xorfor/Domoticz-API/wiki) / Notification
 ## Methods
 
 | Method     | Description                                  | Example
