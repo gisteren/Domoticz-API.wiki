@@ -1,4 +1,4 @@
-# Properties
+## Properties
 
 | Properties     | Description
 | :---           | :---
@@ -14,7 +14,7 @@
 | version_minor  | Returns the API minor version.
 | version_micro  | Returns the API micro version.
 
-# Functions
+## Functions
 | Function                     | Description
 | :---                         | :---
 | os_command(command, options) | Execute an OS command. E.g<br/>`res = dom.os_command("/opt/vc/bin/vcgencmd", "measure_temp")`<br/>Returns the output of the OS command.
