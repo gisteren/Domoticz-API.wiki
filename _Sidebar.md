@@ -2,7 +2,7 @@
 * [Home](https://github.com/Xorfor/Domoticz-API/wiki)
 * Installation
 * Classes
-  * [Server](./Server)
+  * [Server](./Server) - [source](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/server.py)
     * [Methods](./Server#methods)
     * [Properties](./Server#properties)
     * [Examples](./Server#examples)
