@@ -1,5 +1,8 @@
 * [Home](https://github.com/Xorfor/Domoticz-API/wiki)
   * [Server](https://github.com/Xorfor/Domoticz-API/wiki/Server)
+    * [Methods](https://github.com/Xorfor/Domoticz-API/wiki/Server#methods)
+    * [Properties](https://github.com/Xorfor/Domoticz-API/wiki/Server#properties)
+    * [Examples](https://github.com/Xorfor/Domoticz-API/wiki/Server#examples)
   * [Hardware](https://github.com/Xorfor/Domoticz-API/wiki/Hardware)
   * [Device](https://github.com/Xorfor/Domoticz-API/wiki/Device)
   * [UserVariable](https://github.com/Xorfor/Domoticz-API/wiki/UserVariable)
