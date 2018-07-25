@@ -1,3 +1,4 @@
+## Domoticz-API
 * [Home](https://github.com/Xorfor/Domoticz-API/wiki)
   * [Server](./Server)
     * [Methods](./Server#methods)
