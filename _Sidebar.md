@@ -26,10 +26,5 @@
     * [Functions](./Utilities#functions)
     * [Properties](./Utilities#properties)
     * [Examples](./Utilities#examples)
-* Sources
-  *  [server](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/server.py)
-  *  [hardware](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/hardware.py)
-  *  [device](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/device.py)
-  *  [uservariable](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/uservariable.py)
-  *  [notification](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/notification.py)
+* [Sources](https://github.com/Xorfor/Domoticz-API/tree/master/DomoticzAPI)
 * [Warnings](./Warnings)
