@@ -1,5 +1,5 @@
 * [Home](https://github.com/Xorfor/Domoticz-API/wiki)
-  * [Server](/Server)
+  * [Server](./Server)
     * [Methods](https://github.com/Xorfor/Domoticz-API/wiki/Server#methods)
     * [Properties](https://github.com/Xorfor/Domoticz-API/wiki/Server#properties)
     * [Examples](https://github.com/Xorfor/Domoticz-API/wiki/Server#examples)
