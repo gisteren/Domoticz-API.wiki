@@ -17,9 +17,6 @@
 | :---                  | :---
 | act_time              | ??? 
 | address               | To get or set the IP-address or hostname of your Domoticz installation.<br/>Default = 127.0.0.1
-| api_querystring       | Gives the latest call querystring used to access Domoticz.
-| api_status            | Gives the status of the latest call returned by Domoticz.
-| api_title             | Gives the title of the latest call returned by Domoticz.
 | astrtwilightend (*)   | Astronomical twilight start time. Format %H:%M
 | astrtwilightstart (*) | Astronomical twilight end time. Format %H:%M
 | build_time (*)        | Date time of the current Domoticz software
