@@ -1,3 +1,7 @@
+* [Methods](#methods)
+* [Properties](#properties)
+* [Examples](#examples)
+
 ## Methods
 
 | Method         | Description                                  | Example
