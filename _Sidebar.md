@@ -4,9 +4,6 @@
 * How to use
 * Classes
   * [Server](./Server)
-    * [Methods](./Server#methods)
-    * [Properties](./Server#properties)
-    * [Examples](./Server#examples)
   * [Hardware](./Hardware)
     * [Methods](./Hardware#methods)
     * [Properties](./Hardware#properties)
