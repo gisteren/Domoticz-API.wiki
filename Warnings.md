@@ -150,3 +150,6 @@ In the above example(s), the following values are not described in the Domoticz 
 | Device     | Message, seems to be extra information when error occurs? Only for devices?
 
 Above values are returned by the described URL's. Of course the undocumented URL's contain values with an unclear meaning.
+
+## Other
+If an error occurs, most calls to the Domoticz API/JSON URL's returns `status = ERR`. However calls to eg. the Raspberry Pi GPIO will return `status = "ERROR"`.
