@@ -1,6 +1,6 @@
-    * [Methods](#methods)
-    * [Properties](./Server#properties)
-    * [Examples](./Server#examples)
+* [Methods](#methods)
+* [Properties](./Server#properties)
+* [Examples](./Server#examples)
 
 ## Methods
 
