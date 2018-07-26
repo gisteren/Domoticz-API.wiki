@@ -19,7 +19,7 @@ The following properties are available in all classes, like Server, Device, etc.
 
 | Property              | Description
 | :---                  | :---
-| api_querystring       | Gives the latest call querystring used by this API to access Domoticz.
+| api_querystring       | Gives the latest call querystring used by this API to access Domoticz. Eg. "type=deletedevice&idx=29"
 | api_status            | Gives the status of the latest call returned by Domoticz. Like "OK" or "ERR".
 | api_title             | Gives the title of the latest call returned by Domoticz. Eg. "getSunRiseSet".
 
