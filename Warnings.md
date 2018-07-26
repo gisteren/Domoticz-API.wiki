@@ -152,4 +152,8 @@ In the above example(s), the following values are not described in the Domoticz 
 Above values are returned by the described URL's. Of course the undocumented URL's contain values with an unclear meaning.
 
 ## Other
-If an error occurs, most calls to the Domoticz API/JSON URL's returns `status = ERR`. However calls to eg. the Raspberry Pi GPIO will return `status = "ERROR"`.
+###status
+If an error occurs, most calls to the Domoticz API/JSON URL's returns `"status" : "ERR"`. However calls to eg. the Raspberry Pi GPIO will return `"status": "ERROR"`! 
+
+### message
+Sometimes a call to a Domoticz API/JSON URL's returns a `message`, like `"message" : "Switch already exists!"`. This information can be found in the property `api_message`.
