@@ -13,6 +13,7 @@ For extra detailed information look at:
 
 ## Common properties
 The following properties are available in all classes, like Server, Device, etc. The properties are added for debugging.
+
 | Property              | Description
 | :---                  | :---
 | api_querystring       | Gives the latest call querystring used to access Domoticz.
