@@ -8,6 +8,6 @@
   * [Device](./Device)
   * [UserVariable](./UserVariable)
   * [Notification](./Notification)
-  * [Utilities](./Utilities)
+* [Utilities](./Utilities)
 * [Sources](https://github.com/Xorfor/Domoticz-API/tree/master/DomoticzAPI)
 * [Warnings](./Warnings)
