@@ -4,6 +4,7 @@ During writing this API, I found out that the [Domoticz API/JSON URL's](https://
 * [Device](#device)
 * [Notification](#notification)
 * [Unknown functionality](#unknown-functionality)
+* [Other](#other)
 ## Server
 Call `/json.htm?type=command&param=getSunRiseSet`. You will get something like:
 ```JSON
