@@ -1,3 +1,7 @@
+* [Methods](#methods)
+* [Properties](#properties)
+* [Examples](#examples)
+
 ## Methods
 | Method        | Description                              | Example
 | :---          | :---                                     | :---
@@ -20,9 +24,6 @@
 | addjmulti2        |
 | addjvalue         |
 | addjvalue2        |
-| api_status        | The status ("OK" or "ERR") of the last API call for this device
-| api_title         | The title returned by the last API call
-| api_querystring   | The querystring from the last API call
 | barometer         |
 | batterylevel      |
 | cameraidx         |
