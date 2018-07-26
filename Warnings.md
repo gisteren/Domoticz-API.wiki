@@ -95,7 +95,6 @@ Call `/json.htm?type=devices`, and you get something like:
          "HardwareName" : "Dummy",
          "HardwareType" : "Dummy (Does nothing, use for virtual switches only)",
          "HardwareTypeVal" : 15,
-         "HaveTimeout" : true,
          ...
 ```
 But if you get `/json.htm?type=hardware` you will see:
