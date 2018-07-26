@@ -1,3 +1,7 @@
+    * [Methods](#methods)
+    * [Properties](./Server#properties)
+    * [Examples](./Server#examples)
+
 ## Methods
 
 | Method     | Description                                  | Example
