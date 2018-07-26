@@ -11,5 +11,12 @@ For extra detailed information look at:
 
 1. [Warnings](https://github.com/Xorfor/Domoticz-API/wiki/Warnings)
 
+## Common properties
+The following properties are available in all classes, like Server, Device, etc. The properties are added for debugging.
+| Property              | Description
+| :---                  | :---
+| api_querystring       | Gives the latest call querystring used to access Domoticz.
+| api_status            | Gives the status of the latest call returned by Domoticz. Like "OK" or "ERR".
+| api_title             | Gives the title of the latest call returned by Domoticz. Eg. "getSunRiseSet".
 
 
