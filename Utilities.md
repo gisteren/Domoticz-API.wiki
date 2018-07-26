@@ -1,3 +1,7 @@
+* [Functions](#functions)
+* [Properties](#properties)
+* [Examples](#examples)
+
 ## Functions
 | Function                     | Description
 | :---                         | :---
