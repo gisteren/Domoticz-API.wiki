@@ -153,7 +153,7 @@ Above values are returned by the described URL's. Of course the undocumented URL
 
 ## Other
 
-###status
+### status
 If an error occurs, most calls to the Domoticz API/JSON URL's returns `"status" : "ERR"`. However calls to eg. the Raspberry Pi GPIO will return `"status": "ERROR"`! 
 
 ### message
