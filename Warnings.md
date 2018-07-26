@@ -151,7 +151,14 @@ In the above example(s), the following values are not described in the Domoticz 
 Above values are returned by the described URL's. Of course the undocumented URL's contain values with an unclear meaning.
 
 ## Other
-
+In the response from the Domoticz API/JSON URL's, you will always see something like:
+```json
+{
+   ...
+   "status" : "OK",
+   "title" : "getSunRiseSet"
+}
+```
 ### status
 If an error occurs, most calls to the Domoticz API/JSON URL's returns `"status" : "ERR"`. However calls to eg. the Raspberry Pi GPIO will return `"status" : "ERROR"`! 
 
