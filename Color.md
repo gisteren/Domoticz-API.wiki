@@ -23,7 +23,7 @@
 ### Mode
 
 | Value                 | Description
-| ...:                  | :---
+| ---:                  | :---
 | 0                     | Illegal (None)
 | 1                     | White. Valid fields: none.
 | 2                     | White with color temperature. Valid fields: t
