@@ -12,14 +12,14 @@
 
 | Property | Set                | Description
 | :---     | :---               | :---
-| m        |                    | Mode [*](#mode)
-| t        | :heavy_check_mark: | Range: 0 .. 255, Color temperature (warm / cold ratio, 0 is coldest, 255 is warmest)
-| r        | :heavy_check_mark: | Range: 0 .. 255, Red level
-| g        | :heavy_check_mark: | Range: 0 .. 255, Green level
-| b        | :heavy_check_mark: | Range: 0 .. 255, Blue level
-| cw       | :heavy_check_mark: | Range: 0 .. 255, Cold white level
-| ww       | :heavy_check_mark: | Range: 0 .. 255, Warm white level (also used as level for monochrome white)
-| color    |                    | Gives color in Domoticz format, eg.: {"m":3,"t":0,"r":0,"g":0,"b":50,"cw":0,"ww":0}
+| m        |                    | Mode [*](#mode).
+| t        | :heavy_check_mark: | Range: 0 .. 255. Color temperature (cold/warm ratio, 0 is coldest, 255 is warmest).
+| r        | :heavy_check_mark: | Range: 0 .. 255. Red level.
+| g        | :heavy_check_mark: | Range: 0 .. 255. Green level.
+| b        | :heavy_check_mark: | Range: 0 .. 255. Blue level.
+| cw       | :heavy_check_mark: | Range: 0 .. 255. Cold white level.
+| ww       | :heavy_check_mark: | Range: 0 .. 255. Warm white level (also used as level for monochrome white).
+| color    |                    | Gives color in Domoticz format, eg.: {"m":3,"t":0,"r":0,"g":0,"b":50,"cw":0,"ww":0}.
 ### Mode
 
 | Value                 | Description
