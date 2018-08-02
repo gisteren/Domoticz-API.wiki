@@ -26,7 +26,7 @@
 | Value                 | Description
 | ---:                  | :---
 | 0                     | Illegal (None)
-| 1                     | White. Valid fields: none.
-| 2                     | White with color temperature. Valid fields: t
-| 3                     | Color. Valid fields: r, g, b.
-| 4                     | Custom (color + white). Valid fields: r, g, b, cw, ww, depending on device capabilities.
+| 1                     | White. Valid properties: none.
+| 2                     | White with color temperature. Valid properties: t
+| 3                     | Color. Valid properties: r, g, b.
+| 4                     | Custom (color + white). Valid properties: r, g, b, cw, ww, depending on device capabilities.
