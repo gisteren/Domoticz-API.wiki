@@ -21,6 +21,7 @@
 | ww:                   | Range: 0 .. 255, Warm white level (also used as level for monochrome white)
 
 ### Mode
+
 | Value                 | Description
 | ...:                  | :---
 | 0                     | Illegal (None)
