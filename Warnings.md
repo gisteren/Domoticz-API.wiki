@@ -1,4 +1,4 @@
-During writing this API, I found out that the [Domoticz API/JSON URL's](https://www.domoticz.com/wiki/Domoticz_API/JSON_URL%27s) are not consequent. This page is to summarize these pitfalls for other developers.
+During writing this API, I found out that the [Domoticz API/JSON URL's](https://www.domoticz.com/wiki/Domoticz_API/JSON_URL%27s) (handled by [WebServer.cpp](https://github.com/domoticz/domoticz/blob/development/main/WebServer.cpp)) are not consequent. This page is to summarize these pitfalls for other developers.
 * [Server](#server)
 * [Hardware](#hardware)
 * [Device](#device)
