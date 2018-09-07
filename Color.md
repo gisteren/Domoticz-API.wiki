@@ -12,7 +12,7 @@
 
 | Property | Set                | Description
 | :---     | :---               | :---
-| m        |                    | Mode [more...](#mode).
+| m        |                    | Mode: 0 ... 4 [more...](#mode).
 | t        | :heavy_check_mark: | Range: 0 ... 255. Color temperature (cold/warm ratio, 0 is coldest, 255 is warmest).
 | r        | :heavy_check_mark: | Range: 0 ... 255. Red level.
 | g        | :heavy_check_mark: | Range: 0 ... 255. Green level.
