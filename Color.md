@@ -30,3 +30,5 @@
 | 2                     | White with color temperature. Valid properties: t
 | 3                     | Color. Valid properties: r, g, b.
 | 4                     | Custom (color + white). Valid properties: r, g, b, cw, ww, depending on device capabilities.
+
+## Examples
