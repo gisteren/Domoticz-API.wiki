@@ -15,8 +15,10 @@
 | isSwitch      | Is device a switch?                      | if dev.isSwitch():<br/>    …
 | isThermometer | Is device a thermometer?                 | if dev.isThermometer():<br/>    … 
 | isHygrometer  | Is device is a hygrometer?               | if dev.isHygrometer():<br/>    …  
-| switch        | Put On, Off, or Toggle a switch          | dev.switch("Toggle") 
+| switch        | Put On, Off, or Toggle a switch          | dev.switch(dev.switchToggle)(a) 
 | update        | Update values of the Device              | dev.update(nvalue=0, svalue="2.1")
+
+(a) Used switchOn, switchOff or switchToggle
 
 ## Properties
 | Property          | Set                | Description
