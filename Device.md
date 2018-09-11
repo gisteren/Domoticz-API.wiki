@@ -19,55 +19,55 @@
 | update        | Update values of the Device              | dev.update(nvalue=0, svalue="2.1")
 
 ## Properties
-| Property          | Description
-| :---              | :---
-| addjmulti         |
-| addjmulti2        |
-| addjvalue         |
-| addjvalue2        |
-| barometer         |
-| batterylevel      |
-| cameraidx         |
-| customimage       |
-| data              |
-| description       |
-| dimmertype        |
-| favorite          | To add or remove a device from Dashboard
-| hardware          | Hardware class 
-| havedimmer        |
-| havegroupcmd      |
-| havetimeout       |
-| humidity          |
-| id                |
-| idx               |
-| image             |
-| internalstate     |
-| issubdevice       |
-| lastupdate        |
-| level             |
-| levelint          |
-| maxdimlevel       |
-| name              | To get or set the name of the device
-| notifications     |
-| planid            |
-| planids           |
-| protected         |
-| sensortype        |
-| sensorunit        |
-| server            | Server class
-| shownotifications |
-| signallevel       |
-| subtype           |
-| temp              |
-| timers            |
-| title             |
-| type              |
-| typeimg           |
-| unit              |
-| used              | To add or remove a device from the tabs
-| voltage           |
-| xoffset           |
-| yoffset           |
+| Property          | Set                | Description
+| :---              | :---               | :---
+| addjmulti         |                    |
+| addjmulti2        |                    |
+| addjvalue         |                    |
+| addjvalue2        |                    |
+| barometer         |                    |
+| batterylevel      |                    |
+| cameraidx         |                    |
+| customimage       |                    |
+| data              |                    |
+| description       |                    |
+| dimmertype        |                    |
+| favorite          | :heavy_check_mark: | To add or remove a device from Dashboard
+| hardware          |                    | Hardware class     
+| havedimmer        |                    |
+| havegroupcmd      |                    |
+| havetimeout       |                    |
+| humidity          |                    |
+| id                |                    |
+| idx               |                    |
+| image             |                    |
+| internalstate     |                    |
+| issubdevice       |                    |
+| lastupdate        |                    |
+| level             | :heavy_check_mark: |
+| levelint          |                    |
+| maxdimlevel       |                    |
+| name              | :heavy_check_mark: | To get or set the name of the device
+| notifications     |                    |
+| planid            |                    |
+| planids           |                    |
+| protected         |                    |
+| sensortype        |                    |
+| sensorunit        |                    |
+| server            |                    | Server class
+| shownotifications |                    |
+| signallevel       |                    |
+| subtype           |                    |
+| temp              |                    |
+| timers            |                    |
+| title             |                    |
+| type              |                    |
+| typeimg           |                    |
+| unit              |                    |
+| used              | :heavy_check_mark: | To add or remove a device from the tabs
+| voltage           |                    |
+| xoffset           |                    |
+| yoffset           |                    |
 
 ## Updating devices
 | Device/Sensor   | nvalue     | svalue     | Example
