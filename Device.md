@@ -20,7 +20,9 @@
 
 #### Notes
 **_(a)_** Used switchOn, switchOff or switchToggle
+
 **_(b)_** Updating devices
+
 | Device/Sensor   | nvalue     | svalue     | Example
 | :---            | :---       | :---       | :--- 
 | Temperature     | 0          | TEMP       | dev.update(0, "20.3")
