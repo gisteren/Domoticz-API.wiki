@@ -16,10 +16,16 @@
 | isThermometer | Is device a thermometer?                 | if dev.isThermometer():<br/>    … 
 | isHygrometer  | Is device is a hygrometer?               | if dev.isHygrometer():<br/>    …  
 | switch        | Put On, Off, or Toggle a switch          | dev.switch(dev.switchToggle)**[_(a)_](#notes)** 
-| update        | Update values of the Device              | dev.update(nvalue=0, svalue="2.1")
+| update        | Update values of the Device              | dev.update(nvalue=0, svalue="2.1")**[_(b)_](#notes)**
 
 #### Notes
 **_(a)_** Used switchOn, switchOff or switchToggle
+**_(b)_** Updating devices
+| Device/Sensor   | nvalue     | svalue     | Example
+| :---            | :---       | :---       | :--- 
+| Temperature     | 0          | TEMP       | dev.update(0, "20.3")
+| Humidity        | HUM        | HUM_STAT   | dev.update(45, "2")
+| Barometer       | BAR        | BAR_FOR    | dev.update(1020, "3")
 
 ## Properties
 | Property          | Set                | Description
@@ -72,9 +78,6 @@
 | xoffset           |                    |
 | yoffset           |                    |
 
-## Updating devices
-| Device/Sensor   | nvalue     | svalue     | Example
-| :---            | :---       | :---       | :--- 
-| Temperature     | 0          | TEMP       | dev.update(0, "20.3")
-| Humidity        | HUM        | HUM_STAT   | dev.update(45, "2")
-| Barometer       | BAR        | BAR_FOR    | dev.update(1020, "3")
+## Examples
+
+
