@@ -29,7 +29,7 @@
 | Humidity        | HUM        | HUM_STAT   | dev.update(45, "2")
 | Barometer       | BAR        | BAR_FOR    | dev.update(1020, "3")
 
-## Properties**[_(p1)_](#propertynotes)**
+## Properties **[_(p1)_](#propertynotes)**
 | Property          | Set                | Description
 | :---              | :---               | :---
 | addjmulti         |                    |
