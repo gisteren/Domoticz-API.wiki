@@ -15,13 +15,13 @@
 | isSwitch      | Is device a switch?                      | if dev.isSwitch():<br/>    …
 | isThermometer | Is device a thermometer?                 | if dev.isThermometer():<br/>    … 
 | isHygrometer  | Is device is a hygrometer?               | if dev.isHygrometer():<br/>    …  
-| switch        | Put On, Off, or Toggle a switch          | dev.switch(dev.switchToggle)**[_(a)_](#notes)** 
-| update        | Update values of the Device              | dev.update(nvalue=0, svalue="2.1")**[_(b)_](#notes)**
+| switch        | Put On, Off, or Toggle a switch          | dev.switch(dev.switchToggle)**[_(m1)_](#methodnotes)** 
+| update        | Update values of the Device              | dev.update(nvalue=0, svalue="2.1")**[_(m2)_](#methodnotes)**
 
-#### Notes
-**_(a)_** Used switchOn, switchOff or switchToggle
+#### Mothod notes
+**_(m1)_** Used switchOn, switchOff or switchToggle
 
-**_(b)_** Updating devices
+**_(m2)_** Updating devices
 
 | Device/Sensor   | nvalue     | svalue     | Example
 | :---            | :---       | :---       | :--- 
@@ -29,7 +29,7 @@
 | Humidity        | HUM        | HUM_STAT   | dev.update(45, "2")
 | Barometer       | BAR        | BAR_FOR    | dev.update(1020, "3")
 
-## Properties
+## Properties**[_(p1)_](#propertynotes)**
 | Property          | Set                | Description
 | :---              | :---               | :---
 | addjmulti         |                    |
@@ -39,6 +39,13 @@
 | barometer         |                    |
 | batterylevel      |                    |
 | cameraidx         |                    |
+| chill             |                    |
+| color             | :heavy_check_mark: | Color settings for a switch (light)
+| counter           |                    |
+| counterdeliv      |                    |
+| counterdelivtoday |                    |
+| countertoday      |                    |
+| current           |                    |
 | customimage       |                    |
 | data              |                    |
 | description       |                    |
@@ -79,6 +86,9 @@
 | voltage           |                    |
 | xoffset           |                    |
 | yoffset           |                    |
+
+#### Property notes
+**_(p1)_** This list may be not complete!!!
 
 ## Examples
 
