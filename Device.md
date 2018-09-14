@@ -22,6 +22,7 @@
 **_(m1)_** Used switchOn, switchOff or switchToggle
 
 **_(m2)_** Updating devices
+
 | Device/Sensor                      | nvalue     | svalue                                  | Example
 | :---                               | :---       | :---                                    | :--- 
 | Alert sensor                       | LEVEL      | TEXT                                    |
