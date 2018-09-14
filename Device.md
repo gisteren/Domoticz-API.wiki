@@ -18,16 +18,36 @@
 | switch        | Put On, Off, or Toggle a switch          | dev.switch(dev.switchToggle) **[_(m1)_](#methodnotes)** 
 | update        | Update values of the Device              | dev.update(nvalue=0, svalue="2.1") **[_(m2)_](#methodnotes)**
 
-#### Mothod notes
+#### Method notes
 **_(m1)_** Used switchOn, switchOff or switchToggle
 
 **_(m2)_** Updating devices
-
-| Device/Sensor   | nvalue     | svalue     | Example
-| :---            | :---       | :---       | :--- 
-| Temperature     | 0          | TEMP       | dev.update(0, "20.3")
-| Humidity        | HUM        | HUM_STAT   | dev.update(45, "2")
-| Barometer       | BAR        | BAR_FOR    | dev.update(1020, "3")
+| Device/Sensor                      | nvalue     | svalue                                  | Example
+| :---                               | :---       | :---                                    | :--- 
+| Alert sensor                       | LEVEL      | TEXT                                    |
+| Barometer                          | BAR        | BAR_FOR                                 | dev.update(1020, "3")
+| Counter                            |            | COUNTER                                 |
+| Custom sensor                      | 0          | VALUE                                   |
+| Distance                           | 0          | DISTANCE                                |
+| Electricity (instant and counter)  | 0          | POWER;ENERGY                            |
+| Electricity Current/Ampere 3 Phase | 0          | Ampere_1;=Ampere_2;=Ampere_3;           |
+| Electricity P1 smart meter         | 0          | USAGE1;USAGE2;RETURN1;RETURN2;CONS;PROD |
+| Gas                                | 0          | USAGE                                   |
+| Humidity                           | HUM        | HUM_STAT                                | dev.update(45, "2")
+| Lux                                |            | LUX                                     |
+| Moisture (Soil)                    | MOISTURE   |                                         |
+| Percentage                         | 0          | PERCENTAGE                              |
+| Pressure                           | 0          | BAR                                     |
+| Rain                               | 0          | RAINRATE;RAINCOUNTER                    |
+| Temperature                        | 0          | TEMP                                    | dev.update(0, "20.3")
+| Temperature/humidity               | 0          | TEMP;HUM;HUM_STAT                       |  
+| Temperature/humidity/barometer     | 0          | TEMP;HUM;HUM_STAT;BAR;BAR_FOR           |
+| Temperature/barometer              | 0          | TEMP;BAR;BAR_FOR;ALTITUDE               |
+| Text                               | 0          | TEXT                                    |
+| UV                                 | 0          | UV;TEMP                                 |
+| Visibility                         | 0          | VISIBILITY                              |
+| Voltage                            | 0          | VOLTAGE                                 |
+| Wind                               | 0          | BEARING;DIRECTION;WS;WG;TEMP;CHILL      | 
 
 ## Properties **[_(p1)_](#propertynotes)**
 | Property          | Set                | Description
