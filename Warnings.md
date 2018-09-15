@@ -134,6 +134,10 @@ where idx is a string! Information gotten in the Device values compared to the H
 | -        | HardwareType    | The Hardware Type in the Domoticz GUI, should also be in Hardware
 | Type     | HardwareTypeVal | The same, so not usefull to have it in the Device values
 
+In this API, the next undocumented url is used:
+```
+type=command&param=resetsecuritystatus&idx=IDX&switchcmd=VALUE
+```
 ## Notification
 Subsystem `telegram` is not on the list in the Domoticz API Wiki.
 It seems (according to the log) that notifications are send to `gcm`, `http` and `kodi`, also when they are disabled!!!
