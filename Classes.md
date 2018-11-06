@@ -5,3 +5,4 @@ The following classes are defined in this API:
 * [UserVariable](./UserVariable)
 * [Notification](./Notification)
 * [Color](./Color)
+* RoomPlan
