@@ -5,6 +5,7 @@
 ## Functions
 | Function                     | Description
 | :---                         | :---
+| Bearing2Status(d)            | Convert bearing in degrees to a direction ("N", or "SE")
 | os_command(command, options) | Execute an OS command. E.g<br/>`res = dom.os_command("/opt/vc/bin/vcgencmd", "measure_temp")`<br/>Returns the output of the OS command.
 | TempC2F(celsius)             | Converts the given temperature in degrees Celsius to degrees Fahrenheit.
 | TempF2C(fahrenheit)          | Converts the given temperature in degrees Fahrenheit to degrees Celsius.
