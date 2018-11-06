@@ -15,7 +15,7 @@
 
 | Property              | Set  | Description
 | :---                  | :--- | :---
-| act_time              | ??? |
+| act_time              || ???
 | address               | ✔️ | IP-address or hostname of your Domoticz installation.<br/>Default = 127.0.0.1
 | astrtwilightend (*)   || Astronomical twilight start time. Format %H:%M
 | astrtwilightstart (*) || Astronomical twilight end time. Format %H:%M
