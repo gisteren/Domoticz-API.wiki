@@ -2,7 +2,6 @@
 * [Home](https://github.com/Xorfor/Domoticz-API/wiki)
 * Installation
 * How to use
-  * Examples
 * Classes
   * [Server](./Server)
   * [Hardware](./Hardware)
