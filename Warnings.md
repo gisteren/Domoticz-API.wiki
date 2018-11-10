@@ -167,3 +167,35 @@ If an error occurs, most calls to the Domoticz API/JSON URL's returns `"status" 
 
 ### message
 Sometimes a call to a Domoticz API/JSON URL's returns a `message`, like `"message" : "Switch already exists!"`. This information can be found in the property `api_message`.
+
+### Icons
+```
+/json.htm?type=custom_light_icons
+```
+returns
+```json
+{
+   "result" : [
+      {
+         "description" : "Alarm",
+         "idx" : 13,
+         "imageSrc" : "Alarm",
+         "text" : "Alarm"
+      },
+      {
+         "description" : "Device that controls audio",
+         "idx" : 5,
+         "imageSrc" : "Amplifier",
+         "text" : "Amplifier"
+      },
+. . .
+      {
+         "description" : "Water",
+         "idx" : 11,
+         "imageSrc" : "Water",
+         "text" : "Water"
+       }
+   ],
+   "status" : "OK"
+}
+```
