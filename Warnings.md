@@ -188,7 +188,7 @@ returns
          "imageSrc" : "Amplifier",
          "text" : "Amplifier"
       },
-...
+      ...
       {
          "description" : "Water",
          "idx" : 11,
