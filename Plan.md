@@ -10,13 +10,13 @@
 
 ## Properties
 
-| Property | Set                | Description
-| :---     | :---               | :---
-| devices  |                    | Number of devices in the room plan
-| idx      |                    | Unique identifier of this plan, found as planid in the [Device](./Device) class
-| name     |                    | Name of the plan
-| order    |                    | Order for sorting the plans
-| server   | :heavy_check_mark: | To get or set the [Server](./Server) class for this hardware.
+| Property | Set  | Description
+| :---     | :--- | :---
+| devices  |      | Number of devices in the room plan.
+| idx      |      | Unique identifier of this plan, found as planid in the [Device](./Device) class.
+| name     |      | Name of the plan.
+| order    |      | Order for sorting the plans.
+| server   |      | The [Server](./Server) class for this plan.
 
 ## Example
 ```python
