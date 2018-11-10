@@ -86,14 +86,14 @@
 | level             | :heavy_check_mark: |
 | levelint          |                    |
 | maxdimlevel       |                    |
-| name              | :heavy_check_mark: | To get or set the name of the device
+| name              | :heavy_check_mark: | To get or set the name of the device.
 | notifications     |                    |
-| planid            |                    | (Room) [Plan](./Plan) idx
+| planid            |                    | (Room) [Plan](./Plan) idx.
 | planids           |                    |
 | protected         |                    |
 | sensortype        |                    |
 | sensorunit        |                    |
-| server            |                    | [Server](./Server) class
+| server            | :heavy_check_mark: | To get or set the [Server](./Server) class for this hardware.
 | shownotifications |                    |
 | signallevel       |                    |
 | subtype           |                    |
