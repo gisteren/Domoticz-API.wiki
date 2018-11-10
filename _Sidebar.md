@@ -6,7 +6,7 @@
   * [Server](./Server)
   * [Hardware](./Hardware)
   * [Device](./Device)
-  * RoomPlan
+  * [Plan](./Plan)
   * [UserVariable](./UserVariable)
   * [Notification](./Notification)
   * [Color](./Color)
