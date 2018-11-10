@@ -33,7 +33,7 @@
 | password          | To get or set the value for password.
 | port              | To get or set the value for port.
 | serialport        | To get or set the value for serialport.
-| server            | To get or set the Domoticz server for this hardware.
+| server            | To get or set the [Server](./Server) class for this hardware.
 | type (*)          | To get or set the value for type.
 | type_description  | To get the Hardware Type as listed in the Domoticz GUI. Only available when a Device is added!
 | username          | To get or set the value for username.
