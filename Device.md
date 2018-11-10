@@ -88,12 +88,12 @@
 | maxdimlevel       |                    |
 | name              | :heavy_check_mark: | To get or set the name of the device
 | notifications     |                    |
-| planid            |                    |
+| planid            |                    | (Room) [Plan](./Plan) idx
 | planids           |                    |
 | protected         |                    |
 | sensortype        |                    |
 | sensorunit        |                    |
-| server            |                    | Server class
+| server            |                    | [Server](./Server) class
 | shownotifications |                    |
 | signallevel       |                    |
 | subtype           |                    |
