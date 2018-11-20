@@ -83,19 +83,25 @@ Call `/json.htm?type=devices`, and you get something like:
    "ActTime" : 1527540034,
    "AstrTwilightEnd" : "00:00",
    "AstrTwilightStart" : "00:00",
-   ...
+   .
+   .
+   .
    "Sunrise" : "05:29",
    "Sunset" : "21:49",
    "result" : [
       {
          "AddjMulti" : 1.0,
          "AddjMulti2" : 1.0,
-         ...
+         .
+         .
+         .
          "HardwareID" : 2,
          "HardwareName" : "Dummy",
          "HardwareType" : "Dummy (Does nothing, use for virtual switches only)",
          "HardwareTypeVal" : 15,
-         ...
+         .
+         .
+         .
 ```
 But if you get `/json.htm?type=hardware` you will see:
 ```JSON
@@ -188,7 +194,9 @@ returns
          "imageSrc" : "Amplifier",
          "text" : "Amplifier"
       },
-      ...
+      .
+      .
+      .
       {
          "description" : "Water",
          "idx" : 11,
