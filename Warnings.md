@@ -83,9 +83,9 @@ Call `/json.htm?type=devices`, and you get something like:
    "ActTime" : 1527540034,
    "AstrTwilightEnd" : "00:00",
    "AstrTwilightStart" : "00:00",
-   .
-   .
-   .
+   -
+   -
+   -
    "Sunrise" : "05:29",
    "Sunset" : "21:49",
    "result" : [
