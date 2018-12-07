@@ -1,11 +1,6 @@
 This class is used to call the Domoticz API/JSON URL's. API is available in:
 
 * [Server](./Server)
-* [Hardware](./Hardware)
-* [Device](./Device)
-* [Plan](./Plan)
-* [UserVariable](./UserVariable)
-* [Notification](./Notification)
 
 ## Class
 
