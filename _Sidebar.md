@@ -10,6 +10,7 @@
   * [UserVariable](./UserVariable)
   * [Notification](./Notification)
   * [Color](./Color)
+  * [API](./API)
 * [Utilities](./Utilities)
 * [Sources](https://github.com/Xorfor/Domoticz-API/tree/master/DomoticzAPI)
 * [Warnings](./Warnings)
