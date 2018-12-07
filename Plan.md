@@ -6,7 +6,8 @@
 
 | Method         | Description                                  | Example
 | :---           | :---                                         | :---
-| **\_\_init__** | Initializes the Plan class                  | plan = dom.Plan( ... )
+| **\_\_init__** | Initializes the Plan class                   | plan = dom.Plan( ... )
+| exists         | Check whether the Plan exists                | if plan.exists():<br/>&nbsp;&nbsp;&nbsp;&nbsp;…
 
 ## Properties
 
