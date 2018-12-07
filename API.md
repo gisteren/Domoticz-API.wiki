@@ -31,6 +31,6 @@ The following properties are available in the API class.
 | message     | ✔️ | Gives the message, sometimes returned by Domoticz.
 | querystring | ✔️ | Gives the latest querystring used by this API call to access Domoticz. Eg: `type=deletedevice&idx=29`
 | payload     || The 'result' part of the Domoticz response
-| status      | ✔️ | Gives the status of the latest call returned by Domoticz. "OK" or "ERR".
+| status      | ✔️ | Gives the status of the latest call returned by Domoticz. `OK` or `ERR`.
 | title       | ✔️ | Gives the title of the latest call returned by Domoticz. Eg: `getSunRiseSet`
 | url         || The full url of the Domoticz API/JSON call. Eg: `http://localhost:8080/json.htm?type=command&param=getSunRiseSet`
