@@ -1,3 +1,7 @@
+This class is used to define the Domoticz server.
+
+# Class
+
 * [Methods](#methods)
 * [Properties](#properties)
 * [Examples](#examples)
