@@ -1,12 +1,12 @@
 This class is used to define the Domoticz server.
 
-# Class
+## Class
 
 * [Methods](#methods)
 * [Properties](#properties)
 * [Examples](#examples)
 
-## Methods
+### Methods
 
 | Method     | Description                                  | Example
 | :---       | :---                                         | :---
@@ -15,7 +15,7 @@ This class is used to define the Domoticz server.
 | reboot     | Reboot system                                | server.reboot()
 | shutdown   | Shutdown system                              | server.shutdown()
 
-## Properties
+### Properties
 
 | Property              | Set  | Description
 | :---                  | :--- | :---
@@ -45,9 +45,9 @@ This class is used to define the Domoticz server.
 
 (*) These properties have also a *_dt (eg. `sunrise_dt`) equivalent, which returns a datetime object instead of a string.
 
-## Examples
+### Examples
 
-### Script
+#### Script
 
 ```python
 #!/usr/bin/env python
@@ -79,7 +79,7 @@ if __name__ == "__main__":
     main()
 ```
 
-### Output
+#### Output
 
 ```
 $ python3 test_server.py
