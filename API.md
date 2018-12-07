@@ -1,9 +1,31 @@
+This class is used to call the Domoticz API/JSON URL's. 
+
+* [Constants](#constants)
+* [Methods](#methods)
+* [Properties](#properties)
+
+## Constants
+
+| Constant   | Value
+| :---       | :---
+| ERR        | "ERR"
+| OK         | "OK"
+
+## Methods
+
+| Method     | Description                                  | Example
+| :---       | :---                                         | :---
+| \_\_init__ | Initializes the API class                    | api = dom.API(server)
+| call       | This method will call Domoticz               | api.call("type=deletedevice&idx=29")
+
 ## Properties
 The following properties are available in the API class.
 
-| Property          | Description
-| :---              | :---
-| message           | Gives the message, sometimes returned by Domoticz.
-| querystring       | Gives the latest call querystring used by this API to access Domoticz. Eg. "type=deletedevice&idx=29"
-| status            | Gives the status of the latest call returned by Domoticz. Like "OK" or "ERR".
-| title             | Gives the title of the latest call returned by Domoticz. Eg. "getSunRiseSet".
+| Property    | Set  | Description
+| :---        | :--- | :---
+| data        || The complete response from Domoticz
+| message     | ✔️ | Gives the message, sometimes returned by Domoticz.
+| querystring | ✔️ | Gives the latest call full querystring used by this API to access Domoticz. Eg. "type=deletedevice&idx=29"
+| payload     || The 'result' part of the Domoticz response
+| status      | ✔️ | Gives the status of the latest call returned by Domoticz. "OK" or "ERR".
+| title       | ✔️ | Gives the title of the latest call returned by Domoticz. Eg. "getSunRiseSet".
