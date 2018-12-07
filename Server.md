@@ -21,6 +21,7 @@ This class is used to define the Domoticz server.
 | :---                  | :--- | :---
 | act_time              || ???
 | address               | ✔️ | IP-address or hostname of your Domoticz installation.<br/>Default = 127.0.0.1
+| api                   || [API](./API) class
 | astrtwilightend (*)   || Astronomical twilight start time. Format %H:%M
 | astrtwilightstart (*) || Astronomical twilight end time. Format %H:%M
 | build_time (*)        ||  Date time of the current Domoticz software
