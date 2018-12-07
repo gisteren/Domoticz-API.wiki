@@ -9,7 +9,7 @@ The following methods are used in the classes Hardware, Device, and UserVariable
 
 | Method     | Description
 | :---       | :---
-| add        | Will add Hardware, Device or User Variable to Domoticz.
-| delete     | Delete Hardware, Device or User Variable in Domoticz
-| exists     | Will check whether the Hardware, [Plan](./Plan), Device or User Variable already exists in Domoticz.
-| update     | Update values from Hardware, Device or User Variable in Domoticz.
+| add        | Will add [Hardware](./Hardware), [Device ](./Device) or User Variable to Domoticz.
+| delete     | Delete [Hardware](./Hardware), [Device ](./Device) or User Variable in Domoticz
+| exists     | Will check whether the [Hardware](./Hardware), [Plan](./Plan), [Device ](./Device) or User Variable already exists in Domoticz.
+| update     | Update values from [Hardware](./Hardware), [Device ](./Device) or User Variable in Domoticz.
