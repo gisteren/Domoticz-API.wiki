@@ -7,25 +7,27 @@ This class is used to call the Domoticz API/JSON URL's. API is available in:
 * [UserVariable](./UserVariable)
 * [Notification](./Notification)
 
+## Class
+
 * [Constants](#constants)
 * [Methods](#methods)
 * [Properties](#properties)
 
-## Constants
+### Constants
 
 | Constant   | Value
 | :---       | :---
 | ERR        | "ERR"
 | OK         | "OK"
 
-## Methods
+### Methods
 
 | Method     | Description                                  | Example
 | :---       | :---                                         | :---
 | \_\_init__ | Initializes the API class                    | api = dom.API(server)
 | call       | This method will call Domoticz               | api.call("type=deletedevice&idx=29")
 
-## Properties
+### Properties
 The following properties are available in the API class.
 
 | Property    | Set  | Description
