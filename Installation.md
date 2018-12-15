@@ -1,3 +1,5 @@
+## Installation
+
 To install the DomoticzAPI package:
 
 `sudo pip3 install .`
@@ -5,6 +7,8 @@ To install the DomoticzAPI package:
 or
 
 `sudo python3 setup.py install`
+
+## Remove
 
 To remove the DomoticzAPI package:
 
