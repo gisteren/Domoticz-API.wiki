@@ -4,4 +4,4 @@ To install the DomoticzAPI package:
 
 To remove the DomoticzAPI package:
 
-`sudo pip3 uninstall DomoticzAPI`
+`sudo pip3 uninstall DomoticzAPI -y`
