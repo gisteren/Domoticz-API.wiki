@@ -17,26 +17,27 @@
  
 ## Properties
 
-| Property          | Description
-| :---              | :---
-| address           | To get or set an address.
-| datatimeout       | To get or set the value for datatimeout.
-| enabled           | To get or set the value for enabled.
-| extra             | To get or set the value for extra.
-| mode1             | To get or set the value for mode1.            
-| mode2             | To get or set the value for mode2.
-| mode3             | To get or set the value for mode3.
-| mode4             | To get or set the value for mode4.
-| mode5             | To get or set the value for mode5.
-| mode6             | To get or set the value for mode6.
-| name              | To get or set the value for name.
-| password          | To get or set the value for password.
-| port              | To get or set the value for port.
-| serialport        | To get or set the value for serialport.
-| server            | To get or set the [Server](./Server) class for this hardware.
-| type (*)          | To get or set the value for type.
-| type_description  | To get the Hardware Type as listed in the Domoticz GUI. Only available when a Device is added!
-| username          | To get or set the value for username.
+| Property          | Set | Description
+| :---              |     | :---
+| address           | ✔️ | To get or set an address.
+| datatimeout       | ✔️ | To get or set the value for datatimeout.
+| enabled           | ✔️ | To get or set the value for enabled.
+| extra             | ✔️ | To get or set the value for extra.
+| idx               |    | Unique id from the hardware
+| mode1             | ✔️ | To get or set the value for mode1.            
+| mode2             | ✔️ | To get or set the value for mode2.
+| mode3             | ✔️ | To get or set the value for mode3.
+| mode4             | ✔️ | To get or set the value for mode4.
+| mode5             | ✔️ | To get or set the value for mode5.
+| mode6             | ✔️ | To get or set the value for mode6.
+| name              | ✔️ | To get or set the value for name.
+| password          | ✔️ | To get or set the value for password.
+| port              | ✔️ | To get or set the value for port.
+| serialport        | ✔️ | To get or set the value for serialport.
+| server            | ✔️ | To get or set the [Server](./Server) class for this hardware.
+| type (*)          | ✔️ | To get or set the value for type.
+| type_description  |    | To get the Hardware Type as listed in the Domoticz GUI. Only available when a Device is added!
+| username          | ✔️ |To get or set the value for username.
 
 (*) For `type` look at [_eHardwareTypes](https://github.com/domoticz/domoticz/blob/development/main/RFXNames.h).
 
