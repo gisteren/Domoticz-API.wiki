@@ -3,15 +3,14 @@
 To install the DomoticzAPI package:
 
 ```
-git clone https://github.com/Xorfor/Domoticz-API.git
-cd Domoticz-API
-sudo pip3 install .  -t /usr/lib/python3.5
+$ git clone https://github.com/Xorfor/Domoticz-API.git
+$ cd Domoticz-API
+$ sudo pip3 install .  -t /usr/lib/python3.5
 ```
 
-Gives you
+This last command will install the DomoticzAPI in a directory, which is in the path for Domoticz Python plugins. It gives you:
 
 ```
-pi@Test:~/Domoticz-API $ sudo pip3 install . -t /usr/lib/python3.5
 Processing /home/pi/Domoticz-API
 Building wheels for collected packages: DomoticzAPI
   Running setup.py bdist_wheel for DomoticzAPI ... done
