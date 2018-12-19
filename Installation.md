@@ -19,9 +19,6 @@ Successfully built DomoticzAPI
 Installing collected packages: DomoticzAPI
 Successfully installed DomoticzAPI-0.7.0b0
 ```
-or
-
-`sudo python3 setup.py install`
 
 ## Remove
 
