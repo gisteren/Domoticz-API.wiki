@@ -4,10 +4,10 @@
 
 ## Methods
 
-| Method         | Description                                  | Example
-| :---           | :---                                         | :---
-| **\_\_init__** | Initializes the Plan class                   | plan = dom.Plan( ... )
-| exists         | Check whether the Plan exists                | if plan.exists():<br/>&nbsp;&nbsp;&nbsp;&nbsp;…
+| Method         | Description                       | Example
+| :---           | :---                              | :---
+| **\_\_init__** | Initializes the RoomPlan class    | plan = dom.Plan( ... )
+| **exists**     | Check whether the RoomPlan exists | if plan.exists():<br/>&nbsp;&nbsp;&nbsp;&nbsp;…
 
 ## Properties
 
@@ -44,3 +44,12 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+
+## Undocumented JSON URLs
+/json.htm?type=command&param=getunusedplandevices&unique=true (false)
+/json.htm?type=command&param=addplanactivedevice&idx=IDX&activetype=XXX&activeidx=DEVICEIDX
+/json.htm?type=command&param=getplandevices&idx=IDX
+/json.htm?type=command&param=setplandevicecoords&idx=IDX&planidx=PLANIDX&xoffset=XOFFSET&yoffset=YOFFSET&DevSceneType=DEVSCENETYPE
+/json.htm?type=command&param=deleteallplandevices&idx=IDX
+/json.htm?type=command&param=changeplanorder&idx=IDX&way=0 (0=up, 1=down)
+/json.htm?type=command&param=changeplandeviceorder&idx=IDX&planid=PLANID&way=0 (0=up, 1=down)
