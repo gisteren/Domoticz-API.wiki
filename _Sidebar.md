@@ -7,7 +7,7 @@
     * [API](./API)
   * [Hardware](./Hardware)
   * [Device](./Device)
-  * [Plan](./Plan)
+  * [RoomPlan](./RoomPlan)
   * [UserVariable](./UserVariable)
   * [Notification](./Notification)
   * [Color](./Color)
