@@ -46,10 +46,10 @@ if __name__ == "__main__":
 ```
 
 ## Undocumented JSON URLs
-/json.htm?type=command&param=getunusedplandevices&unique=true (false)
-/json.htm?type=command&param=addplanactivedevice&idx=IDX&activetype=XXX&activeidx=DEVICEIDX
-/json.htm?type=command&param=getplandevices&idx=IDX
-/json.htm?type=command&param=setplandevicecoords&idx=IDX&planidx=PLANIDX&xoffset=XOFFSET&yoffset=YOFFSET&DevSceneType=DEVSCENETYPE
-/json.htm?type=command&param=deleteallplandevices&idx=IDX
-/json.htm?type=command&param=changeplanorder&idx=IDX&way=0 (0=up, 1=down)
-/json.htm?type=command&param=changeplandeviceorder&idx=IDX&planid=PLANID&way=0 (0=up, 1=down)
+* /json.htm?type=command&param=getunusedplandevices&unique=true (false)
+* /json.htm?type=command&param=addplanactivedevice&idx=IDX&activetype=XXX&activeidx=DEVICEIDX
+* /json.htm?type=command&param=getplandevices&idx=IDX
+* /json.htm?type=command&param=setplandevicecoords&idx=IDX&planidx=PLANIDX&xoffset=XOFFSET&yoffset=YOFFSET&DevSceneType=DEVSCENETYPE
+* /json.htm?type=command&param=deleteallplandevices&idx=IDX
+* /json.htm?type=command&param=changeplanorder&idx=IDX&way=0 (0=up, 1=down)
+* /json.htm?type=command&param=changeplandeviceorder&idx=IDX&planid=PLANID&way=0 (0=up, 1=down)
