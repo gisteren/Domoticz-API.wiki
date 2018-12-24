@@ -14,10 +14,10 @@
 | Property     | Set  | Description
 | :---         | :--- | :---
 | **devices**  |      | Number of devices in the room plan.
-| **idx**      |      | Unique identifier of this plan, found as planid in the [Device](./Device) class.
-| **name**     |      | Name of the plan.
-| **order**    |      | Order for sorting the plans.
-| **server**   |      | The [Server](./Server) class for this plan.
+| **idx**      |      | Unique identifier of this room plan, found as planid in the [Device](./Device) class.
+| **name**     | ✔️   | Name of the room plan.
+| **order**    |      | Order for sorting the room plans.
+| **server**   |      | The [Server](./Server) class for this room plan.
 
 ## Example
 ```python
