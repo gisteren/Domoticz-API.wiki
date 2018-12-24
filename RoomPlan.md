@@ -6,18 +6,19 @@
 
 | Method         | Description                       | Example
 | :---           | :---                              | :---
-| **\_\_init__** | Initializes the RoomPlan class    | plan = dom.Plan( ... )
-| **exists**     | Check whether the RoomPlan exists | if plan.exists():<br/>&nbsp;&nbsp;&nbsp;&nbsp;…
+| **\_\_init__** | Initializes the RoomPlan class    | roomplan = dom.RoomPlan( ... )
+| **exists**     | Check whether the RoomPlan exists | if roomplan.exists():<br/>&nbsp;&nbsp;&nbsp;&nbsp;…
+| **add**        | Add the named room plan           | roomplan.add()
 
 ## Properties
 
 | Property     | Set  | Description
 | :---         | :--- | :---
-| **devices**  |      | Number of devices in the room plan.
-| **idx**      |      | Unique identifier of this room plan, found as planid in the [Device](./Device) class.
-| **name**     | ✔️   | Name of the room plan.
-| **order**    |      | Order for sorting the room plans.
-| **server**   |      | The [Server](./Server) class for this room plan.
+| **devices**  |      | Number of devices in the room plan
+| **idx**      |      | Unique identifier of this room plan, found as planid in the [Device](./Device) class
+| **name**     | ✔️   | Name of the room plan (**not** unique in Domoticz!)
+| **order**    |      | Order for sorting the room plans
+| **server**   |      | The [Server](./Server) class for this room plan
 
 ## Example
 ```python
