@@ -44,7 +44,7 @@ This class is used to define the Domoticz server.
 | **systemname**            || System name
 | **version**               || Current Domoticz version
 
-(*) These properties have also a *_dt (eg. `sunrise_dt`) equivalent, which returns a datetime object instead of a string.
+(*) These properties have also a `*_dt` (eg. `sunrise_dt`) equivalent, which returns a datetime object instead of a string.
 
 ### Examples
 
