@@ -64,20 +64,21 @@ Script used here can be found at [test_server.py](https://github.com/Xorfor/Domo
 
 ```
 $ python3 test_server.py
-DomoticzAPI: 0.1.0
+********************************************************************************
+Test script ........... : test_server.py
+********************************************************************************
+Server("localhost", "8080"): None - None
+Domoticz version ...... : 4.10303
+Build time ............ : 2018-12-25 16:07:09
+DomoticzUpdateURL ..... : https://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l
+Update available ...... : False
 
-Server("127.0.0.1", "8080"): OK - getSunRiseSet
-Domoticz version: 3.9483
-Build time: 2018-05-24 11:42:36
-DomoticzUpdateURL: http://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l
-Update available: False
-
-Server = 2018-05-24 21:25:44
-ServerDT = 2018-05-24 21:25:44
-Sunrise = 05:33
-Sunset = 21:43
-SunsetDT = 2018-05-24 21:43:00
-Server("127.0.0.1", "8080"): OK - getSunRiseSet
-querystring: param=addlogmessage&message=Test%201
-Server("127.0.0.1", "8080"): OK - AddLogMessage
+Servertime ............ : 2018-12-29 17:38:08
+ServertimeDT .......... : 2018-12-29 17:38:08
+Sunrise ............... : 08:52
+Sunset ................ : 16:35
+SunsetDT .............. : 2018-12-29 16:35:00
+Server("localhost", "8080"): OK - getSunRiseSet
+querystring ........... : type=command&param=addlogmessage&message=Test%201
+Server("localhost", "8080"): OK - AddLogMessage
 ```
