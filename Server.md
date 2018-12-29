@@ -62,7 +62,7 @@ Script used here can be found at [test_server.py](https://github.com/Xorfor/Domo
 
 #### Output
 
-```
+```pypylog
 $ python3 test_server.py
 ********************************************************************************
 Test script ........... : test_server.py
