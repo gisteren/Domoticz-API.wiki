@@ -8,41 +8,41 @@ This class is used to define the Domoticz server.
 
 ### Methods
 
-| Method     | Description                                  | Example
-| :---       | :---                                         | :---
-| \_\_init__ | Initializes the Server class                 | server = dom.Server(address="192.168.0.13")
-| logmessage | This adds a log message to the system        | server.logmessage("Test")
-| reboot     | Reboot system                                | server.reboot()
-| shutdown   | Shutdown system                              | server.shutdown()
+| Method         | Description                                  | Example
+| :---           | :---                                         | :---
+| **\_\_init__** | Initializes the Server class                 | server = dom.Server(address="192.168.0.13")
+| **logmessage** | This adds a log message to the system        | server.logmessage("Test")
+| **reboot**     | Reboot system                                | server.reboot()
+| **shutdown**   | Shutdown system                              | server.shutdown()
 
 ### Properties
 
 | Property              | Set  | Description
 | :---                  | :--- | :---
-| act_time              || ???
-| address               | ✔️ | IP-address or hostname of your Domoticz installation.<br/>Default = 127.0.0.1
-| api                   || [API](./API) class
-| astrtwilightend (*)   || Astronomical twilight start time. Format %H:%M
-| astrtwilightstart (*) || Astronomical twilight end time. Format %H:%M
-| build_time (*)        ||  Date time of the current Domoticz software
-| daylength             ||  Day length in hh:mm:ss
-| civtwilightend (*)    ||  Civil twilight end time. Format %H:%M
-| civtwilightstart (*)  ||  Civil twilight start time. Format %H:%M
-| domoticzupdateurl     ||  Url used to update Domoticz
-| dzvents_version       ||  Current dzVents version
-| hash                  ||  Github hash of the current Domoticz version
-| haveupdate            ||  Domoticz update available?
-| nauttwilightend (*)   ||  Nautical twilight end time. Format %H:%M
-| nauttwilightstart (*) ||  Nautical twilight start time. Format %H:%M
-| port                  | ✔️ |  The port number of your Domoticz installation, this is optional.<br/>Default = 8080.
-| python_version        || Description of the current Python version used by Domoticz
-| revision              || Domoticz revision (?)
-| server (*)            || Current date time on the Domoticz server. Format %Y-%m-%d %H:%M:%S
-| sunatsouth (*)        || Sun at south. Format %H:%M
-| sunrise (*)           || Sunrise time. Format %H:%M
-| sunset (*)            || Sunset time. Format %H:%M
-| systemname            || System name
-| version               || Current Domoticz version
+| **act_time**              || ???
+| **address**               | ✔️ | IP-address or hostname of your Domoticz installation.<br/>Default = 127.0.0.1
+| **api**                   || [API](./API) class
+| **astrtwilightend** (*)   || Astronomical twilight start time. Format %H:%M
+| **astrtwilightstart** (*) || Astronomical twilight end time. Format %H:%M
+| **build_time** (*)        ||  Date time of the current Domoticz software
+| **daylength**             ||  Day length in hh:mm:ss
+| **civtwilightend** (*)    ||  Civil twilight end time. Format %H:%M
+| **civtwilightstart** (*)  ||  Civil twilight start time. Format %H:%M
+| **domoticzupdateurl**     ||  Url used to update Domoticz
+| **dzvents_version**       ||  Current dzVents version
+| **hash**                  ||  Github hash of the current Domoticz version
+| **haveupdate**            ||  Domoticz update available?
+| **nauttwilightend** (*)   ||  Nautical twilight end time. Format %H:%M
+| **nauttwilightstart** (*) ||  Nautical twilight start time. Format %H:%M
+| **port**                  | ✔️ |  The port number of your Domoticz installation, this is optional.<br/>Default = 8080.
+| **python_version**        || Description of the current Python version used by Domoticz
+| **revision**              || Domoticz revision (?)
+| **server** (*)            || Current date time on the Domoticz server. Format %Y-%m-%d %H:%M:%S
+| **sunatsouth** (*)        || Sun at south. Format %H:%M
+| **sunrise** (*)           || Sunrise time. Format %H:%M
+| **sunset** (*)            || Sunset time. Format %H:%M
+| **systemname**            || System name
+| **version**               || Current Domoticz version
 
 (*) These properties have also a *_dt (eg. `sunrise_dt`) equivalent, which returns a datetime object instead of a string.
 
