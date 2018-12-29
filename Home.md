@@ -5,11 +5,11 @@ This API uses the interfaces as defined at [Domoticz API/JSON URL's](https://www
 This API also gives you a more consistent interface to Domoticz then offered the by API/JSON url's. 
 
 ## Common methods
-The following methods are used in the classes Hardware, Device, and UserVariable:
+The following methods are used in the classes Hardware, Device, RoomPlan, and UserVariable:
 
 | Method     | Description
 | :---       | :---
 | add        | Will add [Hardware](./Hardware), [Device](./Device), [RoomPlan](./RoomPlan) or [UserVariable](./UserVariable) to Domoticz.
 | delete     | Delete [Hardware](./Hardware), [Device ](./Device), [RoomPlan](./RoomPlan) or [UserVariable](./UserVariable) in Domoticz
-| exists     | Will check whether the [Hardware](./Hardware), [RoomPlan](./RoomPlan), [Device ](./Device) or [UserVariable](./UserVariable) already exists in Domoticz.
+| exists     | Will check whether the [Hardware](./Hardware), [Device ](./Device), [RoomPlan](./RoomPlan) or [UserVariable](./UserVariable) already exists in Domoticz.
 | update     | Update values from [Hardware](./Hardware), [Device ](./Device) or [UserVariable](./UserVariable) in Domoticz.
