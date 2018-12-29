@@ -1,6 +1,6 @@
 The following classes are defined in this API:
 * [Server](./Server)
-** [API](./API)
+  * [API](./API)
 * [Hardware](./Hardware)
 * [Device](./Device)
 * [RoomPlan](./RoomPlan)
