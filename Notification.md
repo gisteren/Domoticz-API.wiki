@@ -1,6 +1,23 @@
+* [Constants](#constants)
 * [Methods](#methods)
 * [Properties](#properties)
 * [Examples](#examples)
+
+## Constants
+
+| Name                       | Value
+| :---                       | :---
+| NSS_GOOGLE_CLOUD_MESSAGING | "gcm"
+| NSS_HTTP                   | "http"
+| NSS_KODI                   | "kodi"
+| NSS_LOGITECH_MEDIASERVER   | "lms"
+| NSS_NMA                    | "nma"
+| NSS_PROWL                  | "prowl"
+| NSS_PUSHALOT               | "pushalot"
+| NSS_PUSHBULLET             | "pushbullet"
+| NSS_PUSHOVER               | "pushover"
+| NSS_PUSHSAFER              | "pushsafer"
+| NSS_TELEGRAM               | "telegram"
 
 ## Methods
 
