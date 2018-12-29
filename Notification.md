@@ -7,6 +7,7 @@
 
 | Name                       | Value
 | :---                       | :---
+| NSS_ALL                    |
 | NSS_GOOGLE_CLOUD_MESSAGING | "gcm"
 | NSS_HTTP                   | "http"
 | NSS_KODI                   | "kodi"
