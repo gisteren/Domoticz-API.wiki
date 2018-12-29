@@ -67,18 +67,19 @@ $ python3 test_server.py
 ********************************************************************************
 Test script ........... : test_server.py
 ********************************************************************************
-Server("localhost", "8080"): None - None
+server ................ : Server("localhost", "8080"): None - None
 Domoticz version ...... : 4.10303
 Build time ............ : 2018-12-25 16:07:09
 DomoticzUpdateURL ..... : https://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l
 Update available ...... : False
 
-Servertime ............ : 2018-12-29 17:38:08
-ServertimeDT .......... : 2018-12-29 17:38:08
+Servertime ............ : 2018-12-29 18:12:52
+ServertimeDT .......... : 2018-12-29 18:12:52
 Sunrise ............... : 08:52
 Sunset ................ : 16:35
 SunsetDT .............. : 2018-12-29 16:35:00
-Server("localhost", "8080"): OK - getSunRiseSet
+server ................ : Server("localhost", "8080"): None - None
+
 querystring ........... : type=command&param=addlogmessage&message=Test%201
-Server("localhost", "8080"): OK - AddLogMessage
+server ................ : Server("localhost", "8080"): None - None
 ```
