@@ -28,7 +28,7 @@ This class is used to define the Domoticz server.
 | Property              | Set  | Description
 | :---                  | :--- | :---
 | **act_time**              || ???
-| **address**               | ✔️ | IP-address or hostname of your Domoticz installation.<br/>Default = 127.0.0.1
+| **address**               | ✔️ | IP-address or hostname of your Domoticz installation.<br/>Default = `DEFAULT_ADDRESS`
 | **api**                   || [API](./API) class
 | **astrtwilightend** (*)   || Astronomical twilight start time. Format %H:%M
 | **astrtwilightstart** (*) || Astronomical twilight end time. Format %H:%M
@@ -42,7 +42,7 @@ This class is used to define the Domoticz server.
 | **haveupdate**            ||  Domoticz update available?
 | **nauttwilightend** (*)   ||  Nautical twilight end time. Format %H:%M
 | **nauttwilightstart** (*) ||  Nautical twilight start time. Format %H:%M
-| **port**                  | ✔️ |  The port number of your Domoticz installation, this is optional.<br/>Default = 8080.
+| **port**                  | ✔️ |  The port number of your Domoticz installation, this is optional.<br/>Default = `DEFAULT_PORT`
 | **python_version**        || Description of the current Python version used by Domoticz
 | **revision**              || Domoticz revision (?)
 | **server** (*)            || Current date time on the Domoticz server. Format %Y-%m-%d %H:%M:%S
