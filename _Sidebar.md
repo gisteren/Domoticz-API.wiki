@@ -5,8 +5,8 @@
 * [Classes](./Classes)
   * [Server](./Server)
     * [API](./API)
-    * Settings
-    * Translations
+    * Setting
+    * Translation
   * [Hardware](./Hardware)
   * [Device](./Device)
   * [RoomPlan](./RoomPlan)
