@@ -30,7 +30,8 @@ Script used here can be found at [test_translation.py](https://github.com/Xorfor
 ### Output
 
 ```pypylog
-$ python3 test_translation.py                 ********************************************************************************
+$ python3 test_translation.py
+********************************************************************************
 Test script ........... : test_translation.py
 ********************************************************************************
 Server language: en
