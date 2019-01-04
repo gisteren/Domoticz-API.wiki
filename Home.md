@@ -1,7 +1,7 @@
 Welcome to the Python Domoticz-API Wiki.
 
 The goal of this project is to have access to other devices, user variables, send notifications, etc. in Domoticz Python plugins or scripts.
-This API uses the interfaces as defined at [Domoticz API/JSON URL's](https://www.domoticz.com/wiki/Domoticz_API/JSON_URL%27s).
+This API uses the interfaces as defined at [Domoticz API/JSON URL's](https://www.domoticz.com/wiki/Domoticz_API/JSON_URL%27s) (except for the translations).
 This API also gives you a more consistent interface to Domoticz then offered the by API/JSON url's. 
 
 ## Common methods
