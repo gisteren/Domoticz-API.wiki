@@ -1,0 +1,1 @@
+There is no standard Domoticz API/JSON interface to get the translations from Domoticz.
