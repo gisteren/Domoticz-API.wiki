@@ -17,9 +17,9 @@ There is no standard Domoticz API/JSON interface to get the translations from Do
 | **value** | Retrieves the translation from the specified string, eg. `server.translation.value("Hurricane")`. If the string is not found, the untranslated string will be returned.
 
 ## Properties
-| Function     | Description
-| :---         | :---
-| **language** | The language use for the translations. If `None` is specified, the language will be use as specified in Domoticz
+| Function     | Set  | Description
+| :---         | :--- | :---
+| **language** | ✔️ |The language used for the translations. If `None` is specified, the language will be use as specified in Domoticz
 
 ## Examples
 
@@ -30,13 +30,17 @@ Script used here can be found at [test_translation.py](https://github.com/Xorfor
 ### Output
 
 ```pypylog
-$ python3 test_setting.py
+$ python3 test_translation.py                 ********************************************************************************
+Test script ........... : test_translation.py
 ********************************************************************************
-Test script ........... : test_setting.py
-********************************************************************************
-Setting("Server("localhost", "8080")")
-Title: Domoticz
-BatterLowLevel: 10
-AcceptNewHardware: 1
-WeightUnit: 0
+Server language: en
+Translation language: en
+Translation language: nl
+Hours (nl): Uren
+Friday (nl): Vrijdag
+Unkown string (nl): Unkown string
+Hurricane (nl): Orkaan
+Hurricane (fr): Ouragan
+Hurricane (de): Orkan
+Hurricane (en): Hurricane
 ```
