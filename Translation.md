@@ -2,6 +2,7 @@ There is no standard Domoticz API/JSON interface to get the translations from Do
 
 * [Methods](#methods)
 * [Functions](#functions)
+* [Properties](#properties)
 * [Examples](#examples)
 
 ## Methods
@@ -17,7 +18,7 @@ There is no standard Domoticz API/JSON interface to get the translations from Do
 | **value** | Retrieves the translation from the specified string, eg. `server.translation.value("Hurricane")`. If the string is not found, the untranslated string will be returned.
 
 ## Properties
-| Function     | Set  | Description
+| Property     | Set  | Description
 | :---         | :--- | :---
 | **language** | ✔️ |The language used for the translations. If `None` is specified, the language will be use as specified in Domoticz
 
