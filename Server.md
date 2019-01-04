@@ -9,10 +9,11 @@ This class is used to define the Domoticz server.
 
 ### Constants
 
-| Constant            | Value
-| :---                | :---
-| **DEFAULT_ADDRESS** | "localhost"
-| **DEFAULT_PORT**    | "8080"
+| Constant             | Value
+| :---                 | :---
+| **DEFAULT_ADDRESS**  | "localhost"
+| **DEFAULT_PORT**     | "8080"
+| **DEFAULT_LANGUAGE** | "en"
 
 ### Methods
 
