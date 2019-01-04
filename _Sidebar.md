@@ -6,7 +6,7 @@
   * [Server](./Server)
     * [API](./API)
     * [Setting](./Setting)
-    * Translation
+    * [Translation](./Translation)
   * [Hardware](./Hardware)
   * [Device](./Device)
   * [RoomPlan](./RoomPlan)
