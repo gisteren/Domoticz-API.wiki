@@ -5,7 +5,7 @@
 * [Classes](./Classes)
   * [Server](./Server)
     * [API](./API)
-    * Setting
+    * [Setting](./Setting)
     * Translation
   * [Hardware](./Hardware)
   * [Device](./Device)
