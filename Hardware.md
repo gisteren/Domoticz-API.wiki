@@ -13,7 +13,6 @@
 | delete         | Deletes the hardware from Domoticz           | hw.delete()
 | isDummy        | Returns True is hardware is Dummy            |
 | isPythonPlugin | Returns true if hardware is a Python plugin  |
-| update         | Update the hardware in Domoticz              | hw.update()
  
 ## Properties
 
