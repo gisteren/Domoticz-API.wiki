@@ -84,3 +84,9 @@ server ................ : Server("localhost", "8080"): OK - getSunRiseSet
 querystring ........... : type=command&param=addlogmessage&message=Test%201
 server ................ : Server("localhost", "8080"): OK - AddLogMessage
 ```
+
+### Undocumented JSON URLs
+* /json.htm?type=command&param=checkforupdate&forced=true
+* /json.htm?type=command&param=downloadupdate
+* /json.htm?type=command&param=downloadready
+* /json.htm?type=command&param=execute_script&scriptname=update_domoticz&direct=true
