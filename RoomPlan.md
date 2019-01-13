@@ -4,13 +4,15 @@
 
 ## Methods
 
-| Method         | Description                       | Example
-| :---           | :---                              | :---
-| **\_\_init__** | Initializes the RoomPlan class    | roomplan = dom.RoomPlan( ... )
-| **add**        | Add the named room plan           | roomplan.add()
-| **add_device** | Add device to the room plan       | dev = dom.Device(server, 61)<br/>roomplan.add_device(dev)
-| **delete**     | Delete this room plan             | roomplan.delete()
-| **exists**     | Check whether the RoomPlan exists | if roomplan.exists():<br/>&nbsp;&nbsp;&nbsp;&nbsp;…
+| Method         | Description                                   | Example
+| :---           | :---                                          | :---
+| **\_\_init__** | Initializes the RoomPlan class                | roomplan = dom.RoomPlan( ... )
+| **add**        | Add the named room plan                       | roomplan.add()
+| **add_device** | Add device to the room plan                   | dev = dom.Device(server, 61)<br/>roomplan.add_device(dev)
+| **delete**     | Delete this room plan                         | roomplan.delete()
+| **delete_all_devices** | Delete all devices from the room plan | roomplan.delete_all_devices()
+| **delete_device** | Delete specified device from the room plan | roomplan.delete_device(dev)
+| **exists**     | Check whether the RoomPlan exists             | if roomplan.exists():<br/>&nbsp;&nbsp;&nbsp;&nbsp;…
 
 ### Warning
 Unfortunately the json url `/json.htm?type=command&param=addplan&name=NAME` does not return the idx from the new created room plan. The API tries to find the idx. If 2 room plans exists with the same name (possible in Domoticz!), the first found idx will be returned.
