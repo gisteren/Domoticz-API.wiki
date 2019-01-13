@@ -17,13 +17,13 @@ Unfortunately the json url `/json.htm?type=command&param=addplan&name=NAME` does
 
 ## Properties
 
-| Property     | Set  | Description
-| :---         | :--- | :---
-| **devices**  |      | Number of devices in the room plan
-| **idx**      |      | Unique identifier of this room plan, found as planid in the [Device](./Device) class
-| **name**     | ✔️   | Name of the room plan (**not** unique in Domoticz!)
-| **order**    |      | Order for sorting the room plans
-| **server**   |      | The [Server](./Server) class for this room plan
+| Property     | Set   | Description
+| :---         | :---: | :---
+| **devices**  |       | Number of devices in the room plan
+| **idx**      |       | Unique identifier of this room plan, found as planid in the [Device](./Device) class
+| **name**     |  ✔️  | Name of the room plan (**not** unique in Domoticz!)
+| **order**    |       | Order for sorting the room plans
+| **server**   |       | The [Server](./Server) class for this room plan
 
 ## Example
 ```python
