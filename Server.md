@@ -1,13 +1,11 @@
 This class is used to define the Domoticz server.
 
-## Class
-
 * [Constants](#constants)
 * [Methods](#methods)
 * [Properties](#properties)
 * [Examples](#examples)
 
-### Constants
+## Constants
 
 | Constant             | Value
 | :---                 | :---
@@ -15,7 +13,7 @@ This class is used to define the Domoticz server.
 | **DEFAULT_PORT**     | "8080"
 | **DEFAULT_LANGUAGE** | "en"
 
-### Methods
+## Methods
 
 | Method         | Description                                  | Example
 | :---           | :---                                         | :---
@@ -24,7 +22,7 @@ This class is used to define the Domoticz server.
 | **reboot**     | Reboot system                                | server.reboot()
 | **shutdown**   | Shutdown system                              | server.shutdown()
 
-### Properties
+## Properties
 
 | Property              | Set  | Description
 | :---                  | :--- | :---
@@ -55,13 +53,13 @@ This class is used to define the Domoticz server.
 
 (*) These properties have also a `*_dt` (eg. `sunrise_dt`) equivalent, which returns a datetime object instead of a string.
 
-### Examples
+## Examples
 
-#### Script
+### Script
 
 Script used here can be found at [test_server.py](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/tests/test_server.py)
 
-#### Output
+### Output
 
 ```pypylog
 $ python3 test_server.py
@@ -85,7 +83,7 @@ querystring ........... : type=command&param=addlogmessage&message=Test%201
 server ................ : Server("localhost", "8080"): OK - AddLogMessage
 ```
 
-### Undocumented JSON URLs
+## Undocumented JSON URLs
 * /json.htm?type=command&param=checkforupdate&forced=true
 * /json.htm?type=command&param=downloadupdate
 * /json.htm?type=command&param=downloadready
