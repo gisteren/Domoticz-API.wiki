@@ -14,19 +14,21 @@
 | **delete_all_devices** | Delete all devices from the room plan | roomplan.delete_all_devices()
 | **delete_device** | Delete specified device from the room plan | roomplan.delete_device(dev)
 | **exists**     | Check whether the RoomPlan exists             | if roomplan.exists():<br/>&nbsp;&nbsp;&nbsp;&nbsp;…
+| **has_devices  | Returns True if devices are in this room plan | if roomplan.has_devices():<br/>&nbsp;&nbsp;&nbsp;&nbsp;…
 
 ### Warning
 Unfortunately the json url `/json.htm?type=command&param=addplan&name=NAME` does not return the idx from the new created room plan. The API tries to find the idx. If 2 room plans exists with the same name (possible in Domoticz!), the first found idx will be returned.
 
 ## Properties
 
-| Property     | Set   | Description
-| :---         | :---: | :---
-| **devices**  |       | Number of devices in the room plan
-| **idx**      |       | Unique identifier of this room plan, found as planid in the [Device](./Device) class
-| **name**     |  ✔️  | Name of the room plan (**not** unique in Domoticz!)
-| **order**    |       | Order for sorting the room plans
-| **server**   |       | The [Server](./Server) class for this room plan
+| Property          | Set   | Description
+| :---              | :---: | :---
+| **device_count**  |       | Number of devices in the room plan
+| **devices**       |       | List of devices in the room plan
+| **idx**           |       | Unique identifier of this room plan, found as planid in the [Device](./Device) class
+| **name**          |  ✔️  | Name of the room plan (**not** unique in Domoticz!)
+| **order**         |       | Order for sorting the room plans
+| **server**        |       | The [Server](./Server) class for this room plan
 
 ## Example
 
