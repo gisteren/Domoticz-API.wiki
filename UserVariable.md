@@ -17,9 +17,9 @@
 | :---           | :---: | :---
 | **idx**        |       | Gives you the Idx value as can be found on the `User variables` page in Domoticz.
 | **lastupdate** |       | Date and time of the last update in Domoticz.
-| **name**       |  ✔️  | Get or set the name of the variable.
-| **type**       |  ✔️  | Get or set the type of the variable. Look at [Variable types](#variable-types).
-| **value**      |  ✔️  | Get or set the value of the variable.
+| **name**       |  ✔️  | The name of the variable.
+| **type**       |  ✔️  | The type of the variable. Look at [Variable types](#variable-types).
+| **value**      |  ✔️  | The value of the variable.
 
 ### Variable types
 
