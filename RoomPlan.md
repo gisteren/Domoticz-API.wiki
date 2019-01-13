@@ -37,7 +37,7 @@ Script used here can be found at [test_roomplan.py](https://github.com/Xorfor/Do
 ### Output
 
 ```pypylog
-python3 test_roomplan.py
+$ python3 test_roomplan.py
 ********************************************************************************
 Test script ........... : test_roomplan.py
 ********************************************************************************
