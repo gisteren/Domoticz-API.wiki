@@ -8,6 +8,7 @@
 | :---           | :---                              | :---
 | **\_\_init__** | Initializes the RoomPlan class    | roomplan = dom.RoomPlan( ... )
 | **add**        | Add the named room plan           | roomplan.add()
+| **add_device** | Add device to the room plan       | dev = dom.Device(server, 61)<br/>roomplan.add_device(dev)
 | **delete**     | Delete this room plan             | roomplan.delete()
 | **exists**     | Check whether the RoomPlan exists | if roomplan.exists():<br/>&nbsp;&nbsp;&nbsp;&nbsp;…
 
