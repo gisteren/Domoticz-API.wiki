@@ -9,7 +9,7 @@
 | **\_\_init__** | Initializes the UserVariables class          | var = dom.UserVariable(server, "Test", dom.UserVariable.UVE_TYPE_FLOAT, "1.23")
 | **add**        | Will add the user variable to Domoticz       | var.add()
 | **delete**     | Delete the variable in Domoticz              | var.delete()
-| **exists**     | Will check whether the variable already exists in Domoticz | if var.exists():<br/>  ...
+| **exists**     | Will check whether the variable already exists in Domoticz | if var.exists():<br/>&nbsp;&nbsp;&nbsp;&nbsp;...
 
 ## Properties
 
