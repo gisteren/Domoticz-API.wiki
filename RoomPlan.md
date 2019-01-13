@@ -11,6 +11,7 @@
 | **delete**     | Delete this room plan             | roomplan.delete()
 | **exists**     | Check whether the RoomPlan exists | if roomplan.exists():<br/>&nbsp;&nbsp;&nbsp;&nbsp;…
 
+### Warning
 Unfortunately the json url `/json.htm?type=command&param=addplan&name=NAME` does not return the idx from the new created room plan. The API tries to find the idx. If 2 room plans exists with the same name (possible in Domoticz!), the first found idx will be returned.
 
 ## Properties
