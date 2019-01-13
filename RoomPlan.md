@@ -28,32 +28,21 @@ Unfortunately the json url `/json.htm?type=command&param=addplan&name=NAME` does
 | **server**   |       | The [Server](./Server) class for this room plan
 
 ## Example
-```python
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-import DomoticzAPI as dom
-import os
 
-def main():
-    print("********************************************************************************")
-    print("Test script ........... : {}".format(os.path.basename(__file__)))
-    print("********************************************************************************")
-    server = dom.Server()
-    plan1 = dom.Plan(server, 3) # Or use an other number as can be found as planid in a device
-    print(plan1)
-    print("api ................... : {}".format(server.api))
-    print("querystring ........... : {}".format(server.api.querystring))
-    print("exists ................ : {}".format(plan1.exists()))
-    print("Name .................. : {}".format(plan1.name))
-    print("Order ................. : {}".format(plan1.order))
-    print("Devices ............... : {}".format(plan1.devices))
+### Script
 
+Script used here can be found at [test_roomplan.py](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/tests/test_roomplan.py)
 
-if __name__ == "__main__":
-    main()
+### Output
+
+```pypylog
+python3 test_roomplan.py
+********************************************************************************
+Test script ........... : test_roomplan.py
+********************************************************************************
 ```
-
 ## Undocumented JSON URLs
+The following JSON URL's are found, but these are not documented. Some of them are used in the API.
 * /json.htm?type=command&param=getunusedplandevices&unique=true (false)
 * /json.htm?type=command&param=addplanactivedevice&idx=IDX&activetype=XXX&activeidx=DEVICEIDX
 * /json.htm?type=command&param=getplandevices&idx=IDX
