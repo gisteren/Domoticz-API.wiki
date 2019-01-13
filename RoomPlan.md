@@ -1,7 +1,7 @@
 * [Methods](#methods)
 * [Properties](#properties)
 * [Example](#example)
-* [Undocumented JSON URLs](#undocumented_json_urls)
+* [Undocumented JSON URLs](#undocumented-json-urls)
 
 ## Methods
 
