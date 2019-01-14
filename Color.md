@@ -24,7 +24,7 @@
 ### Mode
 
 | Value                 | Description
-| ---:                  | :---
+| :---                  | :---
 | **COLOR_MODE_NONE**   | Illegal (None)
 | **COLOR_MODE_WHITE**  | White. Valid properties: none.
 | **COLOR_MODE_TEMP**   | White with color temperature. Valid properties: t
