@@ -23,12 +23,12 @@
 
 ### Mode
 
-| Value | Description
-| ---:  | :---
-| **0** | Illegal (None)
-| **1** | White. Valid properties: none.
-| **2** | White with color temperature. Valid properties: t
-| **3** | Color. Valid properties: r, g, b.
-| **4** | Custom (color + white). Valid properties: r, g, b, cw, ww, depending on device capabilities.
+| Value                 | Description
+| ---:                  | :---
+| **COLOR_MODE_NONE**   | Illegal (None)
+| **COLOR_MODE_WHITE**  | White. Valid properties: none.
+| **COLOR_MODE_TEMP**   | White with color temperature. Valid properties: t
+| **COLOR_MODE_RGB**    | Color. Valid properties: r, g, b.
+| **COLOR_MODE_CUSTOM** | Custom (color + white). Valid properties: r, g, b, cw, ww, depending on device capabilities.
 
 ## Examples
