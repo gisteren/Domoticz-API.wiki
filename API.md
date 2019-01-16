@@ -45,7 +45,7 @@ Script used here can be found at [test_api.py](https://github.com/Xorfor/Domotic
 #### Output
 
 ```pypylog
-$ python3 test_setting.py
+$ python3 test_api.py
 ********************************************************************************
 Test script ........... : test_api.py
 ********************************************************************************
