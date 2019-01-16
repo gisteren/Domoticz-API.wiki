@@ -1,26 +1,28 @@
+## Class
+
 * [Methods](#methods)
 * [Functions](#functions)
-* [Examples](#examples)
+* [Example](#example)
 
-## Methods
+### Methods
 
 | Method         | Description                   | Example
 | :---           | :---                          | :---
 | **\_\_init__** | Initializes the Setting class | `server = dom.Server()` This will also initiate the Setting class in this Server.
 
-## Functions
+### Functions
 
 | Function  | Description
 | :---      | :---
 | **value** | Retrieves the value from the specified setting, eg. `server.setting.value("BatterLowLevel")`
 
-## Examples
+### Examples
 
-### Script
+#### Script
 
 Script used here can be found at [test_setting.py](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/tests/test_setting.py)
 
-### Output
+#### Output
 
 ```pypylog
 $ python3 test_setting.py
