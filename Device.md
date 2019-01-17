@@ -72,7 +72,7 @@
 | **description**       |       |
 | **dimmertype**        |       |
 | **favorite**          |  ✔️  | To add or remove a device from Dashboard
-| **hardware**          |       | Hardware class     
+| **hardware**          |       | [Hardware](./Hardware) class     
 | **havedimmer**        |       |
 | **havegroupcmd**      |       |
 | **havetimeout**       |       |
@@ -89,7 +89,7 @@
 | **maxdimlevel**       |       |
 | **name**              |  ✔️  | To get or set the name of the device.
 | **notifications**     |       |
-| **planid**            |       | (Room) [Plan](./Plan) idx.
+| **planid**            |       | [Roomplan](./Plan) idx.
 | **planids**           |       |
 | **protected**         |       |
 | **sensortype**        |       |
