@@ -89,7 +89,7 @@
 | **maxdimlevel**       |       |
 | **name**              |  ✔️  | To get or set the name of the device.
 | **notifications**     |       |
-| **planid**            |       | [Roomplan](./Plan) idx.
+| **planid**            |       | [RoomPlan](./RoomPlan) idx.
 | **planids**           |       |
 | **protected**         |       |
 | **sensortype**        |       |
