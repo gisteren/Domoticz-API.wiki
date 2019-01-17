@@ -31,7 +31,7 @@
 | **Custom sensor**                      | 0          | VALUE                                   |
 | **Distance**                           | 0          | DISTANCE                                |
 | **Electricity (instant and counter)**  | 0          | POWER;ENERGY                            |
-| **Electricity Current/Ampere 3 Phase** | 0          | Ampere_1;=Ampere_2;=Ampere_3;           |
+| **Electricity Current/Ampere 3 Phase** | 0          | AMPERE1;AMPERE2;AMPERE3                 |
 | **Electricity P1 smart meter**         | 0          | USAGE1;USAGE2;RETURN1;RETURN2;CONS;PROD |
 | **Gas**                                | 0          | USAGE                                   |
 | **Humidity**                           | HUM        | HUM_STAT                                | dev.update(45, "2")
