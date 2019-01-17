@@ -62,7 +62,7 @@
 | **batterylevel**      |       |
 | **cameraidx**         |       |
 | **chill**             |       |
-| **color**             |  ✔️  | Color settings for a switch (light)
+| **color**             |  ✔️  | [Color](./Color) class with settings for a switch (light)
 | **counter**           |       |
 | **counterdeliv**      |       |
 | **counterdelivtoday** |       |
