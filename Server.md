@@ -65,24 +65,36 @@ Script used here can be found at [test_server.py](https://github.com/Xorfor/Domo
 
 ```pypylog
 $ python3 test_server.py
+
 ********************************************************************************
 Test script ........... : test_server.py
 ********************************************************************************
-server ................ : Server("localhost", "8080"): OK - getSunRiseSet
-Domoticz version ...... : 4.10303
-Build time ............ : 2018-12-25 16:07:09
+server ................ : Server("localhost", "8080")
+Domoticz version ...... : 4.10362
+Build time ............ : 2019-01-18 16:46:09
 DomoticzUpdateURL ..... : https://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l
 Update available ...... : False
 
-Servertime ............ : 2018-12-29 18:16:10
-ServertimeDT .......... : 2018-12-29 18:16:10
-Sunrise ............... : 08:52
-Sunset ................ : 16:35
-SunsetDT .............. : 2018-12-29 16:35:00
-server ................ : Server("localhost", "8080"): OK - getSunRiseSet
+--------------------------------------------------------------------------------
+SunRiseSet
+--------------------------------------------------------------------------------
+Servertime ............ : 2019-01-19 22:20:18
+ServertimeDT .......... : 2019-01-19 22:20:18
+Sunrise ............... : 08:40
+Sunset ................ : 17:04
+SunsetDT .............. : 2019-01-19 17:04:00
 
+--------------------------------------------------------------------------------
+Log message
+--------------------------------------------------------------------------------
 querystring ........... : type=command&param=addlogmessage&message=Test%201
-server ................ : Server("localhost", "8080"): OK - AddLogMessage
+
+--------------------------------------------------------------------------------
+Settings
+--------------------------------------------------------------------------------
+AcceptNewHardware ..... : 1
+Latitude .............. : 52.411920
+SecPassword ........... : d41d8cd98f00b204e9800998ecf8427e
 ```
 
 ## Undocumented JSON URLs
