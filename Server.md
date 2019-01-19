@@ -22,7 +22,7 @@ This class is used to define the Domoticz server.
 | **logmessage** | This adds a log message to the system        | `server.logmessage("Test")`
 | **reboot**     | Reboot system                                | `server.reboot()`
 | **shutdown**   | Shutdown system                              | `server.shutdown()`
-| **update**     | Update Domoticz software on Server(not implemented yet!) | `server.update()`
+| **update**     | Update Domoticz software on Server _**(not implemented yet!)**_ | `server.update()`
 
 ## Properties
 
