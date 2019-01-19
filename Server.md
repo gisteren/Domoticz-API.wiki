@@ -91,7 +91,7 @@ server ................ : Server("localhost", "8080"): OK - AddLogMessage
    "title" : "DownloadUpdate"
 }
 * /json.htm?type=command&param=downloadready
-* *  {
+  *  {
     "downloadok" : true,
     "status" : "OK",
     "title" : "DownloadReady"
