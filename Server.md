@@ -92,8 +92,8 @@ server ................ : Server("localhost", "8080"): OK - AddLogMessage
 }
 * /json.htm?type=command&param=downloadready
 * *  {
-* *    "downloadok" : true,
-* *    "status" : "OK",
-* *    "title" : "DownloadReady"
-* * }
+    "downloadok" : true,
+    "status" : "OK",
+    "title" : "DownloadReady"
+ }
 * /json.htm?type=command&param=execute_script&scriptname=update_domoticz&direct=true
