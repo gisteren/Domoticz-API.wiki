@@ -16,7 +16,16 @@ This API also gives you a more consistent interface to Domoticz then offered the
 | Access to multiple Domoticz servers | ✔️           | ➖             | ➖
 | Access to User Variables            | ✔️           | ➖             | ✔️
 | Access to Room Plans                | ✔️           | ➖             | ➖
+| Access to Sun Set/Rise              | ✔️           | ➖             | ✔️ 
 | Access to translations              | ✔️           | ➖             | ➖
+| Create new hardware                 | ✔️           | ✔️             | ➖
+| Create new devices                  | ✔️           | ✔️             | ➖
+| Use User Variables                  | ✔️           | ➖             | ✔️
+| Use Timers                          | ➖ (not yet) | ➖             | ✔️
+| Use Scene/Group                     | ✔️           | ➖             | ✔️
+| Use Notifications                   | ✔️           | ➖             | ✔️
+
+
 
 ## Common methods
 The following methods are used in the classes Hardware, Device, RoomPlan, and UserVariable:
