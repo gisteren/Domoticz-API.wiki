@@ -18,10 +18,11 @@ This class is used to define the Domoticz server.
 | Method         | Description                                  | Example
 | :---           | :---                                         | :---
 | **\_\_init__** | Initializes the Server class                 | `server = dom.Server()`
-| **\_\_str__**  | A string representation of the class         | eg. `'Server("localhost", "8080")'`
+| **\_\_str__**  | A string representation of the class in the format 'Server(_address_, _port_)' | eg. `'Server("localhost", "8080")'`
 | **logmessage** | This adds a log message to the system        | `server.logmessage("Test")`
 | **reboot**     | Reboot system                                | `server.reboot()`
 | **shutdown**   | Shutdown system                              | `server.shutdown()`
+| **update**     | Update Domoticz software on Server(not implemented yet!) | `server.update()`
 
 ## Properties
 
