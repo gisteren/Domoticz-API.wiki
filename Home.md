@@ -10,6 +10,14 @@ The goal of this project is to have access to other devices, user variables, tra
 This API uses the interfaces as defined at [Domoticz API/JSON URL's](https://www.domoticz.com/wiki/Domoticz_API/JSON_URL%27s) (except for the translations).
 This API also gives you a more consistent interface to Domoticz then offered the by API/JSON url's. 
 
+## Advantages
+| Function                            | DomoticzAPI  | Domoticz Plugin | DzVents
+| :---                                | :---:        | :---:           | :---:
+| Access to multiple Domoticz servers | ✔️           | ➖             | ➖
+| Access to User Variables            | ✔️           | ➖             | ✔️
+| Access to Room Plans                | ✔️           | ➖             | ➖
+| Access to translations              | ✔️           | ➖             | ➖
+
 ## Common methods
 The following methods are used in the classes Hardware, Device, RoomPlan, and UserVariable:
 
