@@ -18,7 +18,7 @@ This class is used to define the Domoticz server.
 | Method         | Description                                  | Example
 | :---           | :---                                         | :---
 | **\_\_init__** | Initializes the Server class                 | `server = dom.Server()`
-| **\_\_str__**  | A string representation of the class         | eg. ```pypylog Server("localhost", "8080")```
+| **\_\_str__**  | A string representation of the class         | eg. `'Server("localhost", "8080")'`
 | **logmessage** | This adds a log message to the system        | `server.logmessage("Test")`
 | **reboot**     | Reboot system                                | `server.reboot()`
 | **shutdown**   | Shutdown system                              | `server.shutdown()`
@@ -32,17 +32,18 @@ This class is used to define the Domoticz server.
 | **api**                   |       | [API](./API) class
 | **astrtwilightend** (*)   |       | Astronomical twilight start time. Format %H:%M
 | **astrtwilightstart** (*) |       | Astronomical twilight end time. Format %H:%M
-| **build_time** (*)        |       |  Date time of the current Domoticz software
-| **daylength**             |       |  Day length in hh:mm:ss
-| **civtwilightend** (*)    |       |  Civil twilight end time. Format %H:%M
-| **civtwilightstart** (*)  |       |  Civil twilight start time. Format %H:%M
-| **domoticzupdateurl**     |       |  Url used to update Domoticz
-| **dzvents_version**       |       |  Current dzVents version
-| **hash**                  |       |  Github hash of the current Domoticz version
-| **haveupdate**            |       |  Domoticz update available?
-| **nauttwilightend** (*)   |       |  Nautical twilight end time. Format %H:%M
-| **nauttwilightstart** (*) |       |  Nautical twilight start time. Format %H:%M
-| **port**                  |  ✔️  |  The port number of your Domoticz installation, this is optional.<br/>Default = `DEFAULT_PORT`
+| **build_time** (*)        |       | Date time of the current Domoticz software
+| **daylength**             |       | Day length in hh:mm:ss
+| **civtwilightend** (*)    |       | Civil twilight end time. Format %H:%M
+| **civtwilightstart** (*)  |       | Civil twilight start time. Format %H:%M
+| **domoticzupdateurl**     |       | Url used to update Domoticz
+| **dzvents_version**       |       | Current dzVents version
+| **hash**                  |       | Github hash of the current Domoticz version
+| **haveupdate**            |       | Domoticz update available?
+| **language**              |       | Language. Default = `DEFAULT_LANGUAGE`
+| **nauttwilightend** (*)   |       | Nautical twilight end time. Format %H:%M
+| **nauttwilightstart** (*) |       | Nautical twilight start time. Format %H:%M
+| **port**                  |  ✔️  | The port number of your Domoticz installation, this is optional.<br/>Default = `DEFAULT_PORT`
 | **python_version**        |       | Description of the current Python version used by Domoticz
 | **revision**              |       | Domoticz revision (?)
 | **server** (*)            |       | Current date time on the Domoticz server. Format %Y-%m-%d %H:%M:%S
