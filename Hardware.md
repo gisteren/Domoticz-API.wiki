@@ -7,6 +7,7 @@
 | Method             | Description                                  | Example
 | :---               | :---                                         | :---
 | **\_\_init__**     | Initializes the Hardware class               | `hw1 = dom.Hardware(server, idx="180")`
+| **\_\_str__**      | A string representation of the Hardware object in the format "Hardware( _server_, _idx_: _name_, _hardwaretype_)" | eg. `Hardware(Server("localhost", "8080"), 5: "Test Hardware", 15)` 
 | **add**            | This adds hardware to the Domoticz server    | `hw.add()`
 | **add_virtual**    | Adds Dummy device. Same as add with Type=15  | `hw.add_virtual()`
 | **delete**         | Deletes the hardware from Domoticz           | `hw.delete()
