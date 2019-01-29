@@ -6,13 +6,13 @@
 
 | Method             | Description                                  | Example
 | :---               | :---                                         | :---
-| **\_\_init__**     | Initializes the Hardware class               | `hw1 = dom.Hardware(server, idx="180")<br/>hw2 = dom.Hardware(server, Type=15, Port=1, Name="Sensors1", Enabled="true")`
+| **\_\_init__**     | Initializes the Hardware class               | `hw1 = dom.Hardware(server, idx="180")`
 | **add**            | This adds hardware to the Domoticz server    | `hw.add()`
 | **add_virtual**    | Adds Dummy device. Same as add with Type=15  | `hw.add_virtual()`
 | **delete**         | Deletes the hardware from Domoticz           | `hw.delete()
-| **exists**         | Check whether the hardware exists            | `if hw.exists():<br/>&nbsp;&nbsp;&nbsp;&nbsp...`
-| **isDummy**        | Returns True is hardware is Dummy            | `if hw.isDummy():<br/>&nbsp;&nbsp;&nbsp;&nbsp...`
-| **isPythonPlugin** | Returns True if hardware is a Python plugin  | `if hw.isPythonPlugin():<br/>&nbsp;&nbsp;&nbsp;&nbsp...`
+| **exists**         | Check whether the hardware exists            | `if hw.exists(): ...`
+| **isDummy**        | Returns True is hardware is Dummy            | `if hw.isDummy(): ...`
+| **isPythonPlugin** | Returns True if hardware is a Python plugin  | `if hw.isPythonPlugin(): ...`
  
 ## Properties
 
