@@ -7,6 +7,8 @@ This class is used to define the Domoticz server.
 
 ## Constants
 
+### Defaults
+
 | Constant             | Value
 | :---                 | :---
 | **DEFAULT_ADDRESS**  | "localhost"
