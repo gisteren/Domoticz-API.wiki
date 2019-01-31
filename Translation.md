@@ -10,6 +10,7 @@ There is no standard Domoticz API/JSON interface to get the translations from Do
 | Method         | Description                   | Example
 | :---           | :---                          | :---
 | **\_\_init__** | Initializes the Translation class | `server = dom.Server()` This will also initiate the Translation class in this Server.
+| **\_\_str__**  | | `Translation(Server("localhost", "8080"): "en")`
 
 ## Functions
 
