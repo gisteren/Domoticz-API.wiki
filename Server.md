@@ -29,7 +29,7 @@ This class is used to define the Domoticz server.
 
 | Property                  | Set   | Description
 | :---                      | :---: | :---
-| **act_time**              |       | ???
+| **act_time**              |       | Current date time on the Domoticz server expressed as condensed UTC-label
 | **address**               |  ✔️  | IP-address or hostname of your Domoticz installation.<br/>Default = `DEFAULT_ADDRESS`
 | **api**                   |       | [API](./API) class
 | **astrtwilightend** (*)   |       | Astronomical twilight start time. Format %H:%M
