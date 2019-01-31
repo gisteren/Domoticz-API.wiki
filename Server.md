@@ -55,6 +55,7 @@ This class is used to define the Domoticz server.
 | **sunrise** (*)           |       | Sunrise time. Format %H:%M
 | **sunset** (*)            |       | Sunset time. Format %H:%M
 | **systemname**            |       | System name
+| **translation**           |       | [translation](./Translation) class
 | **version**               |       | Current Domoticz version
 
 (*) These properties have also a `*_dt` (eg. `sunrise_dt`) equivalent, which returns a datetime object instead of a string.
