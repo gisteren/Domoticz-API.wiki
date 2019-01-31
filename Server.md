@@ -51,12 +51,12 @@ This class is used to define the Domoticz server.
 | **python_version**        |       | Description of the current Python version used by Domoticz
 | **revision**              |       | Domoticz revision (?)
 | **server** (*)            |       | Current date time on the Domoticz server. Format %Y-%m-%d %H:%M:%S
-| **setting**               |       | [setting](./Setting) class
+| **setting**               |       | [Setting](./Setting) class
 | **sunatsouth** (*)        |       | Sun at south. Format %H:%M
 | **sunrise** (*)           |       | Sunrise time. Format %H:%M
 | **sunset** (*)            |       | Sunset time. Format %H:%M
 | **systemname**            |       | System name
-| **translation**           |       | [translation](./Translation) class
+| **translation**           |       | [Translation](./Translation) class
 | **version**               |       | Current Domoticz version
 
 (*) These properties have also a `*_dt` (eg. `sunrise_dt`) equivalent, which returns a datetime object instead of a string.
