@@ -17,27 +17,27 @@
  
 ## Properties
 
-| Property              | Set   | Description
-| :---                  | :---: | :---
-| **address**           |  ✔️  | Address
-| **datatimeout**       |  ✔️  | Value for datatimeout
-| **enabled**           |  ✔️  | Enabled
-| **extra**             |  ✔️  | Value for extra
-| **idx**               |       | Unique id from the hardware
-| **mode1**             |  ✔️  | Mode1
-| **mode2**             |  ✔️  | Mode2
-| **mode3**             |  ✔️  | Mode3
-| **mode4**             |  ✔️  | Mode4
-| **mode5**             |  ✔️  | Mode5
-| **mode6**             |  ✔️  | Mode6
-| **name**              |  ✔️  | Name of the hardware
-| **password**          |  ✔️  | Password
-| **port**              |  ✔️  | Port
-| **serialport**        |  ✔️  | Serialport
-| **server**            |  ✔️  | The [Server](./Server) class for this hardware
-| **type** (*)          |  ✔️  | Hardwaretype
-| **type_description**  |      | The description as listed in the Domoticz GUI. Only available when a Device is added!
-| **username**          |  ✔️  | Username
+| Property        | Set   | Description
+| :---            | :---: | :---
+| **address**     |  ✔️  | Address
+| **datatimeout** |  ✔️  | Value for datatimeout
+| **enabled**     |  ✔️  | Enabled
+| **extra**       |  ✔️  | Value for extra
+| **idx**         |       | Unique id from the hardware
+| **mode1**       |  ✔️  | Mode1
+| **mode2**       |  ✔️  | Mode2
+| **mode3**       |  ✔️  | Mode3
+| **mode4**       |  ✔️  | Mode4
+| **mode5**       |  ✔️  | Mode5
+| **mode6**       |  ✔️  | Mode6
+| **name**        |  ✔️  | Name of the hardware
+| **password**    |  ✔️  | Password
+| **port**        |  ✔️  | Port
+| **serialport**  |  ✔️  | Serialport
+| **server**      |  ✔️  | The [Server](./Server) class for this hardware
+| **type** (*)    |  ✔️  | Hardwaretype
+| **type_name**   |      | The description as listed in the Domoticz GUI. Only available when a Device is added!
+| **username**    |  ✔️  | Username 
 
 (*) For `type` look at [_eHardwareTypes](https://github.com/domoticz/domoticz/blob/development/main/RFXNames.h).
 
