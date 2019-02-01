@@ -36,7 +36,7 @@
 | **serialport**  |  ✔️  | Serialport
 | **server**      |  ✔️  | The [Server](./Server) class for this hardware
 | **type** (*)    |  ✔️  | Hardwaretype
-| **type_name**   |      | The description as listed in the Domoticz GUI. Only available when a Device is added!
+| **type_name**   |      | The description as listed in the Domoticz GUI.
 | **username**    |  ✔️  | Username 
 
 (*) For `type` look at [_eHardwareTypes](https://github.com/domoticz/domoticz/blob/development/main/RFXNames.h).
@@ -44,54 +44,51 @@
 ## Examples
 
 ### Script
-```python
-#!/usr/bin/env python
-# -*- coding: utf-8 -*-
-import DomoticzAPI as dom
 
+Script used here can be found at [test_hardware.py](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/tests/test_hardware.py)
 
-def main():
-    server = dom.Server()
-    # hw1 = dom.Hardware(server, "180")
-    hw1 = dom.Hardware(server, idx="18")
-    print(hw1)
-    print("{}: {} {}".format(hw1.name, hw1.api_status, hw1.api_title))
-    if hw1.exists():
-        print("Name = " + str(hw1.name))
-    else:
-        print("Hardware " + hw1.idx + " doesn't exists")
-
-    hw2 = dom.Hardware(server, Type=15, Port=1, Name="Sensors 1", Enabled="true")
-    hw2.add()
-    print(hw2)
-    print("{}: {} - {}".format(hw2.name, hw2.api_status, hw2.api_title))
-    hw2.name = "Sensors 2"
-    hw2.update()
-    print("{}: {} - {}".format(hw2.name, hw2.api_status, hw2.api_title))
-    hw2.delete()
-    print(hw2)
-    print("{}: {} - {}".format(hw2.name, hw2.api_status, hw2.api_title))
-    hw2.address = "10.10.0.10"
-    hw2.serialport = "1234"
-    hw2.add()
-    print(hw2)
-    print("{}: {} - {}".format(hw2.name, hw2.api_status, hw2.api_title))
-
-
-if __name__ == "__main__":
-    main()
-```
 ### Output
-```
-$ python3 test_hardware.py
-Hardware(Server("127.0.0.1", "8080"), "18", "Pi-hole")
-Pi-hole: OK Hardware
-Name = Pi-hole
-Hardware(Server("127.0.0.1", "8080"), "27", "Sensors 1")
-Sensors 1: OK - Hardware
-Sensors 2: OK - UpdateHardware
-Hardware(Server("127.0.0.1", "8080"), "None", "Sensors 2")
-Sensors 2: OK - DeleteHardware
-Hardware(Server("127.0.0.1", "8080"), "27", "Sensors 2")
-Sensors 2: OK - Hardware
+```pypylog
+$  python3 test_hardware.py
+********************************************************************************
+Test script...................: test_hardware.py
+********************************************************************************
+
+--------------------------------------------------------------------------------
+Create hw2 Class
+--------------------------------------------------------------------------------
+hw2...........................: Hardware(Server("localhost", "8080"), None: "Test API hw2", 15)
+
+--------------------------------------------------------------------------------
+Add hw2 to Domoticz
+--------------------------------------------------------------------------------
+hw2...........................: Hardware(Server("localhost", "8080"), 25: "Test API hw2", 15)
+type_name.....................: Dummy (Does nothing, use for virtual switches only)
+
+--------------------------------------------------------------------------------
+Create class hw1 from hw2 in Domoticz
+--------------------------------------------------------------------------------
+hw1...........................: Hardware(Server("localhost", "8080"), 25: "Test API hw2", 15)
+
+--------------------------------------------------------------------------------
+Rename hw2
+--------------------------------------------------------------------------------
+hw2...........................: Hardware(Server("localhost", "8080"), 25: "Test API hw2 renamed", 15)
+
+--------------------------------------------------------------------------------
+Delete hw2 to Domoticz
+--------------------------------------------------------------------------------
+hw2...........................: Hardware(Server("localhost", "8080"), None: "Test API hw2 renamed", 15)
+
+--------------------------------------------------------------------------------
+Modify object hw2 and add to Domoticz
+--------------------------------------------------------------------------------
+hw2...........................: Hardware(Server("localhost", "8080"), None: "Test API hw2 renamed", 15)
+hw2...........................: Hardware(Server("localhost", "8080"), 25: "Test API hw2 renamed", 15)
+
+--------------------------------------------------------------------------------
+Clean up test data
+--------------------------------------------------------------------------------
+hw1...........................: Hardware(Server("localhost", "8080"), None: "Test API hw2", 15)
+hw2...........................: Hardware(Server("localhost", "8080"), None: "Test API hw2 renamed", 15)
 ```
