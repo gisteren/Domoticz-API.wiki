@@ -11,6 +11,7 @@
   * [Device](./Device)
   * [RoomPlan](./RoomPlan)
   * [UserVariable](./UserVariable)
+  * [User](./User)
   * [Notification](./Notification)
   * [Color](./Color)
 * [Utilities](./Utilities)
