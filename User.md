@@ -1,6 +1,9 @@
+* [Constants](#constants)
 * [Methods](#methods)
 * [Properties](#properties)
 * [Examples](#examples)
+
+## Constants
 
 ## Methods
 | Method             | Description                              | Example
@@ -14,7 +17,7 @@
 | **remove_tab**     | Remove tab for user                      | user.remove_tab(user.USER_TAB_SWITCHES)
 
 
-## Properties **[_(p1)_](#propertynotes)**
+## Properties
 
 | Property              | Set   | Description
 | :---                  | :---: | :---
