@@ -30,7 +30,6 @@
 | **UVE_TYPE_STRING**   | String, e.g. "abc"
 | **UVE_TYPE_DATE**     | Date in format DD/MM/YYYY
 | **UVE_TYPE_TIME**     | Time in 24 hr format HH:MM
-| **UVE_TYPE_DATETIME** | Datetime in format DD/MM/YYYY HH:MM
 
 ### Examples
 
