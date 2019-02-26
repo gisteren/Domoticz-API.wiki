@@ -47,20 +47,57 @@ Script used here can be found at [test_api.py](https://github.com/Xorfor/Domotic
 ```pypylog
 $ python3 test_api.py
 ********************************************************************************
-Test script ........... : test_api.py
+Test script ........... : test_api.py (0.12.2-beta)
 ********************************************************************************
-Servertime ............... : 2019-01-16 23:11:12
-ServertimeDT ............. : 2019-01-16 23:11:12
-Sunrise .................. : 08:43
-Sunset ................... : 16:59
-SunsetDT ................. : 2019-01-16 16:59:00
 
+--------------------------------------------------------------------------------
+Current values
+--------------------------------------------------------------------------------
+server.servertime ........ : 2019-02-26 23:03:30
+server.servertime_dt ..... : 2019-02-26 23:03:30
+server.sunrise ........... : 07:35
+server.sunset ............ : 18:14
+server.sunset_dt ......... : 2019-02-26 18:14:00
+
+--------------------------------------------------------------------------------
+Current properties
+--------------------------------------------------------------------------------
 server.api ............... : API(http://localhost:8080/json.htm?type=command&param=getSunRiseSet): getSunRiseSet-OK
-server.api.data .......... : {'CivTwilightEnd': '17:38', 'CivTwilightStart': '08:04', 'NautTwilightStart': '07:21', 'NautTwilightEnd': '18:21', 'SunAtSouth': '12:05', 'AstrTwilightStart': '06:41', 'DayLength': '08:15', 'title': 'getSunRiseSet', 'Sunrise': '08:43', 'status': 'OK', 'Sunset': '16:59', 'ServerTime': '2019-01-16 23:11:12', 'AstrTwilightEnd': '19:01'}
+server.api.data .......... : {'SunAtSouth': '12:05', 'AstrTwilightStart': '05:41', 'status': 'OK', 'Sunrise': '07:35', 'title': 'getSunRiseSet', 'DayLength': '10:40', 'Sunset': '18:14', 'CivTwilightEnd': '18:48', 'NautTwilightEnd': '19:28', 'AstrTwilightEnd': '20:07', 'CivTwilightStart': '07:00', 'NautTwilightStart': '06:21', 'ServerTime': '2019-02-26 23:03:30'}
 server.api.message ....... : None
 server.api.payload ....... : None
 server.api.querystring ... : type=command&param=getSunRiseSet
 server.api.status ........ : OK
 server.api.title ......... : getSunRiseSet
 server.api.url ........... : http://localhost:8080/json.htm?type=command&param=getSunRiseSet
+
+--------------------------------------------------------------------------------
+Setting properties
+--------------------------------------------------------------------------------
+server.api.message         = test
+server.api.message ....... : test
+server.api.status          = test
+server.api.status ........ : ERR
+server.api.title           = test
+server.api.title ......... : test
+server.api.querystring     = type=command&param=getversion
+server.api.querystring ... : type=command&param=getversion
+
+--------------------------------------------------------------------------------
+Call methods
+--------------------------------------------------------------------------------
+Method ................... : call with type=command&param=getversion
+
+--------------------------------------------------------------------------------
+New properties
+--------------------------------------------------------------------------------
+server.api ............... : API(http://localhost:8080/json.htm?type=command&param=getversion): GetVersion-OK
+server.api.data .......... : {'dzvents_version': '2.4.14', 'status': 'OK', 'title': 'GetVersion', 'python_version': '3.5.3 (default, Sep 27 2018, 17:25:39) \n[GCC 6.3.0 20170516]', 'SystemName': 'linux', 'DomoticzUpdateURL': 'https://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l', 'Revision': 10525, 'hash': '31571d5e', 'build_time': '2019-02-25 09:17:32', 'UseUpdate': True, 'HaveUpdate': False, 'version': '4.10525'}
+server.api.message ....... : None
+server.api.payload ....... : None
+server.api.querystring ... : type=command&param=getversion
+server.api.status ........ : OK
+server.api.title ......... : GetVersion
+server.api.url ........... : http://localhost:8080/json.htm?type=command&param=getversion
+version .................. : 4.10525
 ```
