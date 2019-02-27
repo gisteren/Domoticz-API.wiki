@@ -42,7 +42,7 @@ Script used here can be found at [test_uservariable.py](https://github.com/Xorfo
 ```pypylog
 $ python3 uservariable.py
 ********************************************************************************
-Test script ........... : test_uservariable.py
+Test script ........... : test_uservariable.py (0.12.2-beta)
 ********************************************************************************
 
 --------------------------------------------------------------------------------
@@ -56,24 +56,33 @@ UserVariable(Server("localhost", "8080"), 1: "API Test 1", 1, "1.23")
 --------------------------------------------------------------------------------
 Add
 --------------------------------------------------------------------------------
-UserVariable(Server("localhost", "8080"), 2: "API Test 2", 0, "1")
+var2 exists: False
+UserVariable(Server("localhost", "8080"), 2: "API Test 2", 0, "4")
+var2 exists: True
+Last update: 2019-02-27 19:56:04
 
 --------------------------------------------------------------------------------
 Change value
 --------------------------------------------------------------------------------
-UserVariable(Server("localhost", "8080"), 1: "API Test 1", 1, "11.87")
-UserVariable(Server("localhost", "8080"), 2: "API Test 2", 0, "11")
+UserVariable(Server("localhost", "8080"), 1: "API Test 1", 1, "9.87")
+UserVariable(Server("localhost", "8080"), 2: "API Test 2", 0, "6")
+Last update: 2019-02-27 19:56:04
 
 --------------------------------------------------------------------------------
 Update variable
 --------------------------------------------------------------------------------
-UserVariable(Server("localhost", "8080"), 2: "API Test 3", 0, "11")
-UserVariable(Server("localhost", "8080"), 2: "API Test 3", 2, "11")
+UserVariable(Server("localhost", "8080"), 2: "API Test 3", 0, "6")
+UserVariable(Server("localhost", "8080"), 2: "API Test 3", 2, "6")
 UserVariable(Server("localhost", "8080"), 2: "API Test 3", 2, "Hello world")
+UserVariable(Server("localhost", "8080"), 2: "API Test 4", 2, "Hello world")
+UserVariable(Server("localhost", "8080"), 2: "API Test 4", 2, "Hello world")
+UserVariable(Server("localhost", "8080"), 2: "API Test 4", 2, "Test")
+UserVariable(Server("localhost", "8080"), 2: "API Test 4", 2, "1")
+UserVariable(Server("localhost", "8080"), 2: "API Test 4", 0, "1")
 
 --------------------------------------------------------------------------------
 Cleanup test data
 --------------------------------------------------------------------------------
-UserVariable(Server("localhost", "8080"), None: "API Test 1", 1, "11.87")
-UserVariable(Server("localhost", "8080"), None: "API Test 3", 2, "Hello world")
+UserVariable(Server("localhost", "8080"), None: "API Test 1", 1, "9.87")
+UserVariable(Server("localhost", "8080"), None: "API Test 4", 0, "1")
 ```
