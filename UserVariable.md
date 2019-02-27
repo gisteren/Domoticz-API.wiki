@@ -25,19 +25,19 @@
 
 | Type                  | Description
 | :---                  | :---
-| **UVE_TYPE_INTEGER**  | Integer, e.g. -1, 1, 0, 2, 10
-| **UVE_TYPE_FLOAT**    | Float, e.g. -1.1, 1.2, 3.1
-| **UVE_TYPE_STRING**   | String, e.g. "abc"
 | **UVE_TYPE_DATE**     | Date in format DD/MM/YYYY
+| **UVE_TYPE_FLOAT**    | Float, e.g. -1.1, 1.2, 3.1
+| **UVE_TYPE_INTEGER**  | Integer, e.g. -1, 1, 0, 2, 10
+| **UVE_TYPE_STRING**   | String, e.g. "abc"
 | **UVE_TYPE_TIME**     | Time in 24 hr format HH:MM
 
-### Examples
+## Examples
 
-#### Script
+### Script
 
 Script used here can be found at [test_uservariable.py](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/tests/test_uservariable.py)
 
-#### Output
+### Output
 
 ```pypylog
 $ python3 uservariable.py
