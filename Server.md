@@ -71,36 +71,42 @@ Script used here can be found at [test_server.py](https://github.com/Xorfor/Domo
 
 ```pypylog
 $ python3 test_server.py
+********************************************************************************
+Test script ................ : test_server.py (0.12.3-beta)
+********************************************************************************
 
-********************************************************************************
-Test script ........... : test_server.py
-********************************************************************************
-server ................ : Server("localhost", "8080")
-Domoticz version ...... : 4.10362
-Build time ............ : 2019-01-18 16:46:09
-DomoticzUpdateURL ..... : https://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l
-Update available ...... : False
+server ..................... : Server("localhost", "8080"): True
+
+Domoticz version ........... : 4.10532
+Build time ................. : 2019-02-28 15:51:54
+DomoticzUpdateURL .......... : https://www.domoticz.com/download.php?channel=beta&type=release&system=linux&machine=armv7l
+Update available ........... : False
 
 --------------------------------------------------------------------------------
 SunRiseSet
 --------------------------------------------------------------------------------
-Servertime ............ : 2019-01-19 22:20:18
-ServertimeDT .......... : 2019-01-19 22:20:18
-Sunrise ............... : 08:40
-Sunset ................ : 17:04
-SunsetDT .............. : 2019-01-19 17:04:00
+servertime ................. : 2019-02-28 23:58:29
+servertime_dt .............. : 2019-02-28 23:58:29
+act_time ................... : 1551394709
+
+Location set:
+sunrise .................... : 07:30
+sunset ..................... : 18:18
+sunrise_dt ................. : 2019-02-28 07:30:00
+sunset_dt .................. : 2019-02-28 18:18:00
 
 --------------------------------------------------------------------------------
 Log message
 --------------------------------------------------------------------------------
-querystring ........... : type=command&param=addlogmessage&message=Test 1
+querystring ................ : type=command&param=addlogmessage&message=DomoticzAPI.server.logmessage: Test 1
+url ........................ : http://localhost:8080/json.htm?type=command&param=addlogmessage&message=DomoticzAPI.server.logmessage%3A%20Test%201
 
 --------------------------------------------------------------------------------
 Settings
 --------------------------------------------------------------------------------
-AcceptNewHardware ..... : 1
-Latitude .............. : 52.411920
-SecPassword ........... : d41d8cd98f00b204e9800998ecf8427e
+AcceptNewHardware .......... : 1
+Latitude ................... : 52.411920
+SecPassword ................ : d41d8cd98f00b204e9800998ecf8427e
 ```
 ### Domoticz log
 In the Domoticz log you will see an entry of the Log message test:
