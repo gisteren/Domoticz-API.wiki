@@ -102,6 +102,15 @@ AcceptNewHardware ..... : 1
 Latitude .............. : 52.411920
 SecPassword ........... : d41d8cd98f00b204e9800998ecf8427e
 ```
+### Domoticz log
+In the Domoticz log you will see an entry of the Log message test:
+
+```pypylog
+...
+2019-02-28 23:53:19.944 Status: Incoming connection from: ::1 
+2019-02-28 23:53:23.433 Status: DomoticzAPI.server.logmessage: Test 1
+... 
+```
 
 ## Undocumented JSON URLs
 * /json.htm?type=command&param=checkforupdate&forced=true
