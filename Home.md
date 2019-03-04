@@ -28,10 +28,10 @@ This API also gives you a more consistent interface to Domoticz then offered the
 
 
 ## Common methods
-The following methods are used in the classes Hardware, Device, RoomPlan, and UserVariable:
+The following methods are used in the classes Hardware, Device, RoomPlan, User and UserVariable:
 
 | Method     | Description
 | :---       | :---
-| **add**    | Will add [Hardware](./Hardware), [Device](./Device), [RoomPlan](./RoomPlan) or [UserVariable](./UserVariable) to Domoticz.
-| **delete** | Delete [Hardware](./Hardware), [Device ](./Device), [RoomPlan](./RoomPlan) or [UserVariable](./UserVariable) in Domoticz
-| **exists** | Will check whether the [Server](./Server), [Hardware](./Hardware), [Device ](./Device), [RoomPlan](./RoomPlan) or [UserVariable](./UserVariable) already exists in Domoticz.
+| **add**    | Will add [Hardware](./Hardware), [Device](./Device), [RoomPlan](./RoomPlan), [User](./User) or [UserVariable](./UserVariable) to Domoticz.
+| **delete** | Delete [Hardware](./Hardware), [Device ](./Device), [RoomPlan](./RoomPlan), [User](./User) or [UserVariable](./UserVariable) in Domoticz
+| **exists** | Will check whether the [Server](./Server), [Hardware](./Hardware), [Device ](./Device), [RoomPlan](./RoomPlan), [User](./User) or [UserVariable](./UserVariable) already exists in Domoticz.
