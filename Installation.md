@@ -4,9 +4,9 @@
 To install the DomoticzAPI package:
 
 ```
-$ git clone https://github.com/Xorfor/Domoticz-API.git
-$ cd Domoticz-API
-$ sudo pip3 install .  -t /usr/lib/python3.5
+git clone https://github.com/Xorfor/Domoticz-API.git
+cd Domoticz-API
+sudo pip3 install .  -t /usr/lib/python3.5
 ```
 
 This last command will install the DomoticzAPI in a directory, which is in the path for Domoticz Python plugins. It gives you:
@@ -22,8 +22,8 @@ Successfully installed DomoticzAPI-0.7.0b0
 ```
 Cleanup:
 ```
-$ cd ..
-$ rm Domoticz-API -rf
+cd ..
+rm Domoticz-API -rf
 ```
 ### Windows
 #### Installing Pip
@@ -40,16 +40,20 @@ Collecting pip
     100% |████████████████████████████████| 1.4MB 6.6MB/s
 Collecting wheel
   Downloading https://files.pythonhosted.org/packages/96/ba/a4702cbb6a3a485239fbe9525443446203f00771af9ac000fa3ef2788201/wheel-0.33.1-py2.py3-none-any.whl
-Installing collected packages: pip, wheel
-  Found existing installation: pip 18.0
-    Uninstalling pip-18.0:
-      Successfully uninstalled pip-18.0
-  The script wheel.exe is installed in 'C:\Users\arnou\AppData\Local\Programs\Python\Python36-32\Scripts' which is not on PATH.
-  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
 Successfully installed pip-19.0.3 wheel-0.33.1
 ```
-
+To check the correct installation:
+```
+python -m pip help
+```
 Pip is now installed!
+
+Now install the Domoticz-API
+```
+git clone https://github.com/Xorfor/Domoticz-API.git
+cd Domoticz-API
+
+```
 
 ## Remove
 
