@@ -19,6 +19,11 @@ Successfully built DomoticzAPI
 Installing collected packages: DomoticzAPI
 Successfully installed DomoticzAPI-0.7.0b0
 ```
+Cleanup:
+```
+cd ..
+rm Domoticz-API -rf
+```
 
 ## Remove
 
