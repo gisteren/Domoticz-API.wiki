@@ -1,5 +1,6 @@
 ## Installation
 
+### Raspberry Pi
 To install the DomoticzAPI package:
 
 ```
@@ -21,9 +22,10 @@ Successfully installed DomoticzAPI-0.7.0b0
 ```
 Cleanup:
 ```
-cd ..
-rm Domoticz-API -rf
+$ cd ..
+$ rm Domoticz-API -rf
 ```
+### Windows
 
 ## Remove
 
