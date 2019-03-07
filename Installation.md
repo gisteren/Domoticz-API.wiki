@@ -26,6 +26,13 @@ $ cd ..
 $ rm Domoticz-API -rf
 ```
 ### Windows
+#### Installing Pip
+Once you’ve confirmed that Python is correctly installed, you can proceed with installing Pip.
+Download [get-pip.py](//bootstrap.pypa.io/get-pip.py) to a folder on your computer.
+Open a command prompt and navigate to the folder containing get-pip.py.
+Run the following command:
+```python get-pip.py```
+Pip is now installed!
 
 ## Remove
 
