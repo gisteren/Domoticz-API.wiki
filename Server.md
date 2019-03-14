@@ -47,6 +47,7 @@ This class is used to define the Domoticz server.
 | **language**              |       | Language. Default = `DEFAULT_LANGUAGE`
 | **nauttwilightend** (*)   |       | Nautical twilight end time. Format %H:%M
 | **nauttwilightstart** (*) |       | Nautical twilight start time. Format %H:%M
+| **password**              |  ✔️  | Domoticz password
 | **port**                  |  ✔️  | The port number of your Domoticz installation, this is optional.<br/>Default = `DEFAULT_PORT`
 | **python_version**        |       | Description of the current Python version used by Domoticz
 | **revision**              |       | Domoticz revision (?)
@@ -57,6 +58,7 @@ This class is used to define the Domoticz server.
 | **sunset** (*)            |       | Sunset time. Format %H:%M
 | **systemname**            |       | System name
 | **translation**           |       | [Translation](./Translation) class
+| **user**                  |  ✔️  | Domoticz user
 | **version**               |       | Current Domoticz version
 
 (*) These properties have also a `*_dt` (eg. `sunrise_dt`) equivalent, which returns a datetime object instead of a string.
