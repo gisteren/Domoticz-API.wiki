@@ -10,7 +10,7 @@
   * [Hardware](./Hardware)
   * [Device](./Device)
   * [RoomPlan](./RoomPlan)
-  * [Scene](./Scene)
+  * [Scene](./Scene (Group))
   * [UserVariable](./UserVariable)
   * [User](./User)
   * [Notification](./Notification)
