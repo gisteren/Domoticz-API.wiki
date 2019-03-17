@@ -28,7 +28,7 @@ This API also gives you a more consistent interface to Domoticz then offered the
 
 
 ## Common methods
-The following methods are used in the classes Hardware, Device, RoomPlan, User and UserVariable:
+The following methods are used in the classes Hardware, Device, RoomPlan, Scene, User and UserVariable:
 
 | Method     | Description
 | :---       | :---
