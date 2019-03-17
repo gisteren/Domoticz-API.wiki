@@ -37,3 +37,55 @@
 | **type**         |  ✔️  | Type of the scene. Can be Scene.STYPE_SCENE or Scene.STYPE_GROUP
 | **usedbycamera** |       | Used by camera?
 
+## Examples
+
+### Script
+
+Script used here can be found at [test_scene.py](https://github.com/Xorfor/Domoticz-API/blob/master/DomoticzAPI/tests/test_scene.py)
+
+### Output
+
+```pypylog
+$ python3 test_scene.py                       ********************************************************************************
+Test script ........... : test_scene.py (0.12.6-beta)
+********************************************************************************
+Server("localhost", "8080"): True
+
+********************************************************************************
+Non existing scene
+********************************************************************************
+scene1 ................. : Scene((Server("localhost", "8080"): True) None: "xyz" - None)
+Scene xyz does not exist!!!
+
+********************************************************************************
+Existing scene
+********************************************************************************
+scene2 ................. : Scene((Server("localhost", "8080"): True) None: "Woonkamer" - None)
+Scene Woonkamer does not exist!!!
+
+********************************************************************************
+Create new scene
+********************************************************************************
+scene1 ................. : Scene((Server("localhost", "8080"): True) None: "xyz" - None)
+scene1 ................. : Scene((Server("localhost", "8080"): True) None: "Test API Scene" - None)
+scene1 ................. : Scene((Server("localhost", "8080"): True) None: "Test API Scene" - 0)
+scene1 ................. : Scene((Server("localhost", "8080"): True) 4: "Test API Scene" - 0)
+scene1 ................. : Scene((Server("localhost", "8080"): True) 4: "Test API Scene renamed" - 0)
+scene1 ................. : Scene((Server("localhost", "8080"): True) 4: "Test API Scene renamed" - 1)
+scene1.status .......... : Off
+scene1.status .......... : On
+scene1.status .......... : Off
+scene1.favorite ........ : False
+scene1.favorite ........ : True
+scene1.favorite ........ : False
+scene1.protected ....... : False
+scene1.protected ....... : True
+scene1.protected ....... : False
+scene1.onaction ........ :
+scene1.onaction ........ : Grumppff
+scene1.onaction ........ : None
+
+********************************************************************************
+Cleanup test data
+********************************************************************************
+```
