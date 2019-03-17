@@ -46,7 +46,8 @@ Script used here can be found at [test_scene.py](https://github.com/Xorfor/Domot
 ### Output
 
 ```pypylog
-$ python3 test_scene.py                       ********************************************************************************
+$ python3 test_scene.py
+********************************************************************************
 Test script ........... : test_scene.py (0.12.6-beta)
 ********************************************************************************
 Server("localhost", "8080"): True
