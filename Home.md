@@ -1,6 +1,6 @@
 Welcome to the Python Domoticz-API Wiki.
 
-* Do you want to write python scripts like in DzVents?
+* Do you want to write Python scripts like in DzVents?
 * Do you want to access devices from different Domoticz servers?
 * Do you want to access User Variables, Translations, Settings, etc?
 
