@@ -31,9 +31,9 @@
 | **offaction**    |  ✔️  | Action to switch off the scene/group
 | **onaction**     |  ✔️  | Action to switch on the scene/group
 | **protected**    |  ✔️  | (Un)set scene/group protected
-| **server**       |  ✔️  | Domoticz server object where to maintain this scene/group
+| **server**       |       | Domoticz server object where to maintain this scene/group
 | **status**       |  ✔️  | Status of the scene/group. Can be ON or OFF
-| **timers**       |  ✔️  | 
+| **timers**       |       | 
 | **type**         |  ✔️  | Type of the scene. Can be Scene.STYPE_SCENE or Scene.STYPE_GROUP
-| **usedbycamera** |  ✔️  | Used by camera?
+| **usedbycamera** |       | Used by camera?
 
