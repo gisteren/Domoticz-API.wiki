@@ -32,6 +32,6 @@ The following methods are used in the classes Hardware, Device, RoomPlan, User a
 
 | Method     | Description
 | :---       | :---
-| **add**    | Will add [Hardware](./Hardware), [Device](./Device), [RoomPlan](./RoomPlan), [User](./User) or [UserVariable](./UserVariable) to Domoticz.
-| **delete** | Delete [Hardware](./Hardware), [Device ](./Device), [RoomPlan](./RoomPlan), [User](./User) or [UserVariable](./UserVariable) in Domoticz
-| **exists** | Will check whether the [Server](./Server), [Hardware](./Hardware), [Device ](./Device), [RoomPlan](./RoomPlan), [User](./User) or [UserVariable](./UserVariable) already exists in Domoticz.
+| **add**    | Will add [Hardware](./Hardware), [Device](./Device), [RoomPlan](./RoomPlan), [Scene](./Scene-(Group)), [User](./User) or [UserVariable](./UserVariable) to Domoticz.
+| **delete** | Delete [Hardware](./Hardware), [Device ](./Device), [RoomPlan](./RoomPlan), [Scene](./Scene-(Group)), [User](./User) or [UserVariable](./UserVariable) in Domoticz
+| **exists** | Will check whether the [Server](./Server), [Hardware](./Hardware), [Device ](./Device), [RoomPlan](./RoomPlan), [Scene](./Scene-(Group)), [User](./User) or [UserVariable](./UserVariable) already exists in Domoticz.
