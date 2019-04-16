@@ -44,6 +44,8 @@ This class is used to define the Domoticz server.
 | **dzvents_version**       |       | Current dzVents version
 | **hash**                  |       | Github hash of the current Domoticz version
 | **haveupdate**            |       | Domoticz update available?
+| **is_day**                |       | True if day else False
+| **is_night**              |       | True if day else False
 | **language**              |       | Language. Default = `DEFAULT_LANGUAGE`
 | **nauttwilightend** (*)   |       | Nautical twilight end time. Format %H:%M
 | **nauttwilightstart** (*) |       | Nautical twilight start time. Format %H:%M
