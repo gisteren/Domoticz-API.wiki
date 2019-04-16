@@ -45,7 +45,7 @@ This class is used to define the Domoticz server.
 | **hash**                  |       | Github hash of the current Domoticz version
 | **haveupdate**            |       | Domoticz update available?
 | **is_day**                |       | True if day else False
-| **is_night**              |       | True if day else False
+| **is_night**              |       | True if night else False
 | **language**              |       | Language. Default = `DEFAULT_LANGUAGE`
 | **nauttwilightend** (*)   |       | Nautical twilight end time. Format %H:%M
 | **nauttwilightstart** (*) |       | Nautical twilight start time. Format %H:%M
@@ -63,7 +63,7 @@ This class is used to define the Domoticz server.
 | **user**                  |  ✔️  | Domoticz user
 | **version**               |       | Current Domoticz version
 
-(*) These properties have also a `*_dt` (eg. `sunrise_dt`) equivalent, which returns a datetime object instead of a string.
+(*) These properties have also a `*_dt` (eg. `sunrise_dt`) equivalent, which returns a **datetime** object instead of a string.
 
 ## Examples
 
