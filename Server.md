@@ -63,7 +63,7 @@ This class is used to define the Domoticz server.
 | **user**                  |  ✔️  | Domoticz user
 | **version**               |       | Current Domoticz version
 
-(*) These properties have also a `*_dt` (eg. `sunrise_dt`) equivalent, which returns a **datetime** object instead of a string.
+(*) These properties have also a `*_dt` (eg. `sunrise_dt`) equivalent, which returns a [datetime](https://docs.python.org/3/library/datetime.html) object instead of a string.
 
 ## Examples
 
