@@ -34,12 +34,12 @@ This class is used to define the Domoticz server.
 | **act_time**              |       | Current date time on the Domoticz server expressed as condensed UTC-label
 | **address**               |  ✔️  | IP-address or hostname of your Domoticz installation.<br/>Default = `DEFAULT_ADDRESS`
 | **api**                   |       | [API](./API) class
-| **astrtwilightend** (*)   |       | Astronomical twilight start time. Format %H:%M
-| **astrtwilightstart** (*) |       | Astronomical twilight end time. Format %H:%M
-| **build_time** (*)        |       | Date time of the current Domoticz software
+| **astrtwilightend**&nbsp;(*)   |       | Astronomical twilight start time. Format %H:%M
+| **astrtwilightstart**&nbsp;(*) |       | Astronomical twilight end time. Format %H:%M
+| **build_time**&nbsp;(*)        |       | Date time of the current Domoticz software
 | **daylength**             |       | Day length in hh:mm:ss
-| **civtwilightend** (*)    |       | Civil twilight end time. Format %H:%M
-| **civtwilightstart** (*)  |       | Civil twilight start time. Format %H:%M
+| **civtwilightend**&nbsp;(*)    |       | Civil twilight end time. Format %H:%M
+| **civtwilightstart**&nbsp;(*)  |       | Civil twilight start time. Format %H:%M
 | **domoticzupdateurl**     |       | Url used to update Domoticz
 | **dzvents_version**       |       | Current dzVents version
 | **hash**                  |       | Github hash of the current Domoticz version
@@ -47,17 +47,17 @@ This class is used to define the Domoticz server.
 | **is_day**                |       | True if day else False
 | **is_night**              |       | True if night else False
 | **language**              |       | Language. Default = `DEFAULT_LANGUAGE`
-| **nauttwilightend** (*)   |       | Nautical twilight end time. Format %H:%M
-| **nauttwilightstart** (*) |       | Nautical twilight start time. Format %H:%M
+| **nauttwilightend**&nbsp;(*)   |       | Nautical twilight end time. Format %H:%M
+| **nauttwilightstart**&nbsp;(*) |       | Nautical twilight start time. Format %H:%M
 | **password**              |  ✔️  | Domoticz password
 | **port**                  |  ✔️  | The port number of your Domoticz installation, this is optional.<br/>Default = `DEFAULT_PORT`
 | **python_version**        |       | Description of the current Python version used by Domoticz
 | **revision**              |       | Domoticz revision (?)
-| **server** (*)            |       | Current date time on the Domoticz server. Format %Y-%m-%d %H:%M:%S
+| **server**&nbsp;(*)            |       | Current date time on the Domoticz server. Format %Y-%m-%d %H:%M:%S
 | **setting**               |       | [Setting](./Setting) class
-| **sunatsouth** (*)        |       | Sun at south. Format %H:%M
-| **sunrise** (*)           |       | Sunrise time. Format %H:%M
-| **sunset** (*)            |       | Sunset time. Format %H:%M
+| **sunatsouth**&nbsp;(*)        |       | Sun at south. Format %H:%M
+| **sunrise**&nbsp;(*)           |       | Sunrise time. Format %H:%M
+| **sunset**&nbsp;(*)            |       | Sunset time. Format %H:%M
 | **systemname**            |       | System name
 | **translation**           |       | [Translation](./Translation) class
 | **user**                  |  ✔️  | Domoticz user
