@@ -6,15 +6,15 @@
 
 ### Methods
 
-| Method         | Description                   | Example
-| :---           | :---                          | :---
-| **\_\_init__** | Initializes the Setting class | `server = dom.Server()` This will also initiate the Setting class in this Server.
+| Method           | Description                   | Example
+| :---             | :---                          | :---
+| **\_\_init__**   | Initializes the Setting class | `server = dom.Server()` This will also initiate the Setting class in this Server.
 
 ### Functions
 
-| Function  | Description
-| :---      | :---
-| **value** | Retrieves the value from the specified setting, eg. `server.setting.value("BatterLowLevel")`
+| Function         | Description
+| :---             | :---
+| **get_value**    | Retrieves the value from the specified setting, eg. `server.setting.get_value("BatterLowLevel"` or `server.setting.get_value(dom.Settings.KEY_ALLOWWIDGETORDERING)`
 
 ### Examples
 

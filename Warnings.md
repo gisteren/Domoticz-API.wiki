@@ -1,10 +1,12 @@
 During writing this API, I found out that the [Domoticz API/JSON URL's](https://www.domoticz.com/wiki/Domoticz_API/JSON_URL%27s) (handled by [WebServer.cpp](https://github.com/domoticz/domoticz/blob/development/main/WebServer.cpp)) are not consequent. This page is to summarize these pitfalls for other developers.
 * [Server](#server)
+* [Setting](#setting)
 * [Hardware](#hardware)
 * [Device](#device)
 * [Notification](#notification)
 * [Unknown functionality](#unknown-functionality)
 * [Other](#other)
+
 ## Server
 Call `/json.htm?type=command&param=getSunRiseSet`. You will get something like:
 ```JSON
@@ -25,6 +27,16 @@ Call `/json.htm?type=command&param=getSunRiseSet`. You will get something like:
 }
 ```
 As you can see most values do not include the date (like in `ServerTime`).
+
+## Setting
+1. To set one setting, requires that you set ALL settings at once.
+2. For the switches (checkboxes) in the Domotics tabs, so will get 0 or 1 (with `/json.htm?type=settings`) for **on** or **off**. However to set these settings you have to use **'on'** or do not send this value (= 'off').
+Some key 
+3. Some keys to get a setting are different to set this setting, eg.:
+| set              | get
+| :---             | :---
+| checkforupdates  | UseAutoUpdate
+| enableautobackup | UseAutoBackup
 
 ## Hardware
 Add hardware of the type `Dummy` in Domoticz. The interface will ask you for:
