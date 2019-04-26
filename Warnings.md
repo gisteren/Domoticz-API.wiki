@@ -33,7 +33,8 @@ As you can see most values do not include the date (like in `ServerTime`).
 2. For the switches (checkboxes) in the Domotics tabs, so will get 0 or 1 (with `/json.htm?type=settings`) for **on** or **off**. However to set these settings you have to use **'on'** or do not send this value (= 'off').
 Some key 
 3. Some keys to get a setting are different to set this setting, eg.:
-| set              | get
+
+| set_value        | get_value
 | :---             | :---
 | checkforupdates  | UseAutoUpdate
 | enableautobackup | UseAutoBackup
