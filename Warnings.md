@@ -152,17 +152,16 @@ In this API, the next undocumented url is used:
 type=command&param=resetsecuritystatus&idx=IDX&switchcmd=VALUE
 ```
 ## Notification
-Subsystem `telegram` is not on the list in the Domoticz API Wiki.
 It seems (according to the log) that notifications are send to `gcm`, `http` and `kodi`, also when they are disabled!!!
 
 ## Settings
-Settings can be store with `storesettings.webem`. However this call is totally different from the other calls:
+Settings can be stored with `storesettings.webem`. However this call is totally different from the other calls:
 
 1. **ALL (!)** settings are send with this call
 1. `on` settings has to be send with this call else they are switched off
 1. `/json.htm?type=settings` gives for the `on` switches a `1` else `0`
 1. Settings has to be send as data, not in the url
-1. In `/json.htm?type=settings` you will find the keys `UseAutoUpdate` and `UseAutoBackup`, but in `storesettings.webem` you have tp use `checkforupdates` and `enableautobackup`.
+1. In `/json.htm?type=settings` you will find the keys `UseAutoUpdate` and `UseAutoBackup`, but in `storesettings.webem` you have to use `checkforupdates` and `enableautobackup`.
 1. `DisableDzVentsSystem` works in the opposite way, so `1` means **off**
 
 ## Unknown functionality
