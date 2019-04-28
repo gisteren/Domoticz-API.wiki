@@ -1,10 +1,8 @@
-## How to use
-
-### Basic recipes
+## Basic recipes
 
 The following recipes demonstrate some of the capabilities of the DomoticzAPI library. Please note that all recipes are written assuming Python 3.
 
-#### Importing DomoticzAPI
+### Importing DomoticzAPI
 In Python, libraries and functions used in a script must be imported by name at the top of the file, with the exception of the functions built into Python by default.
 
 For example:
@@ -19,7 +17,7 @@ Now `DomoticzAPI` is available directly in your script:
 >>> print(DomoticzAPI.VERSION)
 ```
 
-Alternative you can use a local name for this library:
+Alternative you can use a local name (alias) for this library:
 
 ```python
 >>> import DomoticzAPI as dom
