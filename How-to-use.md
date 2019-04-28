@@ -10,23 +10,23 @@ In Python, libraries and functions used in a script must be imported by name at 
 For example:
 
 ```python
-import DomoticzAPI
+>>> import DomoticzAPI
 ```
 
 Now `DomoticzAPI` is available directly in your script:
 
 ```python
-print(DomoticzAPI.VERSION)
+>>> print(DomoticzAPI.VERSION)
 ```
 
 Alternative you can use a local name for this library:
 
 ```python
-import DomoticzAPI as dom
+>>> import DomoticzAPI as dom
 ```
 
 Now `dom` is available in your script:
 
 ```python
-print(dom.VERSION)
+>>> print(dom.VERSION)
 ```
