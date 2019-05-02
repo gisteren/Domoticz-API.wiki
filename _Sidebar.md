@@ -1,6 +1,8 @@
 ## DomoticzAPI
 * [Home](https://github.com/Xorfor/Domoticz-API/wiki)
 * [Installation](./Installation)
+  * [Raspberry Pi](./installation/Raspberry-Pi.md)
+  * [Windows](./installation/Windows.md)
 * [How to use](./How-to-use)
 
 ### Reference
