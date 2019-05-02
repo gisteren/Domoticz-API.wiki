@@ -40,6 +40,7 @@ import DomoticzAPI as dom
 
 def main():
     server = dom.Server()
+    print(server)
 
 if __name__ == "__main__":
     main()
@@ -51,7 +52,36 @@ In this case we connect to a Domoticz server installed on the same system/comput
 import DomoticzAPI as dom
 
 def main():
-    server = dom.Server(address="192.168.0.10", port="8080")
+    server = dom.Server(address="192.168.0.10")
+    print(server)
+
+if __name__ == "__main__":
+    main()
+```
+
+or, if you specified an other port:
+
+```python
+import DomoticzAPI as dom
+
+def main():
+    server = dom.Server(address="192.168.0.21", port="8081")
+    print(server)
+
+if __name__ == "__main__":
+    main()
+```
+
+You can also connect to multiple servers at the same time
+
+```python
+import DomoticzAPI as dom
+
+def main():
+    server1 = dom.Server(address="192.168.0.10")
+    server2 = dom.Server(address="192.168.0.11")
+    print(server1)
+    print(server2)
 
 if __name__ == "__main__":
     main()

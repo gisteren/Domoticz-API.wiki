@@ -26,6 +26,7 @@
 | version_micro  | Returns the API micro version.
 
 ## Examples
+
 ### Script
 ```python
 #!/usr/bin/env python
