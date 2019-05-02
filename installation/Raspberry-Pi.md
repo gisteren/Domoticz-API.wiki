@@ -1,6 +1,4 @@
-## Raspberry Pi
-
-### Installation
+## Installation
 To install the DomoticzAPI package:
 
 ```

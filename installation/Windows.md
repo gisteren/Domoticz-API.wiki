@@ -1,6 +1,4 @@
-## Windows
-
-### Installing Pip
+## Installing Pip
 * Download [get-pip.py](//bootstrap.pypa.io/get-pip.py) to a folder on your computer.
 * Open a command prompt and navigate to the folder containing get-pip.py.
 * Run the following command:
@@ -22,7 +20,7 @@ python -m pip help
 ```
 Pip is now installed!
 
-### Installation
+## Installation
 Now install the Domoticz-API
 ```
 git clone https://github.com/Xorfor/Domoticz-API.git
@@ -31,7 +29,7 @@ cd Domoticz-API
 
 ## Update
 
-### Remove
+## Remove
 To remove the DomoticzAPI package:
 ```
 sudo pip3 uninstall DomoticzAPI -y
