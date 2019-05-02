@@ -3,5 +3,5 @@ Of course what you need to use this API is a Domoticz installation. Please look 
 
 ## Installation guides
 The following instruction can be found to install this Domoticz API on
- * [Raspberry Pi](./installation/Raspberry-Pi)
- * [Windows](./installation/Windows)
+ * [Raspberry Pi](./Raspberry-Pi)
+ * [Windows](./Windows)
