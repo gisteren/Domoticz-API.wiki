@@ -1,8 +1,8 @@
 The following classes are defined in this API:
 * [Server](./Server)
-  * [API](./API)
-  * [Setting](./Setting)
-  * [Translation](./Translation)
+  * [API](./server/API)
+  * [Setting](./server/Setting)
+  * [Translation](./server/Translation)
 * [Hardware](./Hardware)
 * [Device](./Device)
 * [RoomPlan](./RoomPlan)
