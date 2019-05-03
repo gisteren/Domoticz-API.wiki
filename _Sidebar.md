@@ -19,6 +19,6 @@
   * [User](./User)
   * [Notification](./Notification)
   * [Color](./Color)
-* [Utilities](./Utilities)
+  * [Utilities](./Utilities)
 * [Sources](https://github.com/Xorfor/Domoticz-API/tree/master/DomoticzAPI)
 * [Warnings](./Warnings)
