@@ -29,7 +29,7 @@ python -m pip help
 Pip is successfully installed!
 
 ## Installation
-Now install the Domoticz-API
+Now install the DomoticzAPI
 ```
 python -m pip install git+git://github.com/Xorfor/Domoticz-API.git
 ```
