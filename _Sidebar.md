@@ -5,8 +5,7 @@
   * [Windows](./Windows)
 * [How to use](./How-to-use)
 
-### Reference
-* [API Reference](./API-Reference)
+## [API Reference](./API-Reference)
   * [Server](./Server)
     * [API](./API)
     * [Setting](./Setting)
@@ -20,5 +19,7 @@
   * [Notification](./Notification)
   * [Color](./Color)
   * [Utilities](./Utilities)
+
+## Misc
 * [Sources](https://github.com/Xorfor/Domoticz-API/tree/master/DomoticzAPI)
 * [Warnings](./Warnings)
