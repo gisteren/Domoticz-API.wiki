@@ -21,7 +21,7 @@ This API also gives you a more consistent interface to Domoticz then offered the
 | Create new hardware                 | ✔️          | ✔️             | ➖
 | Create new devices                  | ✔️          | ✔️             | ➖
 | Use User Variables                  | ✔️          | ➖             | ✔️
-| Use Timers                          | ➖ (yet)    | ➖             | ✔️
+| Use Timers                          | ✔️          | ➖             | ✔️
 | Use Scene/Group                     | ✔️          | ➖             | ✔️
 | Use Notifications                   | ✔️          | ➖             | ✔️
 | Use Settings                        | ✔️          | ➖             | ➖
